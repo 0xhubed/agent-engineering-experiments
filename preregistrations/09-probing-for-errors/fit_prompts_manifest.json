@@ -1,0 +1,10 @@
+{
+  "dataset": "Salesforce/wikitext",
+  "config": "wikitext-103-raw-v1",
+  "split": "train",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "min_chars": 600,
+  "count": 1000,
+  "licence": "CC BY-SA 3.0 and GFDL (dataset card)",
+  "sha256": "8dc1795b2656e4a25f868ab48ba7ba3c71d51f8f616280448440813e88797ac3"
+}
