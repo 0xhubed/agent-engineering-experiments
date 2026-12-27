@@ -1,0 +1,5 @@
+{
+  "model_id": "google/gemma-4-12B-it",
+  "revision": "0e2b1058541244490925fbacf8972041435691ac",
+  "dtype": "bfloat16"
+}

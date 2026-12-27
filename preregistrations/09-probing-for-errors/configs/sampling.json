@@ -1,0 +1,7 @@
+{
+  "n_samples": 5,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "seed": 20261107
+}

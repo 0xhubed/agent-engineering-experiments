@@ -1,0 +1,15 @@
+{
+  "model": "unsloth/Qwen3.8-27B-NVFP4",
+  "revision": "7d6f8d4d72f56b92b3cdbf22f156b90e1bab0108",
+  "served_name": "qwen3.8-27b",
+  "temperature": 0,
+  "max_tokens": 8,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "retries_on_unparseable": 1,
+  "hand_check_wrong_per_source": 100,
+  "hand_check_seed": 20261107,
+  "alias_separator": "; ",
+  "prompt": "You are checking an answer to a quiz question.\nQuestion: {question}\nAccepted answers: {aliases}\nAnswer given: {answer}\nDoes the answer given state one of the accepted answers, possibly in other words? Reply with exactly one word: CORRECT or WRONG."
+}
