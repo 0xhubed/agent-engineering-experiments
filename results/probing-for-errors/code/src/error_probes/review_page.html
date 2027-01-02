@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Check</title>
+<style>
+:root { color-scheme: light dark; --bg:#fbfaf8; --card:#fff; --fg:#1b1b1f; --dim:#63636e; --line:#dcdae0; --accent:#3a4fd0; --mark:#ffe9a8; }
+@media (prefers-color-scheme: dark) { :root { --bg:#131317; --card:#1d1d23; --fg:#ececf1; --dim:#a2a2ae; --line:#373740; --accent:#97a6ff; --mark:#5b4a12; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:18px/1.5 system-ui, sans-serif; display:flex; flex-direction:column; min-height:100dvh; }
+header, main, footer { width:100%; max-width:640px; margin:0 auto; padding:12px 16px; }
+header { color:var(--dim); font-size:15px; }
+progress { width:100%; height:6px; accent-color:var(--accent); display:block; margin-top:6px; }
+main { flex:1; }
+h2 { font-size:15px; font-weight:500; color:var(--dim); margin:18px 0 4px; }
+h2:first-child { margin-top:0; }
+.box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; overflow-wrap:anywhere; }
+.main { font-size:21px; }
+mark { background:var(--mark); color:inherit; border-radius:4px; padding:0 2px; white-space:pre-wrap; }
+ul { margin:0; padding-left:20px; }
+footer { position:sticky; bottom:0; background:var(--bg); border-top:1px solid var(--line); padding-bottom:max(12px, env(safe-area-inset-bottom)); }
+.row { display:flex; gap:10px; }
+.row + .row { margin-top:10px; }
+button { flex:1; min-height:54px; font:inherit; font-weight:500; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:10px; }
+button.small { min-height:42px; font-size:15px; color:var(--dim); }
+button[aria-pressed=true] { border:2px solid var(--accent); color:var(--accent); }
+button:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+button:disabled { opacity:.4; }
+textarea { width:100%; min-height:120px; font:14px/1.4 ui-monospace, monospace; background:var(--card); color:var(--fg); border:1px solid var(--line); border-radius:10px; padding:10px; overflow-wrap:anywhere; }
+p { margin:10px 0; }
+</style>
+</head>
+<body>
+<header><span id="count"></span><progress id="bar" value="0" max="1"></progress></header>
+<main id="main" aria-live="polite"></main>
+<footer><div class="row" id="choices"></div><div class="row" id="nav"></div></footer>
+<script type="application/json" id="rows">__DATA__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById("rows").textContent), rows = data.rows, n = rows.length;
+const CHOICES = data.kind === "labels" ? [["C", "Correct"], ["W", "Wrong"], ["U", "Unclear"]] : [["O", "OK"], ["R", "Reject"]];
+const letters = CHOICES.map(c => c[0]).join("") + "_";
+let got = Array(n).fill("_"), drawn = 0, at = -1;  // -1: start page, n: end page
+
+function checksum(s) {  // FNV-1a, low 16 bits, as in review.py
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 0x01000193) >>> 0;
+  return (h & 0xffff).toString(16).padStart(4, "0");
+}
+function code() { const b = data.head + got.join(""); return b + "-" + checksum(b); }
+function load(text) {  // an earlier code of this list; returns an error text or ""
+  const t = text.replace(/\s+/g, ""), i = t.lastIndexOf("-");
+  if (!t.startsWith(data.head)) return "This code does not belong to this list.";
+  const mid = t.slice(data.head.length, i);
+  if (mid.length !== n || [...mid].some(c => !letters.includes(c)) || checksum(t.slice(0, i)) !== t.slice(i + 1)) return "The code is not complete. Copy it again.";
+  got = [...mid];
+  return "";
+}
+function save() { try { localStorage.setItem(data.head, code()); } catch (e) {} }
+function el(tag, text, cls) { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; }
+function button(text, fn, cls) { const b = el("button", text, cls); b.type = "button"; b.onclick = fn; return b; }
+function fill(id, ...kids) { document.getElementById(id).replaceChildren(...kids); }
+function box(title, node, cls) { const b = el("div", undefined, "box " + (cls || "")); b.append(node); return [el("h2", title), b]; }
+function edited(parts) { const s = el("span"); s.append(parts[0], el("mark", parts[1]), parts[2]); return s; }
+function go(i) { at = i; draw(); window.scrollTo(0, 0); }
+function nextOpen() { for (let k = 1; k <= n; k++) { const i = (at + k + n) % n; if (got[i] === "_") return i; } return n; }
+// the second tap of a double tap must not decide an item nobody has read
+function decide(c) { if (performance.now() - drawn < 350) return; got[at] = c; save(); go(got.includes("_") ? nextOpen() : n); }
+
+function draw() {
+  drawn = performance.now();
+  const done = got.filter(c => c !== "_").length;
+  document.getElementById("count").textContent = (at >= 0 && at < n ? "Number " + (at + 1) + " of " + n + " · " : "") + done + " of " + n + " decided";
+  const bar = document.getElementById("bar"); bar.max = n; bar.value = done;
+  if (at < 0) return start(done);
+  if (at >= n) return finish(done);
+  const r = rows[at];
+  if (data.kind === "labels") {
+    const list = el("ul"); r.aliases.forEach(a => list.append(el("li", a)));
+    fill("main", ...box("Question", el("span", r.question)), ...box("The model's answer", el("span", r.answer), "main"), ...box("Accepted answers", list));
+  } else {
+    fill("main", ...box("Question", el("span", r.question)), ...box("Should be WRONG", edited(r.error), "main"), ...box("Should still be RIGHT", edited(r.neutral), "main"));
+  }
+  fill("choices", ...CHOICES.map(([c, name]) => { const b = button(name, () => decide(c)); b.setAttribute("aria-pressed", got[at] === c); return b; }));
+  const back = button("Back", () => go(at - 1), "small");
+  fill("nav", back, button("Skip", () => go(at + 1), "small"), button("Get the code", () => go(n), "small"));
+}
+function start(done) {
+  const kids = data.kind === "labels" ? [
+    el("p", "You see " + n + " answers the model gave. For each one, decide whether it says the same as one of the accepted answers, also in other words."),
+    el("p", "Correct: it does. Wrong: it does not. Unclear: it cannot be decided."),
+  ] : [
+    el("p", "You see " + n + " pairs. Each is one correct answer changed in two ways; the changed words are marked."),
+    el("p", "Reject a pair if the first version is not wrong, if the second one changes the meaning, or if either cannot be read as a sentence. Otherwise choose OK."),
+  ];
+  kids.push(el("p", "Nothing is sent from this page. At the end it gives you a code to paste into the chat. You can stop at any time and continue later with that code."));
+  const area = el("textarea"); area.placeholder = "To continue: paste your earlier code here"; area.setAttribute("aria-label", "Earlier code");
+  const msg = el("p"); msg.setAttribute("role", "status");
+  fill("main", ...kids, area, msg);
+  fill("choices", button(done ? "Continue" : "Start", () => { if (area.value.trim()) { const e = load(area.value); if (e) { msg.textContent = e; return; } save(); } go(nextOpen()); }));
+  fill("nav");
+}
+function finish(done) {
+  const area = el("textarea", code()); area.readOnly = true; area.onfocus = () => area.select(); area.setAttribute("aria-label", "Your code");
+  const msg = el("p"); msg.setAttribute("role", "status");
+  fill("main", el("p", done === n ? "All " + n + " are decided. Copy this code and paste it into the chat:" : (n - done) + " are still open. You can copy the code now and continue later:"), area, msg);
+  fill("choices", button("Copy the code", async () => {
+    try { await navigator.clipboard.writeText(area.value); msg.textContent = "Copied."; }
+    catch (e) { area.focus(); area.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e2) {} msg.textContent = ok ? "Copied." : "Please copy the selected text by hand."; }
+  }));
+  const nav = [button("Back", () => go(n - 1), "small")];
+  if (done < n) nav.push(button("Next open one", () => go(nextOpen()), "small"));
+  fill("nav", ...nav);
+}
+try { const s = localStorage.getItem(data.head); if (s) load(s); } catch (e) {}
+draw();
+</script>
+</body>
+</html>

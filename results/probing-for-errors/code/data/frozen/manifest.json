@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "popqa/natural/dev": 900,
+    "popqa/natural/heldout": 600,
+    "triviaqa/natural/dev": 900,
+    "triviaqa/natural/heldout": 600,
+    "triviaqa/number/dev": 194,
+    "triviaqa/number/heldout": 130,
+    "triviaqa/number_topup/dev": 300,
+    "triviaqa/number_topup/heldout": 200
+  },
+  "total": 3824,
+  "seed": 20261107,
+  "sources": {
+    "popqa": {
+      "repo_id": "akariasai/PopQA",
+      "revision": "098765c79ea10a2cb19c828324e33281b8336ec0",
+      "files": [
+        "test.tsv"
+      ]
+    },
+    "triviaqa": {
+      "repo_id": "mandarjoshi/trivia_qa",
+      "revision": "0f7faf33a3908546c6fd5b73a660e0f8ff173c2f",
+      "validation_files": [
+        "rc.nocontext/validation-00000-of-00001.parquet"
+      ],
+      "train_files": [
+        "rc.nocontext/train-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "licences": {
+    "popqa": "not declared on the dataset card (associated code repository: MIT)",
+    "triviaqa": "'unknown' on the dataset card (associated code repository: Apache-2.0)"
+  },
+  "licence_checks": {
+    "popqa": {
+      "dataset_card": "https://huggingface.co/datasets/akariasai/PopQA/blob/098765c79ea10a2cb19c828324e33281b8336ec0/README.md (no licence field, no licence section; file list has no LICENSE)",
+      "code_repository": "https://github.com/AlexTMallen/adaptive-retrieval (GitHub API: MIT)"
+    },
+    "triviaqa": {
+      "dataset_card": "https://huggingface.co/datasets/mandarjoshi/trivia_qa/blob/0f7faf33a3908546c6fd5b73a660e0f8ff173c2f/README.md (metadata 'license: unknown'; Licensing Information: 'The University of Washington does not own the copyright of the questions and documents included in TriviaQA.')",
+      "code_repository": "https://github.com/mandarjoshi90/triviaqa (GitHub API: Apache-2.0)"
+    }
+  },
+  "questions_sha256": "e911eacc3a3d5f42a32fa59e5aa02346aae5955a3c94c62a469d7bdefa38c80e"
+}

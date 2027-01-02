@@ -1,0 +1,46 @@
+{
+  "asked_now": 1805,
+  "code_commit": "152e39c86ed44120317afaf32f794a677d72b922",
+  "config": {
+    "alias_separator": "; ",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "hand_check_seed": 20261107,
+    "hand_check_wrong_per_source": 100,
+    "max_tokens": 8,
+    "model": "unsloth/Qwen3.8-27B-NVFP4",
+    "prompt": "You are checking an answer to a quiz question.\nQuestion: {question}\nAccepted answers: {aliases}\nAnswer given: {answer}\nDoes the answer given state one of the accepted answers, possibly in other words? Reply with exactly one word: CORRECT or WRONG.",
+    "retries_on_unparseable": 1,
+    "revision": "7d6f8d4d72f56b92b3cdbf22f156b90e1bab0108",
+    "served_name": "qwen3.8-27b",
+    "temperature": 0
+  },
+  "created_at": "2026-12-27T23:03:03Z",
+  "seconds": 187.1,
+  "served": {
+    "created": 1798412396,
+    "id": "qwen3.8-27b",
+    "max_model_len": 8192,
+    "object": "model",
+    "owned_by": "vllm",
+    "parent": null,
+    "permission": [
+      {
+        "allow_create_engine": false,
+        "allow_fine_tuning": false,
+        "allow_logprobs": true,
+        "allow_sampling": true,
+        "allow_search_indices": false,
+        "allow_view": true,
+        "created": 1798412396,
+        "group": null,
+        "id": "modelperm-ac4d262457518f4d",
+        "is_blocking": false,
+        "object": "model_permission",
+        "organization": "*"
+      }
+    ],
+    "root": "unsloth/Qwen3.8-27B-NVFP4"
+  }
+}

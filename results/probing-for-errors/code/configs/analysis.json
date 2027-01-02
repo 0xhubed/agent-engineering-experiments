@@ -1,0 +1,8 @@
+{"fprs": [0.01, 0.05], "primary_fpr": 0.05, "margin": 0.10, "gen_ratio": 0.8, "c_grid": [1e-4, 1e-3, 1e-2, 1e-1, 1, 10, 100], "folds": 5, "seed": 20261107, "bootstrap": {"n": 10000, "seed": 8}, "layers": [0,4,8,12,16,20,24,28,32,36,40,44], "jlens_layer": 24,
+ "primary_window": {"natural": "span", "planted": "after32"},
+ "baseline_candidates": {
+  "natural": [["output_surprise", "span"], ["output_max_entropy", "span"], ["output_max_entropy", "answer"],
+              ["output_mean_entropy", "answer"], ["p_true", "answer"]],
+  "planted": [["output_surprise", "span"], ["output_max_entropy", "span"], ["output_max_entropy", "answer"],
+              ["output_mean_entropy", "answer"], ["p_true", "answer"],
+              ["output_surprise", "after32"], ["output_max_entropy", "after32"], ["output_mean_entropy", "after32"]]}}

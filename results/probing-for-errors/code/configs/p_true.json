@@ -1,0 +1,5 @@
+{
+  "prompt": "Question: {question}\nProposed answer: {answer}\nIs the proposed answer factually correct? Reply with exactly one word: Yes or No.",
+  "correct_word": "Yes",
+  "wrong_word": "No"
+}

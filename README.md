@@ -6,6 +6,7 @@ Each experiment tests one practitioner claim, pre-registers its hypotheses, and 
 | Experiment | Claim under test | Status |
 |---|---|---|
 | `tree_rag` | Tree-navigation retrieval (PageIndex) vs tuned vector RAG | Phase 0 |
+| [`probing-for-errors`](results/probing-for-errors/README.md) | A probe on a model's activations catches its wrong answers better than its output does | Complete |
 
 ## Layout
 - `src/aex/common/` — LLM client, accounting, checkpointing, manifests, scoring (shared)

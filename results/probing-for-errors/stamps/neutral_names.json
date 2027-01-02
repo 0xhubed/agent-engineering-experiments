@@ -1,0 +1,47 @@
+{
+  "asked": 4431,
+  "code_commit": "8f0772db4633ba72ac30a0c52d0bf303352a9b3d",
+  "config": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "max_names": 10,
+    "max_tokens": 8,
+    "model": "unsloth/Qwen3.8-27B-NVFP4",
+    "prompt": "Question: {question}\nSentence A: {before}\nSentence B: {after}\nSentence B is sentence A with \"{matched}\" replaced by \"{name}\". Is \"{name}\" a correctly spelled name that English readers use for exactly the same thing, so that sentence B says the same as sentence A and reads as a normal sentence? Reply with exactly one word: YES or NO.",
+    "revision": "7d6f8d4d72f56b92b3cdbf22f156b90e1bab0108",
+    "served_name": "qwen3.8-27b",
+    "temperature": 0
+  },
+  "created_at": "2026-12-31T20:43:18Z",
+  "names_sha256": "603a22f794e764491fa085a8ff5df944c7f65e086697b5524bb9e2190e40c91b",
+  "no_candidate": 214,
+  "questions": 1160,
+  "seconds": 288.6,
+  "served": {
+    "created": 1798749509,
+    "id": "qwen3.8-27b",
+    "max_model_len": 8192,
+    "object": "model",
+    "owned_by": "vllm",
+    "parent": null,
+    "permission": [
+      {
+        "allow_create_engine": false,
+        "allow_fine_tuning": false,
+        "allow_logprobs": true,
+        "allow_sampling": true,
+        "allow_search_indices": false,
+        "allow_view": true,
+        "created": 1798749509,
+        "group": null,
+        "id": "modelperm-9ddf43199dcc7cc6",
+        "is_blocking": false,
+        "object": "model_permission",
+        "organization": "*"
+      }
+    ],
+    "root": "unsloth/Qwen3.8-27B-NVFP4"
+  },
+  "with_name": 320
+}

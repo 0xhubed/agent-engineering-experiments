@@ -1,0 +1,13 @@
+{
+  "runs": [
+    {
+      "answers": 3824,
+      "answers_with_marker": 161,
+      "seconds": 9587.7,
+      "code_commit": "152e39c86ed44120317afaf32f794a677d72b922",
+      "model_id": "google/gemma-4-12B-it",
+      "model_commit": "0e2b1058541244490925fbacf8972041435691ac",
+      "created_at": "2026-12-27T22:53:21Z"
+    }
+  ]
+}

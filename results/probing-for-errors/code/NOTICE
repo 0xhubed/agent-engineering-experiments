@@ -1,0 +1,14 @@
+error-probes bundles code from another project.
+
+J++ (jpp_lens), https://github.com/safety-research/jpp_lens, commit
+d7efc0de372e20589e899188c0cfe8434acc63ec. Licensed under Apache-2.0.
+Copyright Kola Ayonrinde and Jack Lindsey. It is a dependency, and
+src/error_probes/vendored/jpp_stages.py is copied from its scripts/jpp_cli.py.
+
+data/jlens/evaluations/ is copied from the same J++ commit; the items come from the Jacobian lens reference
+implementation, https://github.com/anthropics/jacobian-lens, Copyright 2026 Anthropic PBC, Apache-2.0.
+
+The Apache licence text is in LICENSE-APACHE-2.0. Everything else is under the MIT licence of this repository.
+
+Not included: data/frozen/fit_prompts.json, text from WikiText-103 (Salesforce/wikitext), CC BY-SA 3.0 and GFDL, which
+scripts/05_fit_prompts.py downloads; and two helper modules with their tests from a private project, which the experiment did not use.
