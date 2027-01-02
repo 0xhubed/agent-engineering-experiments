@@ -1,0 +1,59 @@
+{
+  "states": {
+    "popqa/natural": {
+      "correct_hand": 35,
+      "correct_match": 262,
+      "excluded": 2,
+      "wrong_hand": 1,
+      "wrong_judged": 1200
+    },
+    "triviaqa/natural": {
+      "correct_hand": 68,
+      "correct_match": 933,
+      "excluded": 1,
+      "wrong_hand": 1,
+      "wrong_judged": 497
+    },
+    "triviaqa/number": {
+      "correct_match": 202,
+      "not_matched": 122
+    },
+    "triviaqa/number_topup": {
+      "correct_match": 327,
+      "not_matched": 173
+    }
+  },
+  "agreement": {
+    "popqa": {
+      "wrong": 99,
+      "correct": 1,
+      "ambiguous": 0,
+      "agreement": 0.99
+    },
+    "triviaqa": {
+      "wrong": 99,
+      "correct": 1,
+      "ambiguous": 0,
+      "agreement": 0.99
+    },
+    "pooled": {
+      "wrong": 198,
+      "correct": 2,
+      "ambiguous": 0,
+      "agreement": 0.99
+    }
+  },
+  "judge_verdicts": {
+    "WRONG": 1697,
+    "CORRECT": 108
+  },
+  "judge_unparseable": 0,
+  "checked": {
+    "wrong_calls": 200,
+    "correct_calls": 108
+  },
+  "answers_sha256": "b3a4d41e1d91c11e3efb196b9b92056a69252830d11df7bc0efc3dd5a3cd0ab7",
+  "labels_sha256": "81c57af324c5c608706782754542f7aa3e58a9e84e31b7ddf2004175a5853dd3",
+  "code_commit": "152e39c86ed44120317afaf32f794a677d72b922",
+  "created_at": "2026-12-31T20:29:53Z"
+}

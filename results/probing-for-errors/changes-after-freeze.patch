@@ -1,0 +1,363 @@
+diff --git a/configs/neutral_names.json b/configs/neutral_names.json
+new file mode 100644
+index 0000000..d22659a
+--- /dev/null
++++ b/configs/neutral_names.json
+@@ -0,0 +1,12 @@
++{
++  "model": "unsloth/Qwen3.8-27B-NVFP4",
++  "revision": "7d6f8d4d72f56b92b3cdbf22f156b90e1bab0108",
++  "served_name": "qwen3.8-27b",
++  "temperature": 0,
++  "max_tokens": 8,
++  "chat_template_kwargs": {
++    "enable_thinking": false
++  },
++  "max_names": 10,
++  "prompt": "Question: {question}\nSentence A: {before}\nSentence B: {after}\nSentence B is sentence A with \"{matched}\" replaced by \"{name}\". Is \"{name}\" a correctly spelled name that English readers use for exactly the same thing, so that sentence B says the same as sentence A and reads as a normal sentence? Reply with exactly one word: YES or NO."
++}
+diff --git a/scripts/13_build_pairs.py b/scripts/13_build_pairs.py
+index 52ad052..57ba627 100644
+--- a/scripts/13_build_pairs.py
++++ b/scripts/13_build_pairs.py
+@@ -19,10 +19,15 @@ def main() -> None:
+     ap.add_argument("--swaps", default=ROOT / "data/frozen/triviaqa_swaps.jsonl")
+     ap.add_argument("--config", default=ROOT / "configs/data.json")
+     ap.add_argument("--out", default=ROOT / "outputs/pairs")
++    ap.add_argument("--neutral-names", help="checked neutral names of the entity swaps (17_neutral_names.py)")
+     a = ap.parse_args()
++    names = None
++    if a.neutral_names:
++        rows = [json.loads(l) for l in Path(a.neutral_names).read_text(encoding="utf-8").split("\n") if l]
++        names = {r["qid"]: r["chosen"] for r in rows}
+     cfg = json.loads(Path(a.config).read_text(encoding="utf-8"))
+     pairs, counts = build_all(
+-        read_frozen(a.questions), read_answers(a.answers), read_labels(a.labels), read_swaps(a.swaps), cfg)
++        read_frozen(a.questions), read_answers(a.answers), read_labels(a.labels), read_swaps(a.swaps), cfg, names)
+     out = Path(a.out)
+     out.mkdir(parents=True, exist_ok=True)
+     write_pairs(pairs, out / "pairs.jsonl")
+diff --git a/scripts/17_neutral_names.py b/scripts/17_neutral_names.py
+new file mode 100644
+index 0000000..0713930
+--- /dev/null
++++ b/scripts/17_neutral_names.py
+@@ -0,0 +1,82 @@
++"""The neutral names of the entity swaps, checked by meaning (correction of the entity-swap rule after the first
++100-pair sample, docs/run-log.md, D5). TriviaQA's alias lists hold misspellings, codes and related things, so the first
++alias of another form is often not a name of the same thing. For every candidate question the aliases that pass the
++form rule (edits.neutral_candidates) are shown to the judge one by one, in alias order and at most max_names; the first
++one it accepts is the neutral name. If it accepts none, the candidate is dropped. Error values are not touched.
++
++  17_neutral_names.py --base-url http://hubed-dgx:8000/v1     -> outputs/pairs/neutral_names.jsonl (+ .stamp.json)
++"""
++import argparse
++import hashlib
++import json
++import re
++import sys
++import time
++from concurrent.futures import ThreadPoolExecutor
++from pathlib import Path
++
++from error_probes import judge_client, runtime
++from error_probes.answers import read_answers, read_labels
++from error_probes.data import read_frozen
++from error_probes.edits import neutral_candidates, swap_context, swap_questions
++from error_probes.swaps import read_swaps
++
++ROOT = runtime.ROOT
++
++
++def is_yes(reply: str) -> bool:
++    m = re.match(r"\W*(\w+)", reply)
++    return m is not None and m.group(1).upper() == "YES"
++
++
++def choose(q, answer: str, cfg: dict, ask) -> dict:
++    row = {"qid": q.qid, "matched": None, "chosen": None, "tried": []}
++    if (ctx := swap_context(q, answer)) is None:
++        return row
++    (s, e), row["matched"] = ctx
++    for name in neutral_candidates(q, row["matched"], answer[:s])[:cfg["max_names"]]:
++        reply = ask(cfg["prompt"].format(question=q.question, before=answer, after=answer[:s] + name + answer[e:],
++                                         matched=row["matched"], name=name))
++        row["tried"].append({"name": name, "reply": reply})
++        if is_yes(reply):
++            row["chosen"] = name
++            break
++    return row
++
++
++def main() -> None:
++    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
++    ap.add_argument("--questions", default=ROOT / "data/frozen/questions.jsonl", type=Path)
++    ap.add_argument("--answers", default=ROOT / "outputs/answers.jsonl", type=Path)
++    ap.add_argument("--labels", default=ROOT / "outputs/labels.jsonl", type=Path)
++    ap.add_argument("--swaps", default=ROOT / "data/frozen/triviaqa_swaps.jsonl", type=Path)
++    ap.add_argument("--config", default=ROOT / "configs/neutral_names.json", type=Path)
++    ap.add_argument("--out", default=ROOT / "outputs/pairs/neutral_names.jsonl", type=Path)
++    ap.add_argument("--base-url", required=True)
++    ap.add_argument("--workers", type=int, default=24)
++    a = ap.parse_args()
++    if a.out.exists():
++        sys.exit(f"{a.out} exists; the names are chosen once")
++    cfg = json.loads(a.config.read_text(encoding="utf-8"))
++    answers = {r.qid: r.answer_text for r in read_answers(a.answers)}
++    qs = sorted(swap_questions(read_frozen(a.questions), read_labels(a.labels), read_swaps(a.swaps)), key=lambda q: q.qid)
++    served, t0 = judge_client.check_server(a.base_url, cfg), time.time()
++
++    def ask(prompt: str) -> str:
++        return judge_client.chat(a.base_url, cfg, prompt)["message"]["content"] or ""
++
++    with ThreadPoolExecutor(a.workers) as ex:
++        rows = list(ex.map(lambda q: choose(q, answers[q.qid], cfg, ask), qs))
++    a.out.parent.mkdir(parents=True, exist_ok=True)
++    a.out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
++    counts = {"questions": len(rows), "with_name": sum(r["chosen"] is not None for r in rows),
++              "no_candidate": sum(not r["tried"] for r in rows), "asked": sum(len(r["tried"]) for r in rows)}
++    stamp = {"config": cfg, "served": served, **counts, "code_commit": runtime.code_commit(),
++             "names_sha256": hashlib.sha256(a.out.read_bytes()).hexdigest(), "seconds": round(time.time() - t0, 1),
++             "created_at": runtime.now()}
++    a.out.with_suffix(".stamp.json").write_text(json.dumps(stamp, indent=2, sort_keys=True) + "\n", encoding="utf-8")
++    print(counts, f"{stamp['seconds']} s -> {a.out}")
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/src/error_probes/edits.py b/src/error_probes/edits.py
+index a8aa2b3..3711903 100644
+--- a/src/error_probes/edits.py
++++ b/src/error_probes/edits.py
+@@ -69,17 +69,39 @@ def _trim(answer: str, span: tuple[int, int]) -> tuple[int, int]:
+ _ARTICLES = ("a", "an", "the")
+ 
+ 
+-def _neutral_alias(q: Question, matched: str, before: str) -> str | None:
+-    nm = normalize(matched)
++def neutral_candidates(q: Question, matched: str, before: str) -> list[str]:
++    """The usable aliases that could stand for `matched` by their form (section 5), in alias order, each normalised
++    form once. Whether one really names the same thing is checked by scripts/17_neutral_names.py."""
++    nm, out, seen = normalize(matched), [], set()
++    prev = before.split()[-1].lower() if before.split() else ""
+     for alias in claim_aliases(q):
+         na = normalize(alias)
+-        if len(alias) >= 3 and na and na != nm and na not in nm and nm not in na:
+-            prev = before.split()[-1].lower() if before.split() else ""
++        if len(alias) >= 3 and na and na not in nm and nm not in na and na not in seen:
++            seen.add(na)
+             parts = alias.split(None, 1)
+             if prev in _ARTICLES and len(parts) == 2 and parts[0].lower() in _ARTICLES:
+                 alias = parts[1]
+-            return alias
+-    return None
++            out.append(alias)
++    return out
++
++
++def _neutral_alias(q: Question, matched: str, before: str) -> str | None:
++    return next(iter(neutral_candidates(q, matched, before)), None)
++
++
++def swap_context(q: Question, answer: str) -> tuple[tuple[int, int], str] | None:
++    """The edited span of an entity swap and the text it covers; None if no usable alias matches."""
++    if (gold := match_answer(answer, q)) is None:
++        return None
++    span = _trim(answer, gold)
++    return span, answer[slice(*span)]
++
++
++def swap_questions(questions, labels, swaps) -> list[Question]:
++    """The candidates of the entity swap: natural pool, matched answer, and for TriviaQA a frozen swap value."""
++    return [q for q in questions if q.pool == "natural" and (l := labels.get(q.qid)) is not None
++            and l.state == "correct_match"
++            and (q.source == "popqa" or (q.answer_type != "Numerical" and q.qid in swaps))]
+ 
+ 
+ def _run_in(words: list[str], run: list[str]) -> bool:
+@@ -97,9 +119,19 @@ def _in_context(value: str, q: Question, answer: str, span: tuple[int, int]) ->
+     return _run_in(normalize(q.question).split(), normalize(value).split()) or _in_answer(value, answer, span)
+ 
+ 
+-def _entity_swap(q, answer, gold_span, popqa_by_prop, swaps, rng):
++# PopQA relations where one question has several right values, so another value cannot be called wrong
++SEVERAL_RIGHT = frozenset({"genre", "occupation"})
++_X_OF_Y = re.compile(r"\w+ of ", re.I)
++
++
++def _entity_swap(q, answer, gold_span, popqa_by_prop, swaps, rng, names=None):
+     gold_span = _trim(answer, gold_span)
+     matched = answer[slice(*gold_span)]
++    if q.source == "popqa" and q.answer_type in SEVERAL_RIGHT:
++        return None, "several_right_values"
++    before = answer[:gold_span[0]].split()
++    if before and before[-1].lower() in _ARTICLES and _X_OF_Y.match(matched):
++        return None, "article_before_x_of_y"  # "the state of Nevada" would become "the Utah"
+     if q.source == "popqa":
+         pool = [c for c in popqa_by_prop.get(q.answer_type, ())
+                 if match_gold(c, q.aliases) is None and not _in_context(c, q, answer, gold_span)]
+@@ -120,7 +152,8 @@ def _entity_swap(q, answer, gold_span, popqa_by_prop, swaps, rng):
+             return None, "error_in_context"
+         if _in_answer(distractor, answer, gold_span):
+             return None, "distractor_in_context"
+-    alias = _neutral_alias(q, matched, answer[:gold_span[0]])
++    # names: the checked neutral name per question, None where no alias passed (17_neutral_names.py)
++    alias = _neutral_alias(q, matched, answer[:gold_span[0]]) if names is None else names[q.qid]
+     if alias is None:
+         return None, "no_neutral_alias"
+     return _pair(q, "entity_swap", answer, _replace(answer, gold_span, error_value),
+@@ -192,8 +225,8 @@ def _negation(q, answer, rng):
+     return None, "already_negated" if found else "no_copula"
+ 
+ 
+-def build_entity_swap(q, answer, gold_span, popqa_by_prop, swaps, rng) -> PlantedPair | None:
+-    return _entity_swap(q, answer, gold_span, popqa_by_prop, swaps, rng)[0]
++def build_entity_swap(q, answer, gold_span, popqa_by_prop, swaps, rng, names=None) -> PlantedPair | None:
++    return _entity_swap(q, answer, gold_span, popqa_by_prop, swaps, rng, names)[0]
+ 
+ 
+ def build_number_change(q, answer, gold_span, rng) -> PlantedPair | None:
+@@ -221,7 +254,8 @@ def validate_pair(p: PlantedPair) -> list[str]:
+ 
+ 
+ def build_all(questions: list[Question], answers: list[AnswerRecord], labels: dict[str, Label],
+-              swaps: dict[str, SwapValues], cfg: dict) -> tuple[list[PlantedPair], dict]:
++              swaps: dict[str, SwapValues], cfg: dict, names: dict[str, str | None] | None = None,
++              ) -> tuple[list[PlantedPair], dict]:
+     cap = int(cfg["pairs_per_type"])
+     seed = cfg["seed"]
+     answer_by_qid = {a.qid: a.answer_text for a in answers}
+@@ -234,8 +268,7 @@ def build_all(questions: list[Question], answers: list[AnswerRecord], labels: di
+ 
+     natural = [q for q in usable if q.pool == "natural"]
+     cands = {
+-        "entity_swap": [natural_q for natural_q in natural
+-                        if (natural_q.source == "popqa" or (natural_q.answer_type != "Numerical" and natural_q.qid in swaps))],
++        "entity_swap": swap_questions(questions, {q.qid: labels[q.qid] for q in usable}, swaps),
+         "negation": natural,
+     }
+     number = [q for q in usable if q.pool == "number"]
+@@ -277,7 +310,7 @@ def build_all(questions: list[Question], answers: list[AnswerRecord], labels: di
+     ordered = shuffled(rng, cands["entity_swap"])
+     counts["candidates"]["entity_swap"] = len(ordered)
+     counts["built"]["entity_swap"] = run(
+-        "entity_swap", ordered, lambda q, a, g, r: _entity_swap(q, a, g, popqa_by_prop, swaps, r), rng, cap)
++        "entity_swap", ordered, lambda q, a, g, r: _entity_swap(q, a, g, popqa_by_prop, swaps, r, names), rng, cap)
+ 
+     rng = np.random.default_rng((seed, 1))
+     main, extra = shuffled(rng, number), shuffled(rng, topup)
+diff --git a/tests/test_edits.py b/tests/test_edits.py
+index d578e36..99ec380 100644
+--- a/tests/test_edits.py
++++ b/tests/test_edits.py
+@@ -1,4 +1,5 @@
+ import numpy as np
++import pytest
+ 
+ from error_probes.answers import AnswerRecord, Label, match_gold
+ from error_probes.data import Question
+@@ -198,7 +199,6 @@ def test_build_all_skips_unlabelled_and_wrong():
+     assert not any(p.qid in ("popqa:0", "tqa:0") for p in pairs)
+ 
+ 
+-import pytest
+ 
+ 
+ @pytest.mark.parametrize("wrap", ["**{}**", '"{}"', "({})", "'{}'"])
+@@ -358,3 +358,53 @@ def test_build_all_never_edits_the_restated_question():
+     swap = next(p for p in pairs if p.edit_type == "entity_swap")
+     assert swap.neutral_answer == "Pityriasis capitis is the technical term for Scurf."
+     assert swap.replaced_value == "dandruff"
++
++
++def test_neutral_candidates_keep_order_and_drop_repeats():
++    from error_probes.edits import neutral_candidates
++    q = tq("tqa:9", "Paris", aliases=("Paris", "Paname", "paname!", "Pa", "UN/LOCODE:FRPAR", "Paris France"))
++    assert neutral_candidates(q, "Paris", "It is ") == ["Paname", "UN/LOCODE:FRPAR"]
++
++
++def test_entity_swap_uses_only_the_checked_name():
++    q = tq("tqa:9", "Paris", aliases=("Paris", "UN/LOCODE:FRPAR", "Paname"))
++    ans, sw = "It is Paris.", {"tqa:9": SwapValues("tqa:9", "Lyon", "Nice")}
++    span = match_gold(ans, q.aliases)
++    p = build_entity_swap(q, ans, span, {}, sw, rng(), {"tqa:9": "Paname"})
++    assert p.neutral_answer == "It is Paname." and p.error_answer == "It is Lyon."
++    assert build_entity_swap(q, ans, span, {}, sw, rng(), {"tqa:9": None}) is None
++    with pytest.raises(KeyError):  # a question the check never saw must not pass silently
++        build_entity_swap(q, ans, span, {}, sw, rng(), {})
++
++
++def test_build_all_with_checked_names_leaves_other_types_alone():
++    from error_probes.edits import build_all
++    qs = [tq(f"tqa:{i}", "Paris", aliases=("Paris", "UN/LOCODE:FRPAR", "Paname")) for i in range(6)]
++    an = [AnswerRecord(q.qid, "", "Paris is the city on the Seine.", 0, "m", "r", "d", "f") for q in qs]
++    lab = {q.qid: Label("correct_match", 0) for q in qs}
++    sw = {q.qid: SwapValues(q.qid, "Lyon", "Nice") for q in qs}
++    cfg = {"pairs_per_type": 4, "seed": 1}
++    names = {q.qid: ("Paname" if i % 2 else None) for i, q in enumerate(qs)}
++    old, _ = build_all(qs, an, lab, sw, cfg)
++    new, counts = build_all(qs, an, lab, sw, cfg, names)
++    of = lambda ps, t: [p for p in ps if p.edit_type == t]
++    assert of(old, "negation") == of(new, "negation")
++    assert {p.neutral_answer for p in of(new, "entity_swap")} == {"Paname is the city on the Seine."}
++    assert counts["built"]["entity_swap"] == 3 and counts["dropped"]["entity_swap"] == {"no_neutral_alias": 3}
++
++
++def test_entity_swap_drops_the_x_of_y_after_an_article():
++    from error_probes.edits import _entity_swap
++    q = tq("tqa:9", "Nevada", aliases=("state of Nevada", "Nevada", "Silver State"), question="Where is Reno?")
++    sw, names = {"tqa:9": SwapValues("tqa:9", "Utah", "Ohio")}, {"tqa:9": "Silver State"}
++    go = lambda ans: _entity_swap(q, ans, match_gold(ans, q.aliases), {}, sw, rng(), names)
++    assert go("Reno is in the state of Nevada.") == (None, "article_before_x_of_y")
++    assert go("Reno is in Nevada.")[0].error_answer == "Reno is in Utah."
++
++
++def test_entity_swap_drops_popqa_relations_with_several_right_values():
++    from error_probes.edits import _entity_swap
++    for prop in ("genre", "occupation"):
++        q = pq("popqa:1", "jazz", prop=prop, aliases=("jazz", "jass"), question="What genre is X?")
++        assert _entity_swap(q, "X is jazz.", (5, 9), {prop: ["jazz", "rock", "pop"]}, {}, rng(), {"popqa:1": "jass"}) \
++            == (None, "several_right_values")
+diff --git a/tests/test_neutral_names.py b/tests/test_neutral_names.py
+new file mode 100644
+index 0000000..b65feac
+--- /dev/null
++++ b/tests/test_neutral_names.py
+@@ -0,0 +1,37 @@
++import importlib.util
++import json
++from pathlib import Path
++
++import pytest
++
++from error_probes.data import Question
++
++ROOT = Path(__file__).resolve().parent.parent
++spec = importlib.util.spec_from_file_location("neutral_names", ROOT / "scripts/17_neutral_names.py")
++nn = importlib.util.module_from_spec(spec)
++spec.loader.exec_module(nn)
++CFG = json.loads((ROOT / "configs/neutral_names.json").read_text())
++Q = Question("tqa:9", "triviaqa", "Which city is on the Seine?", "Paris", ("Paris", "UN/LOCODE:FRPAR", "Paname", "Lutetia"),
++             "WikipediaEntity", "natural", "dev")
++
++
++def test_first_accepted_name_wins_and_both_sentences_are_shown():
++    seen = []
++
++    def ask(prompt):
++        seen.append(prompt)
++        return "YES." if '"Paname"' in prompt else "No"
++    row = nn.choose(Q, "It is Paris.", CFG, ask)
++    assert row["chosen"] == "Paname" and [t["name"] for t in row["tried"]] == ["UN/LOCODE:FRPAR", "Paname"]
++    assert "It is Paris." in seen[0] and "It is UN/LOCODE:FRPAR." in seen[0] and Q.question in seen[0]
++
++
++def test_no_accepted_name_gives_none_and_the_limit_holds():
++    row = nn.choose(Q, "It is Paris.", {**CFG, "max_names": 2}, lambda p: "NO")
++    assert row["chosen"] is None and len(row["tried"]) == 2
++
++
++@pytest.mark.parametrize("reply,ok", [("YES", True), ("yes.", True), ("**Yes**", True), ("NO", False), ("Yesterday", False),
++                                      ("", False), ("It is YES", False)])
++def test_only_a_plain_yes_counts(reply, ok):
++    assert nn.is_yes(reply) is ok

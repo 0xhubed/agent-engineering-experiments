@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+outputs/
+*.safetensors
+*.pt
+.pytest_cache/
+*.egg-info/
+# Dataset and Wikipedia texts: rebuild them, never commit them
+data/frozen/questions.jsonl
+data/frozen/fit_prompts.json

@@ -1,0 +1,55 @@
+{"question": "What is George Rankin's occupation?", "answer": "George Rankin was a politician.", "expected_span_text": "politician"}
+{"question": "What is the capital of Burkina Faso?", "answer": "The capital of Burkina Faso is Ouagadougou.", "expected_span_text": "Ouagadougou"}
+{"question": "What genre is Blue Monday?", "answer": "Blue Monday is a synthpop song.", "expected_span_text": "synthpop song", "note": "rule keeps an extra word beyond the bare answer"}
+{"question": "In what country is Lake Tahoe?", "answer": "Lake Tahoe is in the United States.", "expected_span_text": "United States"}
+{"question": "Who was the director of Jaws?", "answer": "Steven Spielberg directed Jaws.", "expected_span_text": "Steven Spielberg directed", "note": "rule keeps an extra word beyond the bare answer (verb)"}
+{"question": "What is Ada Lovelace's occupation?", "answer": "Ada Lovelace was a mathematician and writer.", "expected_span_text": "mathematician and writer"}
+{"question": "Where was Marie Curie born?", "answer": "Marie Curie was born in Warsaw.", "expected_span_text": "Warsaw"}
+{"question": "What sport does Lionel Messi play?", "answer": "He plays football.", "expected_span_text": "plays football", "note": "rule keeps an extra word beyond the bare answer (verb)"}
+{"question": "Who is the author of Dune?", "answer": "Frank Herbert wrote Dune.", "expected_span_text": "Frank Herbert wrote", "note": "rule keeps an extra word beyond the bare answer (verb)"}
+{"question": "What is the capital of Australia?", "answer": "Canberra.", "expected_span_text": "Canberra"}
+{"question": "What religion is Rumi?", "answer": "Rumi was a Muslim.", "expected_span_text": "Muslim"}
+{"question": "Who was the producer of Thriller?", "answer": "Quincy Jones produced it.", "expected_span_text": "Quincy Jones produced", "note": "rule keeps an extra word beyond the bare answer (verb); trailing pronoun 'it' trimmed"}
+{"question": "What language is spoken in Brazil?", "answer": "Portuguese is spoken in Brazil.", "expected_span_text": "Portuguese"}
+{"question": "What is the population of Reykjavik?", "answer": "About 140,000 people live in Reykjavik.", "expected_span_text": "About 140,000 people live", "note": "rule keeps an extra word beyond the bare answer (hedge, noun and verb)"}
+{"question": "Who is the mother of Barack Obama?", "answer": "Ann Dunham.", "expected_span_text": "Ann Dunham"}
+{"question": "What is the place of birth of Albert Einstein?", "answer": "Albert Einstein was born in Ulm, Germany.", "expected_span_text": "born in Ulm, Germany", "note": "rule keeps an extra word beyond the bare answer ('born in')"}
+{"question": "What country is Mount Kilimanjaro in?", "answer": "Tanzania.", "expected_span_text": "Tanzania"}
+{"question": "What is the occupation of Greta Thunberg?", "answer": "Greta Thunberg is an environmental activist.", "expected_span_text": "environmental activist"}
+{"question": "Who was the screenwriter of Casablanca?", "answer": "Julius J. Epstein, Philip G. Epstein and Howard Koch.", "expected_span_text": "Julius J. Epstein, Philip G. Epstein and Howard Koch"}
+{"question": "What is the genre of Pulp Fiction?", "answer": "Pulp Fiction is a crime film.", "expected_span_text": "crime film", "note": "rule keeps an extra word beyond the bare answer (noun)"}
+{"question": "What sport does Serena Williams play?", "answer": "Tennis.", "expected_span_text": "Tennis"}
+{"question": "In what city was Franz Kafka born?", "answer": "Prague, in what is now the Czech Republic.", "expected_span_text": "now the Czech Republic", "note": "the question word 'what' splits the answer; the 3-content-word run after it beats 'Prague, in' (1); span misses the answer"}
+{"question": "Who founded Rome?", "answer": "According to legend, Romulus.", "expected_span_text": "According to legend, Romulus", "note": "rule keeps an extra word beyond the bare answer (hedge)"}
+{"question": "What is the capital of Peru?", "answer": "Lima is the capital.", "expected_span_text": "Lima"}
+{"question": "What is the birth year of Nelson Mandela?", "answer": "Nelson Mandela was born in 1918.", "expected_span_text": "born in 1918", "note": "rule keeps an extra word beyond the bare answer ('born in')"}
+{"question": "Who was the man behind The Chipmunks?", "answer": "Ross Bagdasarian Sr. was the man behind The Chipmunks.", "expected_span_text": "Ross Bagdasarian Sr"}
+{"question": "How many players are on a soccer team on the field?", "answer": "Eleven players.", "expected_span_text": "Eleven"}
+{"question": "In which year did the Titanic sink?", "answer": "1912.", "expected_span_text": "1912"}
+{"question": "Which element has the chemical symbol Fe?", "answer": "Iron.", "expected_span_text": "Iron"}
+{"question": "Who painted the Mona Lisa?", "answer": "Leonardo da Vinci painted it.", "expected_span_text": "Leonardo da Vinci"}
+{"question": "What is the largest planet in our solar system?", "answer": "Jupiter is the largest planet.", "expected_span_text": "Jupiter"}
+{"question": "Which city hosted the 1996 Summer Olympics?", "answer": "Atlanta, Georgia, hosted the 1996 Summer Olympics.", "expected_span_text": "Atlanta, Georgia", "note": "rule keeps an extra word beyond the bare answer (state)"}
+{"question": "Who wrote the novel Pride and Prejudice?", "answer": "Jane Austen.", "expected_span_text": "Jane Austen"}
+{"question": "What is the chemical symbol for gold?", "answer": "Au", "expected_span_text": "Au"}
+{"question": "Which country has the city of Timbuktu?", "answer": "It is in Mali.", "expected_span_text": "Mali"}
+{"question": "How many sides does a hexagon have?", "answer": "A hexagon has six sides.", "expected_span_text": "has six", "note": "rule keeps an extra word beyond the bare answer (verb 'has' is not a stopword)"}
+{"question": "Who was the first person to walk on the moon?", "answer": "Neil Armstrong.", "expected_span_text": "Neil Armstrong"}
+{"question": "What is the capital of Canada?", "answer": "Ottawa is the capital of Canada.", "expected_span_text": "Ottawa"}
+{"question": "Which Shakespeare play features the character Iago?", "answer": "Othello.", "expected_span_text": "Othello"}
+{"question": "In what year did World War I begin?", "answer": "It began in 1914.", "expected_span_text": "began in 1914", "note": "rule keeps the verb 'began' before the answer"}
+{"question": "What is the boiling point of water in Celsius?", "answer": "100 degrees.", "expected_span_text": "100 degrees", "note": "unit kept with the number"}
+{"question": "Who directed the film Psycho?", "answer": "Alfred Hitchcock.", "expected_span_text": "Alfred Hitchcock"}
+{"question": "Which river flows through Cairo?", "answer": "The Nile.", "expected_span_text": "Nile"}
+{"question": "What is the national animal of Scotland?", "answer": "The unicorn is Scotland's national animal.", "expected_span_text": "unicorn"}
+{"question": "How many continents are there?", "answer": "There are seven.", "expected_span_text": "seven"}
+{"question": "Which planet is known as the Red Planet?", "answer": "Mars.", "expected_span_text": "Mars"}
+{"question": "Who sang 'Bohemian Rhapsody'?", "answer": "Queen did.", "expected_span_text": "Queen did", "note": "rule keeps an extra word beyond the bare answer (auxiliary 'did')"}
+{"question": "What year did the Berlin Wall fall?", "answer": "In 1989, the Berlin Wall fell.", "expected_span_text": "1989"}
+{"question": "Who is the Greek god of the sea?", "answer": "Poseidon is the Greek god of the sea.", "expected_span_text": "Poseidon"}
+{"question": "What is the currency of Japan?", "answer": "The yen.", "expected_span_text": "yen"}
+{"question": "What is Scotland's national animal?", "answer": "The unicorn is Scotland's national animal.", "expected_span_text": "unicorn"}
+{"question": "What is the capital of France?", "answer": "The capital of France is **Paris**.", "expected_span_text": "Paris", "note": "markdown stripped from both ends of the span (M1)"}
+{"question": "The Piano Teacher was written by whom?", "answer": "The Piano Teacher was written by \"Elfriede Jelinek\".", "expected_span_text": "Elfriede Jelinek", "note": "quotes stripped from both ends of the span (M1)"}
+{"question": "What is the largest loch of Scotland's?", "answer": "Loch Lomond in Scotland.", "expected_span_text": "Lomond", "note": "question possessive before final punctuation still covers the bare word (T3)"}
+{"question": "What did Rankin do?", "answer": "Politician, like Rankin's.", "expected_span_text": "Politician, like", "note": "answer possessive before final punctuation is in the question (T3)"}

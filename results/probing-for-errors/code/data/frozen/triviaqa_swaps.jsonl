@@ -1,0 +1,1444 @@
+{"qid": "tqa:bb_1064", "swap": "Inception", "distractor": "Alice in Wonderland"}
+{"qid": "tqa:bb_1189", "swap": "Athos", "distractor": "Porthos"}
+{"qid": "tqa:bb_121", "swap": "First", "distractor": "Final"}
+{"qid": "tqa:bb_1292", "swap": "August", "distractor": "November"}
+{"qid": "tqa:bb_1339", "swap": "Necklace", "distractor": "Bracelet"}
+{"qid": "tqa:bb_1341", "swap": "Norway", "distractor": "Iceland"}
+{"qid": "tqa:bb_1372", "swap": "Clouds", "distractor": "Storms"}
+{"qid": "tqa:bb_1464", "swap": "Green", "distractor": "Yellow"}
+{"qid": "tqa:bb_1657", "swap": "Lily", "distractor": "Fern"}
+{"qid": "tqa:bb_1960", "swap": "Parliament", "distractor": "University"}
+{"qid": "tqa:bb_198", "swap": "Grangemouth", "distractor": "Fawley"}
+{"qid": "tqa:bb_1982", "swap": "Southern Africa", "distractor": "Central Asia"}
+{"qid": "tqa:bb_2174", "swap": "Aston Martin", "distractor": "Volvo Cars"}
+{"qid": "tqa:bb_2266", "swap": "Great Plague", "distractor": "Spanish Flu"}
+{"qid": "tqa:bb_2267", "swap": "Bow", "distractor": "Keel"}
+{"qid": "tqa:bb_2321", "swap": "Golden", "distractor": "Silver"}
+{"qid": "tqa:bb_2563", "swap": "Dragon", "distractor": "Tiger"}
+{"qid": "tqa:bb_2583", "swap": "Televisions", "distractor": "Laptops"}
+{"qid": "tqa:bb_2627", "swap": "Violin", "distractor": "Clarinet"}
+{"qid": "tqa:bb_2650", "swap": "Staten Island", "distractor": "Brooklyn"}
+{"qid": "tqa:bb_2689", "swap": "Asia", "distractor": "South America"}
+{"qid": "tqa:bb_2831", "swap": "Gauntlet", "distractor": "Paw"}
+{"qid": "tqa:bb_3006", "swap": "Winter", "distractor": "Glaciation"}
+{"qid": "tqa:bb_3143", "swap": "Draughts", "distractor": "Bridge"}
+{"qid": "tqa:bb_3219", "swap": "Laryngitis", "distractor": "Tonsillitis"}
+{"qid": "tqa:bb_3332", "swap": "Horizontal", "distractor": "Lateral"}
+{"qid": "tqa:bb_3384", "swap": "Sam Allardyce", "distractor": "Roy Hodgson"}
+{"qid": "tqa:bb_3413", "swap": "Japan", "distractor": "India"}
+{"qid": "tqa:bb_3515", "swap": "Sumerian", "distractor": "Greek"}
+{"qid": "tqa:bb_3530", "swap": "Two", "distractor": "Four"}
+{"qid": "tqa:bb_3574", "swap": "Flatbread", "distractor": "Tart"}
+{"qid": "tqa:bb_3592", "swap": "Follower", "distractor": "Teacher"}
+{"qid": "tqa:bb_3702", "swap": "Ammonia", "distractor": "Acid"}
+{"qid": "tqa:bb_3706", "swap": "Raid", "distractor": "Skirmish"}
+{"qid": "tqa:bb_3732", "swap": "Lens", "distractor": "Vision"}
+{"qid": "tqa:bb_3775", "swap": "Workshop", "distractor": "Market"}
+{"qid": "tqa:bb_3778", "swap": "E major", "distractor": "G major"}
+{"qid": "tqa:bb_3805", "swap": "Dances", "distractor": "Songs"}
+{"qid": "tqa:bb_3814", "swap": "Clavicembalo", "distractor": "Organo"}
+{"qid": "tqa:bb_3870", "swap": "Antwerp", "distractor": "Bruges"}
+{"qid": "tqa:bb_3899", "swap": "Trap", "distractor": "Gully"}
+{"qid": "tqa:bb_3905", "swap": "Laurel", "distractor": "Palm"}
+{"qid": "tqa:bb_3916", "swap": "Pole vault", "distractor": "Triathlon"}
+{"qid": "tqa:bb_3944", "swap": "Traveller", "distractor": "Flyer"}
+{"qid": "tqa:bb_3998", "swap": "Independence Day", "distractor": "Harvest Festival"}
+{"qid": "tqa:bb_4025", "swap": "Royal Albert Hall", "distractor": "Kew Gardens"}
+{"qid": "tqa:bb_4204", "swap": "Germany", "distractor": "Austria"}
+{"qid": "tqa:bb_4289", "swap": "Engine", "distractor": "Pump"}
+{"qid": "tqa:bb_4319", "swap": "Mind reader", "distractor": "Truth serum"}
+{"qid": "tqa:bb_4342", "swap": "Greece", "distractor": "Italy"}
+{"qid": "tqa:bb_4441", "swap": "Portugal", "distractor": "Spain"}
+{"qid": "tqa:bb_4543", "swap": "Short", "distractor": "Dummy"}
+{"qid": "tqa:bb_4688", "swap": "Mars", "distractor": "Neptune"}
+{"qid": "tqa:bb_4879", "swap": "Bull", "distractor": "Eagle"}
+{"qid": "tqa:bb_4898", "swap": "Painting", "distractor": "Dance"}
+{"qid": "tqa:bb_4931", "swap": "Flag", "distractor": "Paver"}
+{"qid": "tqa:bb_500", "swap": "Collarbone", "distractor": "Kneecap"}
+{"qid": "tqa:bb_5043", "swap": "Samsung Galaxy S5", "distractor": "Google Nexus 6"}
+{"qid": "tqa:bb_5087", "swap": "Cotopaxi", "distractor": "Mount Everest"}
+{"qid": "tqa:bb_5125", "swap": "Jupiter, Saturn, Uranus, Neptune", "distractor": "Venus, Earth, Mars, Jupiter"}
+{"qid": "tqa:bb_5199", "swap": "Mohawk", "distractor": "Pompadour"}
+{"qid": "tqa:bb_5291", "swap": "Ringgit", "distractor": "Baht"}
+{"qid": "tqa:bb_5317", "swap": "Swan Lake", "distractor": "Sleeping Beauty"}
+{"qid": "tqa:bb_5330", "swap": "Black Sea", "distractor": "Dead Sea"}
+{"qid": "tqa:bb_5532", "swap": "Annexed", "distractor": "Occupied"}
+{"qid": "tqa:bb_5540", "swap": "Singapore", "distractor": "Brazil"}
+{"qid": "tqa:bb_563", "swap": "Eczema", "distractor": "Psoriasis"}
+{"qid": "tqa:bb_5659", "swap": "United States", "distractor": "Australia"}
+{"qid": "tqa:bb_5721", "swap": "Athena", "distractor": "Hera"}
+{"qid": "tqa:bb_5737", "swap": "Michael McKean", "distractor": "Christopher Guest"}
+{"qid": "tqa:bb_5888", "swap": "Linen cloth", "distractor": "Silk fabric"}
+{"qid": "tqa:bb_5972", "swap": "Wrestling", "distractor": "Fencing"}
+{"qid": "tqa:bb_6229", "swap": "Arsenic", "distractor": "Strychnine"}
+{"qid": "tqa:bb_6248", "swap": "Silvio Berlusconi", "distractor": "Ted Cruz"}
+{"qid": "tqa:bb_6462", "swap": "Fat", "distractor": "Calcium"}
+{"qid": "tqa:bb_6487", "swap": "Cones", "distractor": "Spores"}
+{"qid": "tqa:bb_6493", "swap": "Payment Advance Excluded", "distractor": "Property Agreed Exempt"}
+{"qid": "tqa:bb_6613", "swap": "Henry the Eighth", "distractor": "Charles the First"}
+{"qid": "tqa:bb_6747", "swap": "Ounce", "distractor": "Carat"}
+{"qid": "tqa:bb_6875", "swap": "Adolf Eichmann", "distractor": "Maurice Papon"}
+{"qid": "tqa:bb_6881", "swap": "Silicon", "distractor": "Manganese"}
+{"qid": "tqa:bb_7225", "swap": "Ovaries", "distractor": "Uterus"}
+{"qid": "tqa:bb_7282", "swap": "Tico", "distractor": "Swiper"}
+{"qid": "tqa:bb_743", "swap": "Norway", "distractor": "Italy"}
+{"qid": "tqa:bb_7602", "swap": "Trumpet", "distractor": "Guitar"}
+{"qid": "tqa:bb_7801", "swap": "Before Night Falls", "distractor": "Basquiat"}
+{"qid": "tqa:bb_7940", "swap": "Margaret Beckett", "distractor": "Edwina Currie"}
+{"qid": "tqa:bb_7976", "swap": "G", "distractor": "B"}
+{"qid": "tqa:bb_7983", "swap": "Professor", "distractor": "Wizard"}
+{"qid": "tqa:bb_8072", "swap": "Bret Michaels", "distractor": "Steven Tyler"}
+{"qid": "tqa:bb_8179", "swap": "Nectar", "distractor": "Seeds"}
+{"qid": "tqa:bb_8190", "swap": "Francois Mitterrand", "distractor": "Jacques Chirac"}
+{"qid": "tqa:bb_8203", "swap": "Habsburg", "distractor": "Bourbon"}
+{"qid": "tqa:bb_8232", "swap": "Grease", "distractor": "Cabaret"}
+{"qid": "tqa:bb_8318", "swap": "Hate", "distractor": "Anger"}
+{"qid": "tqa:bb_8498", "swap": "Basilica", "distractor": "Ziggurat"}
+{"qid": "tqa:bb_8563", "swap": "Rainforest Alliance", "distractor": "Organic"}
+{"qid": "tqa:bb_8585", "swap": "Lachlan Murdoch", "distractor": "Elisabeth Murdoch"}
+{"qid": "tqa:bb_8590", "swap": "Leonard Nimoy", "distractor": "Peter Wyngarde"}
+{"qid": "tqa:bb_8691", "swap": "Captain Slow", "distractor": "The Hamster"}
+{"qid": "tqa:bb_879", "swap": "Moth", "distractor": "Beetle"}
+{"qid": "tqa:bb_8857", "swap": "Wally", "distractor": "Asok"}
+{"qid": "tqa:bb_8893", "swap": "Breastbone", "distractor": "Keel"}
+{"qid": "tqa:bb_89", "swap": "Piper Alpha", "distractor": "Ocean Ranger"}
+{"qid": "tqa:bb_892", "swap": "Wales", "distractor": "Norway"}
+{"qid": "tqa:bb_8977", "swap": "Ivan the Terrible", "distractor": "Nicholas the Second"}
+{"qid": "tqa:bb_9001", "swap": "Trumpet", "distractor": "Clarinet"}
+{"qid": "tqa:bb_9114", "swap": "Ceres", "distractor": "Haumea"}
+{"qid": "tqa:bb_9251", "swap": "Fish", "distractor": "Bacteria"}
+{"qid": "tqa:bb_9261", "swap": "Salmon", "distractor": "Trout"}
+{"qid": "tqa:bb_9418", "swap": "The Capitol", "distractor": "The Pentagon"}
+{"qid": "tqa:bb_9499", "swap": "Ten plus three", "distractor": "Nine plus four"}
+{"qid": "tqa:bb_956", "swap": "PlayStation Move", "distractor": "Wii Remote"}
+{"qid": "tqa:bt_1014", "swap": "No", "distractor": "Incorrect"}
+{"qid": "tqa:bt_1085", "swap": "HMS Sheffield", "distractor": "Atlantic Conveyor"}
+{"qid": "tqa:bt_1114", "swap": "Sally Morgan", "distractor": "Jacqui Smith"}
+{"qid": "tqa:bt_1232", "swap": "Ignatius", "distractor": "Cornelius"}
+{"qid": "tqa:bt_145", "swap": "Trumpet", "distractor": "Clarinet"}
+{"qid": "tqa:bt_1488", "swap": "Beatrice Foster", "distractor": "Margaret Hayes"}
+{"qid": "tqa:bt_1545", "swap": "Egypt", "distractor": "Macedonia"}
+{"qid": "tqa:bt_1591", "swap": "Primrose", "distractor": "Angela"}
+{"qid": "tqa:bt_1659", "swap": "Duran Duran", "distractor": "Spandau Ballet"}
+{"qid": "tqa:bt_1712", "swap": "Futch", "distractor": "Rooney"}
+{"qid": "tqa:bt_1833", "swap": "Cheshire", "distractor": "Yorkshire"}
+{"qid": "tqa:bt_1896", "swap": "Raith Rovers", "distractor": "Kilmarnock"}
+{"qid": "tqa:bt_1998", "swap": "Duck", "distractor": "Goose"}
+{"qid": "tqa:bt_2064", "swap": "Boston", "distractor": "Philadelphia"}
+{"qid": "tqa:bt_2106", "swap": "Teeth", "distractor": "Tonsils"}
+{"qid": "tqa:bt_2111", "swap": "Nova Scotia", "distractor": "New Brunswick"}
+{"qid": "tqa:bt_2125", "swap": "Massachusetts", "distractor": "New Jersey"}
+{"qid": "tqa:bt_2132", "swap": "Clint Walker", "distractor": "James Garner"}
+{"qid": "tqa:bt_2235", "swap": "Heimaey", "distractor": "Eldey"}
+{"qid": "tqa:bt_2248", "swap": "Maundy Thursday", "distractor": "Good Friday"}
+{"qid": "tqa:bt_226", "swap": "Elbow", "distractor": "Wrist"}
+{"qid": "tqa:bt_2314", "swap": "England", "distractor": "Scotland"}
+{"qid": "tqa:bt_2348", "swap": "High jump", "distractor": "Javelin"}
+{"qid": "tqa:bt_239", "swap": "Circle of Life", "distractor": "Beauty and the Beast"}
+{"qid": "tqa:bt_2403", "swap": "George Roberts", "distractor": "Ernest Hall"}
+{"qid": "tqa:bt_2428", "swap": "Royal Birkdale", "distractor": "Carnoustie"}
+{"qid": "tqa:bt_2434", "swap": "Albania", "distractor": "Serbia"}
+{"qid": "tqa:bt_2598", "swap": "Pear", "distractor": "Plum"}
+{"qid": "tqa:bt_2623", "swap": "Mother's Day", "distractor": "Armistice Day"}
+{"qid": "tqa:bt_2646", "swap": "Musk", "distractor": "Civet"}
+{"qid": "tqa:bt_2750", "swap": "Madrid", "distractor": "Valencia"}
+{"qid": "tqa:bt_2875", "swap": "Lincolnshire", "distractor": "Derbyshire"}
+{"qid": "tqa:bt_303", "swap": "Peter Scudamore", "distractor": "Richard Dunwoody"}
+{"qid": "tqa:bt_3116", "swap": "Lidar", "distractor": "Echoscope"}
+{"qid": "tqa:bt_3225", "swap": "Manic Street Preachers", "distractor": "Catatonia"}
+{"qid": "tqa:bt_3237", "swap": "Walking in the Air", "distractor": "Silent Night"}
+{"qid": "tqa:bt_3257", "swap": "Sophie Marceau", "distractor": "Halle Berry"}
+{"qid": "tqa:bt_3601", "swap": "Heavy snowfall", "distractor": "National rail strike"}
+{"qid": "tqa:bt_3739", "swap": "Stripes", "distractor": "Polka dots"}
+{"qid": "tqa:bt_3743", "swap": "The Times", "distractor": "The Red Cross"}
+{"qid": "tqa:bt_3777", "swap": "The Mojito", "distractor": "The Martini"}
+{"qid": "tqa:bt_3973", "swap": "Harrods", "distractor": "Liberty"}
+{"qid": "tqa:bt_4053", "swap": "Television", "distractor": "Taxi"}
+{"qid": "tqa:bt_4088", "swap": "Bob Hawke", "distractor": "John Howard"}
+{"qid": "tqa:bt_4096", "swap": "Hard Times", "distractor": "Oliver Twist"}
+{"qid": "tqa:bt_4229", "swap": "Help!", "distractor": "Magical Mystery Tour"}
+{"qid": "tqa:bt_4289", "swap": "Greek", "distractor": "Italian"}
+{"qid": "tqa:bt_4342", "swap": "Whitney Houston", "distractor": "Cher"}
+{"qid": "tqa:bt_556", "swap": "Cleveland", "distractor": "Cincinnati"}
+{"qid": "tqa:bt_620", "swap": "Stour", "distractor": "Blackwater"}
+{"qid": "tqa:bt_651", "swap": "Gravlax", "distractor": "Surstromming"}
+{"qid": "tqa:bt_682", "swap": "Jem Mace", "distractor": "Tom Smith"}
+{"qid": "tqa:bt_747", "swap": "Barings", "distractor": "Schroders"}
+{"qid": "tqa:bt_75", "swap": "Paul Rutherford", "distractor": "Boy George"}
+{"qid": "tqa:bt_795", "swap": "Goats", "distractor": "Pigs"}
+{"qid": "tqa:bt_873", "swap": "Lakenheath", "distractor": "Molesworth"}
+{"qid": "tqa:bt_97", "swap": "Paddle", "distractor": "Oar"}
+{"qid": "tqa:bt_999", "swap": "Steppenwolf", "distractor": "Creedence Clearwater Revival"}
+{"qid": "tqa:dpql_1059", "swap": "Barium", "distractor": "Calcium"}
+{"qid": "tqa:dpql_1224", "swap": "Housefly", "distractor": "Mosquito"}
+{"qid": "tqa:dpql_135", "swap": "MI6", "distractor": "GCHQ"}
+{"qid": "tqa:dpql_1410", "swap": "Monet", "distractor": "Degas"}
+{"qid": "tqa:dpql_1428", "swap": "Nitrogen", "distractor": "Hydrogen"}
+{"qid": "tqa:dpql_1443", "swap": "Michael Faraday", "distractor": "James Clerk Maxwell"}
+{"qid": "tqa:dpql_1491", "swap": "THE WALL", "distractor": "WISH YOU WERE HERE"}
+{"qid": "tqa:dpql_1669", "swap": "Finnish", "distractor": "Estonian"}
+{"qid": "tqa:dpql_1695", "swap": "Suez Canal", "distractor": "Kiel Canal"}
+{"qid": "tqa:dpql_1728", "swap": "Emergency Powers Act", "distractor": "Official Secrets Act"}
+{"qid": "tqa:dpql_1799", "swap": "Deep Impact", "distractor": "Independence Day"}
+{"qid": "tqa:dpql_2064", "swap": "Ink", "distractor": "Leather"}
+{"qid": "tqa:dpql_2098", "swap": "Furlong", "distractor": "Rod"}
+{"qid": "tqa:dpql_2134", "swap": "Beetles", "distractor": "Grasshoppers"}
+{"qid": "tqa:dpql_2144", "swap": "Portugal", "distractor": "Italy"}
+{"qid": "tqa:dpql_2188", "swap": "Bagpuss", "distractor": "The Wombles"}
+{"qid": "tqa:dpql_2190", "swap": "ROBERT WEBB", "distractor": "RICHARD AYOADE"}
+{"qid": "tqa:dpql_2209", "swap": "AMY", "distractor": "ZOIDBERG"}
+{"qid": "tqa:dpql_2287", "swap": "A Bow Tie", "distractor": "A Garland"}
+{"qid": "tqa:dpql_2349", "swap": "Morgan Freeman", "distractor": "Richard Harris"}
+{"qid": "tqa:dpql_2455", "swap": "Edith Cavell", "distractor": "Marie Curie"}
+{"qid": "tqa:dpql_2538", "swap": "Bow Ties", "distractor": "Tubes"}
+{"qid": "tqa:dpql_259", "swap": "Battle of Waterloo", "distractor": "Battle of Borodino"}
+{"qid": "tqa:dpql_263", "swap": "Pretty Woman", "distractor": "Crying"}
+{"qid": "tqa:dpql_2643", "swap": "Lincoln", "distractor": "Durham"}
+{"qid": "tqa:dpql_2645", "swap": "Sir Lancelot", "distractor": "Sir Gawain"}
+{"qid": "tqa:dpql_2724", "swap": "Pr", "distractor": "Pu"}
+{"qid": "tqa:dpql_2767", "swap": "WHITBY", "distractor": "BRIDLINGTON"}
+{"qid": "tqa:dpql_2798", "swap": "Atlantis", "distractor": "Avalon"}
+{"qid": "tqa:dpql_2821", "swap": "Devon", "distractor": "Dorset"}
+{"qid": "tqa:dpql_2831", "swap": "Fox", "distractor": "Otter"}
+{"qid": "tqa:dpql_2881", "swap": "Daisy", "distractor": "Pea"}
+{"qid": "tqa:dpql_2894", "swap": "Dancing Brave", "distractor": "Slip Anchor"}
+{"qid": "tqa:dpql_2929", "swap": "THE WHO", "distractor": "THE ZOMBIES"}
+{"qid": "tqa:dpql_2948", "swap": "Greeks", "distractor": "Armenians"}
+{"qid": "tqa:dpql_2973", "swap": "ASTRONOMY", "distractor": "GEOLOGY"}
+{"qid": "tqa:dpql_3061", "swap": "James Gregory", "distractor": "Colin Maclaurin"}
+{"qid": "tqa:dpql_3092", "swap": "Alan Bennett", "distractor": "Tom Sharpe"}
+{"qid": "tqa:dpql_3227", "swap": "PHILIP", "distractor": "OSWALD"}
+{"qid": "tqa:dpql_331", "swap": "Salt", "distractor": "Rice"}
+{"qid": "tqa:dpql_3319", "swap": "Arc", "distractor": "Circle"}
+{"qid": "tqa:dpql_3461", "swap": "Ed Bishop", "distractor": "Donald Gray"}
+{"qid": "tqa:dpql_3496", "swap": "Wine", "distractor": "Bread"}
+{"qid": "tqa:dpql_3555", "swap": "THIRD", "distractor": "FIFTH"}
+{"qid": "tqa:dpql_356", "swap": "Ted Hughes", "distractor": "Seamus Heaney"}
+{"qid": "tqa:dpql_3578", "swap": "Oliver Twist", "distractor": "David Copperfield"}
+{"qid": "tqa:dpql_3579", "swap": "Nightingale", "distractor": "Owl"}
+{"qid": "tqa:dpql_3726", "swap": "Good Will Hunting", "distractor": "Dangerous Minds"}
+{"qid": "tqa:dpql_3855", "swap": "Swansea", "distractor": "Bridgend"}
+{"qid": "tqa:dpql_3890", "swap": "EMPATHY", "distractor": "CHARITY"}
+{"qid": "tqa:dpql_4069", "swap": "Christian Lacroix", "distractor": "Karl Lagerfeld"}
+{"qid": "tqa:dpql_4094", "swap": "ROTARY INTERNATIONAL", "distractor": "PROBUS"}
+{"qid": "tqa:dpql_4129", "swap": "JONI MITCHELL", "distractor": "CAROLE KING"}
+{"qid": "tqa:dpql_4226", "swap": "Dove", "distractor": "Robin"}
+{"qid": "tqa:dpql_4234", "swap": "The Limits to Growth", "distractor": "A Sand County Almanac"}
+{"qid": "tqa:dpql_4237", "swap": "Mr Steed", "distractor": "Mr Mainwaring"}
+{"qid": "tqa:dpql_424", "swap": "MUMBAI", "distractor": "DELHI"}
+{"qid": "tqa:dpql_4280", "swap": "Orac", "distractor": "Mother"}
+{"qid": "tqa:dpql_4418", "swap": "MARCH", "distractor": "NOVEMBER"}
+{"qid": "tqa:dpql_4428", "swap": "DELPHINIUM", "distractor": "FOXGLOVE"}
+{"qid": "tqa:dpql_452", "swap": "Between the VERTEBRAE", "distractor": "In the THIGH"}
+{"qid": "tqa:dpql_4551", "swap": "Roald Dahl", "distractor": "Julia Donaldson"}
+{"qid": "tqa:dpql_4668", "swap": "Mercia", "distractor": "Wessex"}
+{"qid": "tqa:dpql_4681", "swap": "Shirley Bassey", "distractor": "Tom Jones"}
+{"qid": "tqa:dpql_4687", "swap": "Severn", "distractor": "Usk"}
+{"qid": "tqa:dpql_4703", "swap": "Dragons' Den", "distractor": "Countdown"}
+{"qid": "tqa:dpql_475", "swap": "SODIUM CHLORIDE", "distractor": "MAGNESIUM SULPHATE"}
+{"qid": "tqa:dpql_4807", "swap": "Gus Poyet", "distractor": "Sam Allardyce"}
+{"qid": "tqa:dpql_481", "swap": "PERSEUS", "distractor": "PATROCLUS"}
+{"qid": "tqa:dpql_4859", "swap": "A Soup", "distractor": "A Salad"}
+{"qid": "tqa:dpql_4977", "swap": "Balearic Islands", "distractor": "Cape Verde"}
+{"qid": "tqa:dpql_4986", "swap": "Booklouse", "distractor": "Springtail"}
+{"qid": "tqa:dpql_5058", "swap": "Jack Stapleton", "distractor": "John Clay"}
+{"qid": "tqa:dpql_5071", "swap": "Mull of Kintyre", "distractor": "Bohemian Rhapsody"}
+{"qid": "tqa:dpql_5164", "swap": "MACAVITY", "distractor": "SKIMBLESHANKS"}
+{"qid": "tqa:dpql_5223", "swap": "RHYL", "distractor": "CONWY"}
+{"qid": "tqa:dpql_5239", "swap": "CHISHOLM", "distractor": "BECKHAM"}
+{"qid": "tqa:dpql_5255", "swap": "PROPER", "distractor": "COLLECTIVE"}
+{"qid": "tqa:dpql_5313", "swap": "Vienna", "distractor": "Linz"}
+{"qid": "tqa:dpql_5360", "swap": "William the Conqueror", "distractor": "Richard I"}
+{"qid": "tqa:dpql_5551", "swap": "Cork", "distractor": "Belfast"}
+{"qid": "tqa:dpql_5647", "swap": "Singapore", "distractor": "Shanghai"}
+{"qid": "tqa:dpql_5675", "swap": "Promethium", "distractor": "Astatine"}
+{"qid": "tqa:dpql_5707", "swap": "Hibernating", "distractor": "Brumation"}
+{"qid": "tqa:dpql_5765", "swap": "Lao Tzu", "distractor": "Mencius"}
+{"qid": "tqa:dpql_5784", "swap": "Aberdonian", "distractor": "Glaswegian"}
+{"qid": "tqa:dpql_5795", "swap": "MARS", "distractor": "MERCURY"}
+{"qid": "tqa:dpql_5896", "swap": "Lewis Carroll", "distractor": "Hilaire Belloc"}
+{"qid": "tqa:dpql_590", "swap": "Benny Hill", "distractor": "Paul Whitehouse"}
+{"qid": "tqa:dpql_6097", "swap": "Latvia", "distractor": "Finland"}
+{"qid": "tqa:dpql_6289", "swap": "Margaret Thatcher", "distractor": "Barbara Castle"}
+{"qid": "tqa:dpql_680", "swap": "Admiral Insurance", "distractor": "Moneysupermarket"}
+{"qid": "tqa:dpql_743", "swap": "Singing", "distractor": "Sleeping"}
+{"qid": "tqa:dpql_798", "swap": "Richter Scale", "distractor": "Beaufort Scale"}
+{"qid": "tqa:dpql_827", "swap": "The Killing", "distractor": "Borgen"}
+{"qid": "tqa:jp_1021", "swap": "Television", "distractor": "Tape"}
+{"qid": "tqa:jp_1022", "swap": "Joseph Goebbels", "distractor": "Heinrich Himmler"}
+{"qid": "tqa:jp_1058", "swap": "Maximus", "distractor": "Flamma"}
+{"qid": "tqa:jp_1181", "swap": "Switzerland", "distractor": "Austria"}
+{"qid": "tqa:jp_1240", "swap": "Sharks", "distractor": "Skates"}
+{"qid": "tqa:jp_1257", "swap": "Port Towns", "distractor": "Market Towns"}
+{"qid": "tqa:jp_1288", "swap": "Gordon Ramsay", "distractor": "Rachael Ray"}
+{"qid": "tqa:jp_1393", "swap": "Terraria", "distractor": "Roblox"}
+{"qid": "tqa:jp_1476", "swap": "Roman Holiday", "distractor": "Funny Face"}
+{"qid": "tqa:jp_1576", "swap": "Wudang", "distractor": "Emei"}
+{"qid": "tqa:jp_1578", "swap": "Chemist", "distractor": "Biologist"}
+{"qid": "tqa:jp_1658", "swap": "Senate", "distractor": "Circus Maximus"}
+{"qid": "tqa:jp_1699", "swap": "Egypt", "distractor": "Ethiopia"}
+{"qid": "tqa:jp_1928", "swap": "Vans", "distractor": "Reebok"}
+{"qid": "tqa:jp_1979", "swap": "Yamato", "distractor": "Hinomaru"}
+{"qid": "tqa:jp_2002", "swap": "Explorer 1", "distractor": "Vostok 1"}
+{"qid": "tqa:jp_2035", "swap": "Egypt", "distractor": "Romania"}
+{"qid": "tqa:jp_2054", "swap": "The Daily Planet", "distractor": "The Daily Globe"}
+{"qid": "tqa:jp_2062", "swap": "Berlin", "distractor": "Hamburg"}
+{"qid": "tqa:jp_2183", "swap": "Porcelain", "distractor": "Clocks"}
+{"qid": "tqa:jp_2224", "swap": "Germany", "distractor": "Russia"}
+{"qid": "tqa:jp_2252", "swap": "Chicago", "distractor": "Madrid"}
+{"qid": "tqa:jp_243", "swap": "Libya", "distractor": "Iraq"}
+{"qid": "tqa:jp_2490", "swap": "Thomas Huxley", "distractor": "Alfred Wallace"}
+{"qid": "tqa:jp_2492", "swap": "Arthur Schopenhauer", "distractor": "Karl Marx"}
+{"qid": "tqa:jp_2596", "swap": "Livia", "distractor": "Octavia"}
+{"qid": "tqa:jp_2733", "swap": "Progressive", "distractor": "State Farm"}
+{"qid": "tqa:jp_2847", "swap": "Malaysia", "distractor": "Philippines"}
+{"qid": "tqa:jp_2861", "swap": "Schroeder", "distractor": "Snoopy"}
+{"qid": "tqa:jp_2919", "swap": "Thomas Edison", "distractor": "Samuel Morse"}
+{"qid": "tqa:jp_2971", "swap": "Star Wars", "distractor": "Alien"}
+{"qid": "tqa:jp_3077", "swap": "Merry-go-round", "distractor": "Slide"}
+{"qid": "tqa:jp_3095", "swap": "Lie", "distractor": "Gamble"}
+{"qid": "tqa:jp_3159", "swap": "Phoenix", "distractor": "Salt Lake City"}
+{"qid": "tqa:jp_3165", "swap": "Lee", "distractor": "Park"}
+{"qid": "tqa:jp_321", "swap": "Comcast", "distractor": "Viacom"}
+{"qid": "tqa:jp_3278", "swap": "Chickpea", "distractor": "Black bean"}
+{"qid": "tqa:jp_3282", "swap": "Pen", "distractor": "Doe"}
+{"qid": "tqa:jp_3321", "swap": "Mahogany", "distractor": "Rosewood"}
+{"qid": "tqa:jp_3344", "swap": "Venice", "distractor": "Milan"}
+{"qid": "tqa:jp_3355", "swap": "Argentina", "distractor": "Chile"}
+{"qid": "tqa:jp_338", "swap": "The Northern Alliance", "distractor": "Al-Qaeda"}
+{"qid": "tqa:jp_3390", "swap": "Cellos", "distractor": "Guitars"}
+{"qid": "tqa:jp_3393", "swap": "Alabama", "distractor": "Tennessee"}
+{"qid": "tqa:jp_3474", "swap": "Nova", "distractor": "The Universe"}
+{"qid": "tqa:jp_3476", "swap": "Japan", "distractor": "The United States"}
+{"qid": "tqa:jp_3591", "swap": "Ethiopia", "distractor": "Lebanon"}
+{"qid": "tqa:jp_3609", "swap": "The Gherkin", "distractor": "Tower 42"}
+{"qid": "tqa:jp_3704", "swap": "Kangaroo Island", "distractor": "Melville Island"}
+{"qid": "tqa:jp_3747", "swap": "Gothenburg", "distractor": "Helsingborg"}
+{"qid": "tqa:jp_3754", "swap": "Italy", "distractor": "Turkey"}
+{"qid": "tqa:jp_3802", "swap": "Croatia", "distractor": "Norway"}
+{"qid": "tqa:jp_3841", "swap": "Goatee", "distractor": "Handlebar moustache"}
+{"qid": "tqa:jp_398", "swap": "a Rabbit", "distractor": "an Owl"}
+{"qid": "tqa:jp_4005", "swap": "Malekith", "distractor": "Surtur"}
+{"qid": "tqa:jp_4127", "swap": "Love Is an Open Door", "distractor": "Do You Want to Build a Snowman"}
+{"qid": "tqa:jp_4300", "swap": "Lime juice", "distractor": "Caffeine"}
+{"qid": "tqa:jp_4314", "swap": "Opium poppy", "distractor": "Coca"}
+{"qid": "tqa:jp_4355", "swap": "Dow Jones", "distractor": "Nikkei 225"}
+{"qid": "tqa:jp_4376", "swap": "Vaseline", "distractor": "Grease"}
+{"qid": "tqa:jp_4425", "swap": "Joe Pesci", "distractor": "Martin Short"}
+{"qid": "tqa:jp_4544", "swap": "Blue Water Bridge", "distractor": "Ambassador Bridge"}
+{"qid": "tqa:jp_570", "swap": "Brussels", "distractor": "Bergen"}
+{"qid": "tqa:jp_630", "swap": "Han Solo", "distractor": "Lando Calrissian"}
+{"qid": "tqa:jp_671", "swap": "Your Highness", "distractor": "Your Grace"}
+{"qid": "tqa:jp_674", "swap": "Kokumi", "distractor": "Spiciness"}
+{"qid": "tqa:jp_683", "swap": "David", "distractor": "Herod"}
+{"qid": "tqa:jp_686", "swap": "São Paulo", "distractor": "Salvador"}
+{"qid": "tqa:jp_745", "swap": "Medici", "distractor": "Sforza"}
+{"qid": "tqa:jp_777", "swap": "in a Castle", "distractor": "in a Cinema"}
+{"qid": "tqa:jp_784", "swap": "Paris", "distractor": "New York"}
+{"qid": "tqa:jp_791", "swap": "Stone Age", "distractor": "Copper Age"}
+{"qid": "tqa:jp_909", "swap": "Bolivia", "distractor": "Chile"}
+{"qid": "tqa:jp_939", "swap": "The Rat Pack", "distractor": "The Frat Pack"}
+{"qid": "tqa:odql_1001", "swap": "Annie Lennox", "distractor": "Siouxsie Sioux"}
+{"qid": "tqa:odql_10051", "swap": "Austin", "distractor": "Morris"}
+{"qid": "tqa:odql_10080", "swap": "The Radio Times", "distractor": "Picture Post"}
+{"qid": "tqa:odql_10134", "swap": "T S Eliot", "distractor": "Philip Larkin"}
+{"qid": "tqa:odql_10145", "swap": "Wolf", "distractor": "Badger"}
+{"qid": "tqa:odql_1018", "swap": "Alternator", "distractor": "Distributor"}
+{"qid": "tqa:odql_10277", "swap": "Township", "distractor": "Rood"}
+{"qid": "tqa:odql_10310", "swap": "Free", "distractor": "Mott the Hoople"}
+{"qid": "tqa:odql_10331", "swap": "Punch and Judy", "distractor": "Jack and Jill"}
+{"qid": "tqa:odql_10333", "swap": "Trent", "distractor": "Aire"}
+{"qid": "tqa:odql_10537", "swap": "Chartist Movement", "distractor": "Reform League"}
+{"qid": "tqa:odql_10771", "swap": "Kevin Costner", "distractor": "Jim Carrey"}
+{"qid": "tqa:odql_11056", "swap": "Tridevi", "distractor": "Dashavatara"}
+{"qid": "tqa:odql_11142", "swap": "Nickel", "distractor": "Zinc"}
+{"qid": "tqa:odql_11166", "swap": "Sony", "distractor": "Nintendo"}
+{"qid": "tqa:odql_11309", "swap": "The Bar Council", "distractor": "The Law Commission"}
+{"qid": "tqa:odql_11384", "swap": "Sporades", "distractor": "Ionian Islands"}
+{"qid": "tqa:odql_11389", "swap": "Dr. Strangelove", "distractor": "The World of Henry Orient"}
+{"qid": "tqa:odql_11507", "swap": "Chris Huhne", "distractor": "George Osborne"}
+{"qid": "tqa:odql_11509", "swap": "Martin Freeman", "distractor": "Tom Hiddleston"}
+{"qid": "tqa:odql_11550", "swap": "Liechtenstein", "distractor": "Monaco"}
+{"qid": "tqa:odql_11652", "swap": "Acetic", "distractor": "Citric"}
+{"qid": "tqa:odql_11657", "swap": "Poland", "distractor": "Austria"}
+{"qid": "tqa:odql_11679", "swap": "Kangaroo Island", "distractor": "Fraser Island"}
+{"qid": "tqa:odql_11715", "swap": "Astrakhan", "distractor": "Aktau"}
+{"qid": "tqa:odql_11741", "swap": "Hungary", "distractor": "Netherlands"}
+{"qid": "tqa:odql_11795", "swap": "George III", "distractor": "William IV"}
+{"qid": "tqa:odql_11822", "swap": "Fridtjof Nansen", "distractor": "Ernest Shackleton"}
+{"qid": "tqa:odql_11864", "swap": "Maryland", "distractor": "Virginia"}
+{"qid": "tqa:odql_1190", "swap": "Namibia", "distractor": "Zambia"}
+{"qid": "tqa:odql_11908", "swap": "Mars", "distractor": "Mercury"}
+{"qid": "tqa:odql_11982", "swap": "Proserpina", "distractor": "Nenia"}
+{"qid": "tqa:odql_12021", "swap": "Fiona Jones", "distractor": "Mandy Rice-Davies"}
+{"qid": "tqa:odql_12227", "swap": "Toronto", "distractor": "Taipei"}
+{"qid": "tqa:odql_12262", "swap": "Jamaica Inn", "distractor": "Lark Rise"}
+{"qid": "tqa:odql_12278", "swap": "Rhombus", "distractor": "Parallelogram"}
+{"qid": "tqa:odql_12387", "swap": "St Thomas'", "distractor": "Guy's"}
+{"qid": "tqa:odql_12404", "swap": "The Heart", "distractor": "The Liver"}
+{"qid": "tqa:odql_1244", "swap": "Claude (Debussy)", "distractor": "Camille (Saint-Saëns)"}
+{"qid": "tqa:odql_12511", "swap": "Anglesey", "distractor": "Isle of Sheppey"}
+{"qid": "tqa:odql_12518", "swap": "Stereophonics", "distractor": "Catatonia"}
+{"qid": "tqa:odql_12528", "swap": "Henry Moore", "distractor": "Eduardo Paolozzi"}
+{"qid": "tqa:odql_12578", "swap": "Moonlight Sonata", "distractor": "Pathétique"}
+{"qid": "tqa:odql_12589", "swap": "Bleach", "distractor": "Iron"}
+{"qid": "tqa:odql_12886", "swap": "Seville", "distractor": "Córdoba"}
+{"qid": "tqa:odql_12890", "swap": "Joan Plowright", "distractor": "Eileen Atkins"}
+{"qid": "tqa:odql_13017", "swap": "Wisent", "distractor": "Steppe bison"}
+{"qid": "tqa:odql_13130", "swap": "Vitamin C", "distractor": "Vitamin K"}
+{"qid": "tqa:odql_1324", "swap": "Norfolk", "distractor": "Cambridgeshire"}
+{"qid": "tqa:odql_13246", "swap": "Hugh Laurie", "distractor": "Rik Mayall"}
+{"qid": "tqa:odql_13285", "swap": "Dawn French", "distractor": "Liz Smith"}
+{"qid": "tqa:odql_13345", "swap": "Albert Tatlock", "distractor": "Percy Sugden"}
+{"qid": "tqa:odql_13391", "swap": "Witness", "distractor": "Fearless"}
+{"qid": "tqa:odql_13429", "swap": "River Don", "distractor": "River Aire"}
+{"qid": "tqa:odql_13742", "swap": "Antaeus", "distractor": "Polyphemus"}
+{"qid": "tqa:odql_13821", "swap": "George V", "distractor": "William IV"}
+{"qid": "tqa:odql_13940", "swap": "Oslo", "distractor": "Copenhagen"}
+{"qid": "tqa:odql_13948", "swap": "Blindness", "distractor": "Epilepsy"}
+{"qid": "tqa:odql_14141", "swap": "Clingmans Dome", "distractor": "Mount Washington"}
+{"qid": "tqa:odql_14163", "swap": "Welch", "distractor": "Callaghan"}
+{"qid": "tqa:odql_14363", "swap": "Katharine Hepburn", "distractor": "Ingrid Bergman"}
+{"qid": "tqa:odql_14378", "swap": "Kentucky", "distractor": "Vermont"}
+{"qid": "tqa:odql_14527", "swap": "Crass", "distractor": "Gaudy"}
+{"qid": "tqa:odql_14539", "swap": "Wellington", "distractor": "Auckland"}
+{"qid": "tqa:odql_14584", "swap": "Permian", "distractor": "Cambrian"}
+{"qid": "tqa:odql_14620", "swap": "Arthur", "distractor": "Edward"}
+{"qid": "tqa:odql_14683", "swap": "Ben Shephard", "distractor": "Alexander Armstrong"}
+{"qid": "tqa:odql_14728", "swap": "Virginia", "distractor": "Tennessee"}
+{"qid": "tqa:odql_15063", "swap": "Harrow", "distractor": "Eton"}
+{"qid": "tqa:odql_1512", "swap": "Fire", "distractor": "Water"}
+{"qid": "tqa:odql_1520", "swap": "Hard Times", "distractor": "Little Dorrit"}
+{"qid": "tqa:odql_1605", "swap": "Serbian", "distractor": "Croatian"}
+{"qid": "tqa:odql_1638", "swap": "Eggs Sardou", "distractor": "Oysters Rockefeller"}
+{"qid": "tqa:odql_1646", "swap": "Ban Ki-moon", "distractor": "Staffan de Mistura"}
+{"qid": "tqa:odql_1772", "swap": "Inspector Morse", "distractor": "Inspector Frost"}
+{"qid": "tqa:odql_1792", "swap": "Porcupine", "distractor": "Mole"}
+{"qid": "tqa:odql_1809", "swap": "Furlong", "distractor": "Rod"}
+{"qid": "tqa:odql_1811", "swap": "Robert Schumann", "distractor": "Johannes Brahms"}
+{"qid": "tqa:odql_1853", "swap": "Hogan", "distractor": "Howard"}
+{"qid": "tqa:odql_193", "swap": "Franz Beckenbauer", "distractor": "Gerd Müller"}
+{"qid": "tqa:odql_2050", "swap": "Much Ado About Nothing", "distractor": "Twelfth Night"}
+{"qid": "tqa:odql_2152", "swap": "Atonement", "distractor": "The Edge of Love"}
+{"qid": "tqa:odql_2205", "swap": "Detective Fix", "distractor": "Andrew Stuart"}
+{"qid": "tqa:odql_222", "swap": "Andrei Kanchelskis", "distractor": "Duncan Ferguson"}
+{"qid": "tqa:odql_2243", "swap": "Umbrella pine", "distractor": "Dragon tree"}
+{"qid": "tqa:odql_2293", "swap": "Inspector Lynley", "distractor": "Inspector Wexford"}
+{"qid": "tqa:odql_2340", "swap": "Juno and the Paycock", "distractor": "Riders to the Sea"}
+{"qid": "tqa:odql_2360", "swap": "The Coronation Stakes", "distractor": "The Cheveley Park Stakes"}
+{"qid": "tqa:odql_2438", "swap": "Knockin' on Heaven's Door", "distractor": "Live and Let Die"}
+{"qid": "tqa:odql_249", "swap": "Groschen", "distractor": "Kreuzer"}
+{"qid": "tqa:odql_2550", "swap": "Home Affairs", "distractor": "Public Works"}
+{"qid": "tqa:odql_2574", "swap": "Great Expectations", "distractor": "Our Mutual Friend"}
+{"qid": "tqa:odql_2682", "swap": "Heimdall", "distractor": "Tyr"}
+{"qid": "tqa:odql_271", "swap": "Richard Arkwright", "distractor": "Samuel Crompton"}
+{"qid": "tqa:odql_2716", "swap": "Edward Elgar", "distractor": "Gustav Holst"}
+{"qid": "tqa:odql_2741", "swap": "Worcester", "distractor": "Gloucester"}
+{"qid": "tqa:odql_3077", "swap": "Kingston", "distractor": "Bridgetown"}
+{"qid": "tqa:odql_3105", "swap": "Beatrix Potter", "distractor": "Noel Streatfeild"}
+{"qid": "tqa:odql_311", "swap": "Umbria", "distractor": "Lombardy"}
+{"qid": "tqa:odql_3164", "swap": "Livia", "distractor": "Octavia"}
+{"qid": "tqa:odql_3190", "swap": "A Grebe", "distractor": "A Heron"}
+{"qid": "tqa:odql_3205", "swap": "Irvine Welsh", "distractor": "Nick Hornby"}
+{"qid": "tqa:odql_3234", "swap": "Phosgene", "distractor": "Chlorine"}
+{"qid": "tqa:odql_3253", "swap": "Sunrise Puddings", "distractor": "Harvest Foods"}
+{"qid": "tqa:odql_3435", "swap": "Sculpture", "distractor": "Engineering"}
+{"qid": "tqa:odql_3641", "swap": "Frankie Avalon", "distractor": "Bobby Rydell"}
+{"qid": "tqa:odql_3649", "swap": "Pony", "distractor": "Monkey"}
+{"qid": "tqa:odql_3696", "swap": "Libya", "distractor": "Algeria"}
+{"qid": "tqa:odql_3708", "swap": "Alan Ball", "distractor": "Martin Peters"}
+{"qid": "tqa:odql_3731", "swap": "Charles Schulz", "distractor": "Mort Walker"}
+{"qid": "tqa:odql_3784", "swap": "1480-1540", "distractor": "1350-1390"}
+{"qid": "tqa:odql_3852", "swap": "A63", "distractor": "A180"}
+{"qid": "tqa:odql_3893", "swap": "Tranmere Rovers", "distractor": "Southport"}
+{"qid": "tqa:odql_3960", "swap": "Bob Willis", "distractor": "Fred Trueman"}
+{"qid": "tqa:odql_3968", "swap": "Santa Ana", "distractor": "Sirocco"}
+{"qid": "tqa:odql_3970", "swap": "The Carlton Club", "distractor": "The Athenaeum"}
+{"qid": "tqa:odql_4052", "swap": "Royal Engineers", "distractor": "Old Etonians"}
+{"qid": "tqa:odql_4062", "swap": "Merlin", "distractor": "Sir Lancelot"}
+{"qid": "tqa:odql_4245", "swap": "Stonewall Jackson", "distractor": "Ulysses S. Grant"}
+{"qid": "tqa:odql_4288", "swap": "Brigadier", "distractor": "Major"}
+{"qid": "tqa:odql_4415", "swap": "Membrane", "distractor": "Valve"}
+{"qid": "tqa:odql_4439", "swap": "Charlotte", "distractor": "Adelaide"}
+{"qid": "tqa:odql_4450", "swap": "Garnett", "distractor": "Trotter"}
+{"qid": "tqa:odql_4499", "swap": "Collage", "distractor": "Decoupage"}
+{"qid": "tqa:odql_4564", "swap": "Horses", "distractor": "Stags"}
+{"qid": "tqa:odql_4611", "swap": "Assyria", "distractor": "Elam"}
+{"qid": "tqa:odql_4802", "swap": "A Wart", "distractor": "A Boil"}
+{"qid": "tqa:odql_4856", "swap": "Pius IX", "distractor": "Gregory VII"}
+{"qid": "tqa:odql_4931", "swap": "Corfu", "distractor": "Kos"}
+{"qid": "tqa:odql_5117", "swap": "Sea Princess", "distractor": "Marco Polo"}
+{"qid": "tqa:odql_5176", "swap": "(Ernest) Rutherford", "distractor": "(John) Cockcroft"}
+{"qid": "tqa:odql_5305", "swap": "Tudors", "distractor": "Normans"}
+{"qid": "tqa:odql_5334", "swap": "Dave Sexton", "distractor": "Tommy Docherty"}
+{"qid": "tqa:odql_5501", "swap": "Here Comes the Sun", "distractor": "Let It Be"}
+{"qid": "tqa:odql_5509", "swap": "Cassiopeia", "distractor": "Ursa Major"}
+{"qid": "tqa:odql_5518", "swap": "Volvo", "distractor": "Renault"}
+{"qid": "tqa:odql_5603", "swap": "Prince Charles", "distractor": "Duke of Kent"}
+{"qid": "tqa:odql_5682", "swap": "Peter Blake", "distractor": "Howard Hodgkin"}
+{"qid": "tqa:odql_5798", "swap": "Gable", "distractor": "Butterfly"}
+{"qid": "tqa:odql_5893", "swap": "Irving Berlin", "distractor": "Cole Porter"}
+{"qid": "tqa:odql_5902", "swap": "Cecil Day-Lewis", "distractor": "Robert Bridges"}
+{"qid": "tqa:odql_5923", "swap": "Al Lewis", "distractor": "Jackie Gleason"}
+{"qid": "tqa:odql_6028", "swap": "Cheshire", "distractor": "Lincolnshire"}
+{"qid": "tqa:odql_6041", "swap": "Isaac", "distractor": "Esau"}
+{"qid": "tqa:odql_6190", "swap": "Epistle to the Hebrews", "distractor": "Gospel of John"}
+{"qid": "tqa:odql_6295", "swap": "Terra Australis", "distractor": "New South Wales"}
+{"qid": "tqa:odql_6312", "swap": "Marathon Man", "distractor": "Kramer vs. Kramer"}
+{"qid": "tqa:odql_6316", "swap": "Portugal", "distractor": "Italy"}
+{"qid": "tqa:odql_643", "swap": "Antwerp", "distractor": "Ghent"}
+{"qid": "tqa:odql_6624", "swap": "Alnwick", "distractor": "Hexham"}
+{"qid": "tqa:odql_671", "swap": "Saving Private Ryan", "distractor": "Shakespeare in Love"}
+{"qid": "tqa:odql_6719", "swap": "Blade", "distractor": "Stalk"}
+{"qid": "tqa:odql_6739", "swap": "Peru", "distractor": "Zambia"}
+{"qid": "tqa:odql_6813", "swap": "Atlético Madrid", "distractor": "FC Barcelona"}
+{"qid": "tqa:odql_6883", "swap": "Rupee", "distractor": "Dinar"}
+{"qid": "tqa:odql_6887", "swap": "Daiquiri", "distractor": "Sidecar"}
+{"qid": "tqa:odql_7143", "swap": "Humpty Dumpty", "distractor": "Ring a Ring o' Roses"}
+{"qid": "tqa:odql_7173", "swap": "Iron", "distractor": "Aluminium"}
+{"qid": "tqa:odql_723", "swap": "Lichen", "distractor": "Moss"}
+{"qid": "tqa:odql_7325", "swap": "The Big Sleep", "distractor": "Key Largo"}
+{"qid": "tqa:odql_738", "swap": "Phil Tufnell", "distractor": "Joe Pasquale"}
+{"qid": "tqa:odql_7440", "swap": "The Cretan Bull", "distractor": "The Nemean Lion"}
+{"qid": "tqa:odql_7503", "swap": "Ulysses S. Grant", "distractor": "Thomas Jefferson"}
+{"qid": "tqa:odql_7507", "swap": "Jason Hughes", "distractor": "Barry Jackson"}
+{"qid": "tqa:odql_7686", "swap": "On the Waterfront", "distractor": "Viva Zapata!"}
+{"qid": "tqa:odql_7865", "swap": "Twelfth Night", "distractor": "The Taming of the Shrew"}
+{"qid": "tqa:odql_8059", "swap": "La Gomera", "distractor": "Lanzarote"}
+{"qid": "tqa:odql_8146", "swap": "Adnams", "distractor": "Fuller's"}
+{"qid": "tqa:odql_8169", "swap": "Calvin Coolidge", "distractor": "Herbert Hoover"}
+{"qid": "tqa:odql_8203", "swap": "Elsie Inglis", "distractor": "Elsie Knocker"}
+{"qid": "tqa:odql_8307", "swap": "Mark Antony", "distractor": "Octavian"}
+{"qid": "tqa:odql_8447", "swap": "One, two, three etc", "distractor": "Half, quarter, eighth etc"}
+{"qid": "tqa:odql_8493", "swap": "Ghana", "distractor": "Sierra Leone"}
+{"qid": "tqa:odql_8549", "swap": "J. M. Barrie", "distractor": "Robert Burns"}
+{"qid": "tqa:odql_8556", "swap": "Mizzen", "distractor": "Topsail"}
+{"qid": "tqa:odql_8598", "swap": "Gabriel Byrne", "distractor": "Benicio del Toro"}
+{"qid": "tqa:odql_872", "swap": "Ayr", "distractor": "Musselburgh"}
+{"qid": "tqa:odql_880", "swap": "Black Hawk Down", "distractor": "Pearl Harbor"}
+{"qid": "tqa:odql_8804", "swap": "John", "distractor": "David"}
+{"qid": "tqa:odql_8969", "swap": "Duke Kahanamoku", "distractor": "Mark Spitz"}
+{"qid": "tqa:odql_9015", "swap": "A Flock", "distractor": "A Pride"}
+{"qid": "tqa:odql_9016", "swap": "India", "distractor": "Brazil"}
+{"qid": "tqa:odql_904", "swap": "Beast", "distractor": "Machine"}
+{"qid": "tqa:odql_9169", "swap": "Kidneys", "distractor": "Liver"}
+{"qid": "tqa:odql_9180", "swap": "The Black Country", "distractor": "The Wirral"}
+{"qid": "tqa:odql_9260", "swap": "Hexham", "distractor": "Carlisle"}
+{"qid": "tqa:odql_9326", "swap": "Whist", "distractor": "Canasta"}
+{"qid": "tqa:odql_9352", "swap": "Lidl", "distractor": "Asda"}
+{"qid": "tqa:odql_9468", "swap": "Daily Planet", "distractor": "The Gotham Gazette"}
+{"qid": "tqa:odql_9622", "swap": "Elm Street", "distractor": "Gasworks Street"}
+{"qid": "tqa:odql_9626", "swap": "Serenade", "distractor": "Nocturne"}
+{"qid": "tqa:odql_9715", "swap": "Derek and the Dominos", "distractor": "The Yardbirds"}
+{"qid": "tqa:odql_9756", "swap": "George McGovern", "distractor": "Edmund Muskie"}
+{"qid": "tqa:odql_9955", "swap": "Kryten", "distractor": "Talkie Toaster"}
+{"qid": "tqa:odql_9968", "swap": "Tweed", "distractor": "Dee"}
+{"qid": "tqa:qb_10020", "swap": "Sugar Ray Leonard", "distractor": "Larry Holmes"}
+{"qid": "tqa:qb_10072", "swap": "Terry Wogan", "distractor": "Bob Monkhouse"}
+{"qid": "tqa:qb_1009", "swap": "Ken Rosewall", "distractor": "John Newcombe"}
+{"qid": "tqa:qb_10132", "swap": "Canada", "distractor": "New Zealand"}
+{"qid": "tqa:qb_10180", "swap": "Amy Winehouse", "distractor": "Kate Nash"}
+{"qid": "tqa:qb_10189", "swap": "Abraham Lincoln", "distractor": "Theodore Roosevelt"}
+{"qid": "tqa:qb_10278", "swap": "Darren Gough", "distractor": "Austin Healey"}
+{"qid": "tqa:qb_1050", "swap": "The Tempest", "distractor": "Much Ado About Nothing"}
+{"qid": "tqa:qb_1068", "swap": "Ants", "distractor": "Spiders"}
+{"qid": "tqa:qb_1147", "swap": "The Thames Estuary", "distractor": "The Solent"}
+{"qid": "tqa:qb_1414", "swap": "Angling", "distractor": "Archery"}
+{"qid": "tqa:qb_1438", "swap": "Nevada", "distractor": "Oregon"}
+{"qid": "tqa:qb_1557", "swap": "Laos", "distractor": "Thailand"}
+{"qid": "tqa:qb_1683", "swap": "Prince Harry", "distractor": "Prince Andrew"}
+{"qid": "tqa:qb_1825", "swap": "Seamus Heaney", "distractor": "Dylan Thomas"}
+{"qid": "tqa:qb_1850", "swap": "Ernest Hemingway", "distractor": "John Steinbeck"}
+{"qid": "tqa:qb_1861", "swap": "George III", "distractor": "William IV"}
+{"qid": "tqa:qb_1944", "swap": "Peru", "distractor": "Bolivia"}
+{"qid": "tqa:qb_2047", "swap": "Solidus Snake", "distractor": "Gray Fox"}
+{"qid": "tqa:qb_2096", "swap": "Bartolomé Murillo", "distractor": "Salvador Dalí"}
+{"qid": "tqa:qb_2122", "swap": "Raspberry", "distractor": "Peach"}
+{"qid": "tqa:qb_254", "swap": "Henry VIII", "distractor": "William III"}
+{"qid": "tqa:qb_2642", "swap": "Pete Hamill", "distractor": "Norman Mailer"}
+{"qid": "tqa:qb_2647", "swap": "Sorry, Wrong Number", "distractor": "Gaslight"}
+{"qid": "tqa:qb_2689", "swap": "Florins", "distractor": "Shillings"}
+{"qid": "tqa:qb_2774", "swap": "Lion", "distractor": "Tiger"}
+{"qid": "tqa:qb_2850", "swap": "The Morning Post", "distractor": "The Daily Telegraph"}
+{"qid": "tqa:qb_2853", "swap": "Littlewoods", "distractor": "Debenhams"}
+{"qid": "tqa:qb_2899", "swap": "Louis XIV", "distractor": "Henri IV"}
+{"qid": "tqa:qb_2925", "swap": "Bob Beamon", "distractor": "Jim Hines"}
+{"qid": "tqa:qb_2981", "swap": "Oklahoma!", "distractor": "Guys and Dolls"}
+{"qid": "tqa:qb_299", "swap": "The Cure", "distractor": "New Order"}
+{"qid": "tqa:qb_3093", "swap": "Sausage", "distractor": "Wine"}
+{"qid": "tqa:qb_3137", "swap": "Franz Lehár", "distractor": "Emil Waldteufel"}
+{"qid": "tqa:qb_3147", "swap": "The Mikado", "distractor": "Iolanthe"}
+{"qid": "tqa:qb_3168", "swap": "Sweden", "distractor": "Finland"}
+{"qid": "tqa:qb_3191", "swap": "Burned alive", "distractor": "Struck by lightning"}
+{"qid": "tqa:qb_3225", "swap": "Obelix", "distractor": "Dogmatix"}
+{"qid": "tqa:qb_3248", "swap": "Nottinghamshire", "distractor": "Leicestershire"}
+{"qid": "tqa:qb_354", "swap": "Blood", "distractor": "Sweat"}
+{"qid": "tqa:qb_3581", "swap": "Charles I", "distractor": "William III"}
+{"qid": "tqa:qb_3611", "swap": "Chessboard", "distractor": "Cribbage board"}
+{"qid": "tqa:qb_3648", "swap": "Hubert Humphrey", "distractor": "Spiro Agnew"}
+{"qid": "tqa:qb_3740", "swap": "Reginald Maudling", "distractor": "Enoch Powell"}
+{"qid": "tqa:qb_3775", "swap": "Dromedary", "distractor": "Vicuña"}
+{"qid": "tqa:qb_3803", "swap": "Blue Cross", "distractor": "Cats Protection"}
+{"qid": "tqa:qb_382", "swap": "Miranda Richardson", "distractor": "Frances Barber"}
+{"qid": "tqa:qb_3821", "swap": "Jimmy Connors", "distractor": "Ilie Nastase"}
+{"qid": "tqa:qb_3849", "swap": "Hungary", "distractor": "Sweden"}
+{"qid": "tqa:qb_3876", "swap": "Tiberius", "distractor": "Nero"}
+{"qid": "tqa:qb_3887", "swap": "Thomas Jefferson", "distractor": "Michael Faraday"}
+{"qid": "tqa:qb_3954", "swap": "A Gorgon", "distractor": "A Siren"}
+{"qid": "tqa:qb_4010", "swap": "Roy Lichtenstein", "distractor": "Jackson Pollock"}
+{"qid": "tqa:qb_403", "swap": "Spanish", "distractor": "Cree"}
+{"qid": "tqa:qb_406", "swap": "Carnegie Hall", "distractor": "Wembley Stadium"}
+{"qid": "tqa:qb_41", "swap": "Nike", "distractor": "IBM"}
+{"qid": "tqa:qb_4163", "swap": "Shot put", "distractor": "High jump"}
+{"qid": "tqa:qb_4169", "swap": "The Yorkshire Ripper", "distractor": "The Fox"}
+{"qid": "tqa:qb_4358", "swap": "Morse code", "distractor": "Semaphore"}
+{"qid": "tqa:qb_4532", "swap": "Maine", "distractor": "Massachusetts"}
+{"qid": "tqa:qb_4681", "swap": "Blue Water Bridge", "distractor": "Peace Bridge"}
+{"qid": "tqa:qb_4695", "swap": "Portugal", "distractor": "Greece"}
+{"qid": "tqa:qb_4745", "swap": "The Chase", "distractor": "Pointless"}
+{"qid": "tqa:qb_4776", "swap": "Lady Gaga", "distractor": "Kesha"}
+{"qid": "tqa:qb_4795", "swap": "Woman's Hour", "distractor": "Desert Island Discs"}
+{"qid": "tqa:qb_497", "swap": "Berlin", "distractor": "Stockholm"}
+{"qid": "tqa:qb_498", "swap": "Goldfinger", "distractor": "Moonraker"}
+{"qid": "tqa:qb_5150", "swap": "Tetley's Bitter", "distractor": "Boddingtons Bitter"}
+{"qid": "tqa:qb_5210", "swap": "Hotel", "distractor": "Hospital"}
+{"qid": "tqa:qb_525", "swap": "Camel", "distractor": "Horse"}
+{"qid": "tqa:qb_5285", "swap": "Yamaha", "distractor": "Suzuki"}
+{"qid": "tqa:qb_5538", "swap": "Cow", "distractor": "Pig"}
+{"qid": "tqa:qb_5544", "swap": "River Jordan", "distractor": "River Nile"}
+{"qid": "tqa:qb_558", "swap": "Soil", "distractor": "Geology"}
+{"qid": "tqa:qb_574", "swap": "Seoul", "distractor": "Osaka"}
+{"qid": "tqa:qb_578", "swap": "Harpoon", "distractor": "Grapnel"}
+{"qid": "tqa:qb_5807", "swap": "Boyzone", "distractor": "Westlife"}
+{"qid": "tqa:qb_5984", "swap": "The Sun", "distractor": "Daily Mirror"}
+{"qid": "tqa:qb_6004", "swap": "King William IV", "distractor": "King Edward VIII"}
+{"qid": "tqa:qb_6013", "swap": "Katy Perry", "distractor": "Rihanna"}
+{"qid": "tqa:qb_6086", "swap": "Germany", "distractor": "France"}
+{"qid": "tqa:qb_6309", "swap": "October", "distractor": "June"}
+{"qid": "tqa:qb_6432", "swap": "Galena", "distractor": "Pyrite"}
+{"qid": "tqa:qb_6822", "swap": "Plane Crazy", "distractor": "The Gallopin' Gaucho"}
+{"qid": "tqa:qb_688", "swap": "Thorpe Park", "distractor": "Chessington World of Adventures"}
+{"qid": "tqa:qb_6895", "swap": "Bird", "distractor": "Room"}
+{"qid": "tqa:qb_6899", "swap": "Fire", "distractor": "Under"}
+{"qid": "tqa:qb_7038", "swap": "Psalms 23", "distractor": "Genesis 1"}
+{"qid": "tqa:qb_7146", "swap": "Sensei", "distractor": "Abbot"}
+{"qid": "tqa:qb_722", "swap": "Plastic", "distractor": "Resin"}
+{"qid": "tqa:qb_723", "swap": "Pakistan", "distractor": "Sri Lanka"}
+{"qid": "tqa:qb_7271", "swap": "Avalon", "distractor": "Lilliput"}
+{"qid": "tqa:qb_738", "swap": "Anders Celsius", "distractor": "Lord Kelvin"}
+{"qid": "tqa:qb_7436", "swap": "Nairobi", "distractor": "Kampala"}
+{"qid": "tqa:qb_7632", "swap": "Lewis", "distractor": "Edward"}
+{"qid": "tqa:qb_7797", "swap": "George", "distractor": "Paul"}
+{"qid": "tqa:qb_7812", "swap": "Deer", "distractor": "Goat"}
+{"qid": "tqa:qb_7838", "swap": "Christopher Lloyd", "distractor": "Antonio Banderas"}
+{"qid": "tqa:qb_7865", "swap": "Waterstones", "distractor": "Hatchards"}
+{"qid": "tqa:qb_7931", "swap": "Chipmunk", "distractor": "Marmot"}
+{"qid": "tqa:qb_801", "swap": "Cat", "distractor": "Horse"}
+{"qid": "tqa:qb_8010", "swap": "Sheffield", "distractor": "Manchester"}
+{"qid": "tqa:qb_8036", "swap": "Cow", "distractor": "Goat"}
+{"qid": "tqa:qb_8074", "swap": "Zambia", "distractor": "Tanzania"}
+{"qid": "tqa:qb_8151", "swap": "Elliot Kupferberg", "distractor": "Richard Pine"}
+{"qid": "tqa:qb_8250", "swap": "Warwick", "distractor": "Cambridge"}
+{"qid": "tqa:qb_8299", "swap": "Taxi Driver", "distractor": "Chinatown"}
+{"qid": "tqa:qb_8318", "swap": "Zeus", "distractor": "Poseidon"}
+{"qid": "tqa:qb_8396", "swap": "Red", "distractor": "Yellow"}
+{"qid": "tqa:qb_8586", "swap": "Richard Burton", "distractor": "Michael Caine"}
+{"qid": "tqa:qb_8762", "swap": "Stand clear of the doors", "distractor": "Please stand on the right"}
+{"qid": "tqa:qb_8828", "swap": "Gene Kelly", "distractor": "Bing Crosby"}
+{"qid": "tqa:qb_8879", "swap": "Mongoose", "distractor": "Lemur"}
+{"qid": "tqa:qb_891", "swap": "Peter", "distractor": "James"}
+{"qid": "tqa:qb_8937", "swap": "Casablanca", "distractor": "Tunis"}
+{"qid": "tqa:qb_9010", "swap": "Canada", "distractor": "Australia"}
+{"qid": "tqa:qb_9102", "swap": "Love Is the Drug", "distractor": "Pyjamarama"}
+{"qid": "tqa:qb_9149", "swap": "Errol Flynn", "distractor": "Burt Lancaster"}
+{"qid": "tqa:qb_919", "swap": "Glacier", "distractor": "Canyon"}
+{"qid": "tqa:qb_9237", "swap": "Cow", "distractor": "Dog"}
+{"qid": "tqa:qb_9242", "swap": "Rugby League", "distractor": "Cricket"}
+{"qid": "tqa:qb_925", "swap": "Sam Spade", "distractor": "Philip Marlowe"}
+{"qid": "tqa:qb_9351", "swap": "Mary Rose", "distractor": "The Admirable Crichton"}
+{"qid": "tqa:qb_936", "swap": "Hoop Dreams", "distractor": "Bowling for Columbine"}
+{"qid": "tqa:qb_9361", "swap": "Mickey Rooney", "distractor": "Kirk Douglas"}
+{"qid": "tqa:qb_9395", "swap": "Galatine", "distractor": "Arondight"}
+{"qid": "tqa:qb_941", "swap": "Belgium", "distractor": "Germany"}
+{"qid": "tqa:qb_9425", "swap": "New Zealand and Wales", "distractor": "England and Scotland"}
+{"qid": "tqa:qb_9451", "swap": "Louvre Museum", "distractor": "Reina Sofia Museum"}
+{"qid": "tqa:qb_956", "swap": "Peter and Paul", "distractor": "Jake and Dinos"}
+{"qid": "tqa:qb_9602", "swap": "Selfridges", "distractor": "Harvey Nichols"}
+{"qid": "tqa:qb_9805", "swap": "Browser", "distractor": "Search engine"}
+{"qid": "tqa:qb_9909", "swap": "Italy", "distractor": "Belgium"}
+{"qid": "tqa:qb_9945", "swap": "Mitt Romney", "distractor": "Bill Clinton"}
+{"qid": "tqa:qb_9954", "swap": "Estate agents", "distractor": "Jewellers"}
+{"qid": "tqa:qf_127", "swap": "Jimmy White", "distractor": "Cliff Thorburn"}
+{"qid": "tqa:qf_1483", "swap": "The Speedwell", "distractor": "The Santa Maria"}
+{"qid": "tqa:qf_158", "swap": "Clement Attlee", "distractor": "Anthony Eden"}
+{"qid": "tqa:qf_1634", "swap": "The Rolling Stones", "distractor": "The Beach Boys"}
+{"qid": "tqa:qf_1676", "swap": "In the African country of Niger", "distractor": "In the African country of Chad"}
+{"qid": "tqa:qf_1683", "swap": "French", "distractor": "Hungarian"}
+{"qid": "tqa:qf_17", "swap": "A Gale", "distractor": "A Hurricane"}
+{"qid": "tqa:qf_1975", "swap": "The Orkney Islands", "distractor": "The Shetland Islands"}
+{"qid": "tqa:qf_2053", "swap": "Western Australia", "distractor": "Queensland"}
+{"qid": "tqa:qf_2136", "swap": "Arizona", "distractor": "Utah"}
+{"qid": "tqa:qf_2159", "swap": "Ayrton Senna", "distractor": "Nelson Piquet"}
+{"qid": "tqa:qf_2195", "swap": "Pete Sampras", "distractor": "John McEnroe"}
+{"qid": "tqa:qf_2232", "swap": "Hilo", "distractor": "Washington"}
+{"qid": "tqa:qf_26", "swap": "Doctor in the House Films", "distractor": "Confessions Films"}
+{"qid": "tqa:qf_2649", "swap": "Toyota", "distractor": "Nissan"}
+{"qid": "tqa:qf_2680", "swap": "Russell Crowe", "distractor": "Heath Ledger"}
+{"qid": "tqa:qf_270", "swap": "Carry On Cleo", "distractor": "Carry On Camping"}
+{"qid": "tqa:qf_2752", "swap": "Yellow", "distractor": "Green"}
+{"qid": "tqa:qf_2919", "swap": "Painting", "distractor": "Sculpture"}
+{"qid": "tqa:qf_2991", "swap": "Programmable Control Board", "distractor": "Power Conversion Board"}
+{"qid": "tqa:qf_3029", "swap": "Sir Adrian Boult", "distractor": "Sir Henry Wood"}
+{"qid": "tqa:qf_3128", "swap": "Dustin Hoffman", "distractor": "Bob Hoskins"}
+{"qid": "tqa:qf_3156", "swap": "The Chuckle Brothers", "distractor": "The Two Ronnies"}
+{"qid": "tqa:qf_331", "swap": "Blue Peter", "distractor": "Play School"}
+{"qid": "tqa:qf_3361", "swap": "Lincolnshire", "distractor": "Glamorgan"}
+{"qid": "tqa:qf_3403", "swap": "Badminton", "distractor": "Squash"}
+{"qid": "tqa:qf_3416", "swap": "The Silver Ferns", "distractor": "The Southern Stars"}
+{"qid": "tqa:qf_3451", "swap": "Bob Dylan", "distractor": "Van Morrison"}
+{"qid": "tqa:qf_3671", "swap": "17th century", "distractor": "18th century"}
+{"qid": "tqa:qf_3758", "swap": "Roald Dahl", "distractor": "Enid Blyton"}
+{"qid": "tqa:qf_567", "swap": "James Herriot", "distractor": "Gavin Maxwell"}
+{"qid": "tqa:qf_787", "swap": "King Charles III", "distractor": "Prince Philip"}
+{"qid": "tqa:qf_818", "swap": "Queen Anne and Prince George", "distractor": "Queen Alexandra and King Edward VII"}
+{"qid": "tqa:qf_931", "swap": "India", "distractor": "Bhutan"}
+{"qid": "tqa:qf_952", "swap": "Platoon", "distractor": "Procession"}
+{"qid": "tqa:qf_984", "swap": "Ben Jonson", "distractor": "John Donne"}
+{"qid": "tqa:qg_1045", "swap": "Meridian", "distractor": "Equator"}
+{"qid": "tqa:qg_108", "swap": "Ramesses II", "distractor": "Akhenaten"}
+{"qid": "tqa:qg_1341", "swap": "Nazi Germany", "distractor": "China"}
+{"qid": "tqa:qg_1360", "swap": "Stop Littering", "distractor": "Protect Wild Animals"}
+{"qid": "tqa:qg_1376", "swap": "Delta", "distractor": "American"}
+{"qid": "tqa:qg_1409", "swap": "Echo", "distractor": "Adonis"}
+{"qid": "tqa:qg_1421", "swap": "Honey", "distractor": "Egg"}
+{"qid": "tqa:qg_1429", "swap": "Professor Challenger", "distractor": "Hercule Poirot"}
+{"qid": "tqa:qg_1467", "swap": "Chips Ahoy cookie", "distractor": "Oatmeal Raisin cookie"}
+{"qid": "tqa:qg_1526", "swap": "Lead", "distractor": "Tin"}
+{"qid": "tqa:qg_158", "swap": "La Traviata", "distractor": "Madama Butterfly"}
+{"qid": "tqa:qg_1580", "swap": "Isle of Wight", "distractor": "Jersey"}
+{"qid": "tqa:qg_1629", "swap": "Champagne", "distractor": "Orange juice"}
+{"qid": "tqa:qg_1770", "swap": "Roe v Wade", "distractor": "Gideon v Wainwright"}
+{"qid": "tqa:qg_1847", "swap": "Black Chevrolet Suburban", "distractor": "Silver Lincoln Town Car"}
+{"qid": "tqa:qg_1993", "swap": "Hercule Poirot", "distractor": "Lord Peter Wimsey"}
+{"qid": "tqa:qg_1999", "swap": "The Marie Celeste", "distractor": "The Black Pearl"}
+{"qid": "tqa:qg_2013", "swap": "Yoga", "distractor": "Ballet"}
+{"qid": "tqa:qg_2066", "swap": "saliva", "distractor": "fingerprints"}
+{"qid": "tqa:qg_2116", "swap": "Frozen pizza", "distractor": "Instant coffee"}
+{"qid": "tqa:qg_2269", "swap": "Cousins", "distractor": "Mother and Daughter"}
+{"qid": "tqa:qg_2295", "swap": "Royal Order of Raccoons", "distractor": "Ancient Order of Foresters"}
+{"qid": "tqa:qg_2297", "swap": "Jane Goodall", "distractor": "Birute Galdikas"}
+{"qid": "tqa:qg_236", "swap": "Halftrack", "distractor": "Fuzz"}
+{"qid": "tqa:qg_2407", "swap": "Buzz Aldrin", "distractor": "Michael Collins"}
+{"qid": "tqa:qg_2410", "swap": "Brussels", "distractor": "Rotterdam"}
+{"qid": "tqa:qg_2424", "swap": "Eight-ball", "distractor": "Straight pool"}
+{"qid": "tqa:qg_248", "swap": "Robert Louis Stevenson", "distractor": "Thomas Hardy"}
+{"qid": "tqa:qg_2553", "swap": "Novus Ordo Seclorum", "distractor": "Annuit Coeptis"}
+{"qid": "tqa:qg_2559", "swap": "Friar Tuck", "distractor": "Will Scarlet"}
+{"qid": "tqa:qg_261", "swap": "The Articles of Confederation", "distractor": "The Federalist Papers"}
+{"qid": "tqa:qg_2678", "swap": "Broflovski", "distractor": "Marsh"}
+{"qid": "tqa:qg_2735", "swap": "Comedy Central", "distractor": "Fox Sports"}
+{"qid": "tqa:qg_2775", "swap": "Martha Stewart", "distractor": "James Beard"}
+{"qid": "tqa:qg_2810", "swap": "Red Rain", "distractor": "Black Rain"}
+{"qid": "tqa:qg_2852", "swap": "Charles Schulz", "distractor": "Gary Larson"}
+{"qid": "tqa:qg_2887", "swap": "A hockey stick", "distractor": "A hurley stick"}
+{"qid": "tqa:qg_293", "swap": "Luke and Daisy Duke", "distractor": "Jed and Jethro Clampett"}
+{"qid": "tqa:qg_3005", "swap": "Spain", "distractor": "Canada"}
+{"qid": "tqa:qg_307", "swap": "Columbia", "distractor": "Discovery"}
+{"qid": "tqa:qg_3080", "swap": "The blame", "distractor": "The bill"}
+{"qid": "tqa:qg_3084", "swap": "Telekinesis", "distractor": "Astrology"}
+{"qid": "tqa:qg_3556", "swap": "Copper and Tin", "distractor": "Iron and Nickel"}
+{"qid": "tqa:qg_3574", "swap": "JetBlue", "distractor": "Alaska"}
+{"qid": "tqa:qg_3640", "swap": "Daily Planet", "distractor": "Fortress of Solitude"}
+{"qid": "tqa:qg_3921", "swap": "Texaco", "distractor": "Gulf"}
+{"qid": "tqa:qg_3942", "swap": "Monopoly", "distractor": "Clue"}
+{"qid": "tqa:qg_4076", "swap": "Mister Rogers' Neighborhood", "distractor": "The Electric Company"}
+{"qid": "tqa:qg_4124", "swap": "Plants", "distractor": "Marsupials"}
+{"qid": "tqa:qg_4160", "swap": "Glinda the Good Witch", "distractor": "Miss Gulch"}
+{"qid": "tqa:qg_4233", "swap": "Clyde", "distractor": "Pac-Man"}
+{"qid": "tqa:qg_4327", "swap": "Saturn", "distractor": "Pluto"}
+{"qid": "tqa:qg_4367", "swap": "Siegfried Line", "distractor": "Atlantic Wall"}
+{"qid": "tqa:qg_4381", "swap": "Mars Bar", "distractor": "Twix"}
+{"qid": "tqa:qg_4549", "swap": "Victoria Falls", "distractor": "Iguazu Falls"}
+{"qid": "tqa:qg_4592", "swap": "Celia Cruz", "distractor": "Jennifer Lopez"}
+{"qid": "tqa:qg_4604", "swap": "Marine Corps", "distractor": "Coast Guard"}
+{"qid": "tqa:qg_4628", "swap": "Smith", "distractor": "Jones"}
+{"qid": "tqa:qg_472", "swap": "The Alps", "distractor": "The Carpathians"}
+{"qid": "tqa:qg_482", "swap": "Mars", "distractor": "Apollo"}
+{"qid": "tqa:qg_508", "swap": "a horse", "distractor": "a goat"}
+{"qid": "tqa:qg_547", "swap": "Walmart", "distractor": "Target"}
+{"qid": "tqa:qg_636", "swap": "Oxygen", "distractor": "Nitrogen"}
+{"qid": "tqa:qg_664", "swap": "Fear, Guilt, Blame, Sadness, Hope", "distractor": "Shock, Anger, Guilt, Despair, Recovery"}
+{"qid": "tqa:qg_746", "swap": "Golf", "distractor": "Horse racing"}
+{"qid": "tqa:qg_890", "swap": "Henry Ford", "distractor": "J. P. Morgan"}
+{"qid": "tqa:qw_10155", "swap": "Real axis", "distractor": "Diagonal axis"}
+{"qid": "tqa:qw_10275", "swap": "Sculpture", "distractor": "Painting"}
+{"qid": "tqa:qw_10361", "swap": "Sofa", "distractor": "Bed"}
+{"qid": "tqa:qw_10445", "swap": "Justinian", "distractor": "Theodosius"}
+{"qid": "tqa:qw_10479", "swap": "Blue", "distractor": "White"}
+{"qid": "tqa:qw_10529", "swap": "Watling Street", "distractor": "Fosse Way"}
+{"qid": "tqa:qw_1058", "swap": "Louis XV", "distractor": "Louis XVI"}
+{"qid": "tqa:qw_10823", "swap": "Pneumonia", "distractor": "Heart attack"}
+{"qid": "tqa:qw_10885", "swap": "Prestonpans", "distractor": "Falkirk"}
+{"qid": "tqa:qw_10915", "swap": "Billy Crystal", "distractor": "Chris Rock"}
+{"qid": "tqa:qw_10923", "swap": "Rik Mayall", "distractor": "Nigel Planer"}
+{"qid": "tqa:qw_11025", "swap": "In The Basement", "distractor": "In The Garage"}
+{"qid": "tqa:qw_11041", "swap": "Rabaa Square", "distractor": "Martyrs' Square"}
+{"qid": "tqa:qw_11123", "swap": "Australia", "distractor": "China"}
+{"qid": "tqa:qw_1114", "swap": "Gretel II of Australia", "distractor": "Endeavour of Britain"}
+{"qid": "tqa:qw_11204", "swap": "Charlotte", "distractor": "Amelia"}
+{"qid": "tqa:qw_11243", "swap": "Kuwait", "distractor": "Jordan"}
+{"qid": "tqa:qw_11293", "swap": "Supporting actress", "distractor": "Prima donna"}
+{"qid": "tqa:qw_11324", "swap": "Vietnam", "distractor": "Russia"}
+{"qid": "tqa:qw_11414", "swap": "Charles I", "distractor": "Elizabeth I"}
+{"qid": "tqa:qw_11432", "swap": "The Sunda Islands", "distractor": "The Philippine Islands"}
+{"qid": "tqa:qw_11528", "swap": "Jean Shrimpton", "distractor": "Penelope Tree"}
+{"qid": "tqa:qw_11567", "swap": "Monty Python's Flying Circus", "distractor": "The Two Ronnies"}
+{"qid": "tqa:qw_11650", "swap": "Between Java and Sumatra", "distractor": "Between Africa and Madagascar"}
+{"qid": "tqa:qw_11737", "swap": "Yellow fever", "distractor": "Chikungunya"}
+{"qid": "tqa:qw_11750", "swap": "Italy", "distractor": "Belgium"}
+{"qid": "tqa:qw_11763", "swap": "Flower", "distractor": "Tool"}
+{"qid": "tqa:qw_1182", "swap": "Equilateral", "distractor": "Obtuse"}
+{"qid": "tqa:qw_11886", "swap": "Green Berets", "distractor": "Red Berets"}
+{"qid": "tqa:qw_12124", "swap": "BMW", "distractor": "Audi"}
+{"qid": "tqa:qw_12135", "swap": "Henry Bech", "distractor": "Rich Mallory"}
+{"qid": "tqa:qw_1223", "swap": "Pakistan", "distractor": "Iran"}
+{"qid": "tqa:qw_12390", "swap": "Square Deal Party", "distractor": "Know Nothing Party"}
+{"qid": "tqa:qw_12556", "swap": "David Lloyd George", "distractor": "Ramsay MacDonald"}
+{"qid": "tqa:qw_12642", "swap": "Conduction", "distractor": "Radiation"}
+{"qid": "tqa:qw_12670", "swap": "Josephine Baker", "distractor": "Coco Chanel"}
+{"qid": "tqa:qw_12688", "swap": "Arthur Harris", "distractor": "Hugh Trenchard"}
+{"qid": "tqa:qw_12689", "swap": "Nova Scotia", "distractor": "Quebec"}
+{"qid": "tqa:qw_12722", "swap": "Auckland", "distractor": "Christchurch"}
+{"qid": "tqa:qw_12818", "swap": "Brother", "distractor": "Uncle"}
+{"qid": "tqa:qw_12828", "swap": "Sebum", "distractor": "Mucus"}
+{"qid": "tqa:qw_12922", "swap": "Barnard's Star", "distractor": "Wolf 359"}
+{"qid": "tqa:qw_1298", "swap": "China", "distractor": "Germany"}
+{"qid": "tqa:qw_13197", "swap": "Hartley", "distractor": "Casals"}
+{"qid": "tqa:qw_13361", "swap": "Marie Antoinette", "distractor": "Anne of Austria"}
+{"qid": "tqa:qw_1355", "swap": "Nationalist China", "distractor": "Hong Kong China"}
+{"qid": "tqa:qw_13803", "swap": "Rabbit", "distractor": "Owl"}
+{"qid": "tqa:qw_13806", "swap": "The Lost Gardens of Heligan", "distractor": "The Tate St Ives"}
+{"qid": "tqa:qw_13873", "swap": "Paul McCartney", "distractor": "George Harrison"}
+{"qid": "tqa:qw_13875", "swap": "Comedy", "distractor": "Western"}
+{"qid": "tqa:qw_13880", "swap": "Jacques Rogge", "distractor": "Juan Antonio Samaranch"}
+{"qid": "tqa:qw_13907", "swap": "Stomach", "distractor": "Liver"}
+{"qid": "tqa:qw_13933", "swap": "Susan Boyle", "distractor": "Andrea Bocelli"}
+{"qid": "tqa:qw_13977", "swap": "Water", "distractor": "Petrol"}
+{"qid": "tqa:qw_13980", "swap": "The Savoy", "distractor": "The Ritz"}
+{"qid": "tqa:qw_14012", "swap": "Hudson River", "distractor": "Delaware River"}
+{"qid": "tqa:qw_14053", "swap": "Epiphany", "distractor": "Easter"}
+{"qid": "tqa:qw_14348", "swap": "Congo", "distractor": "Niger"}
+{"qid": "tqa:qw_14373", "swap": "Mongolia", "distractor": "Xinjiang"}
+{"qid": "tqa:qw_14403", "swap": "Friday the 13th", "distractor": "Scream"}
+{"qid": "tqa:qw_145", "swap": "The Berlin Crisis", "distractor": "The Suez Crisis"}
+{"qid": "tqa:qw_14720", "swap": "Alice's Restaurant", "distractor": "Coal Miner's Daughter"}
+{"qid": "tqa:qw_14790", "swap": "Ichabod Crane", "distractor": "Diedrich Knickerbocker"}
+{"qid": "tqa:qw_15382", "swap": "Morphine", "distractor": "Aspirin"}
+{"qid": "tqa:qw_15440", "swap": "Carbine", "distractor": "Gloaming"}
+{"qid": "tqa:qw_15539", "swap": "Calypso", "distractor": "Soca"}
+{"qid": "tqa:qw_15588", "swap": "Swedish", "distractor": "German"}
+{"qid": "tqa:qw_15635", "swap": "Crohn's disease", "distractor": "Parkinson's disease"}
+{"qid": "tqa:qw_15694", "swap": "Virginia Woolf", "distractor": "Dorothy Parker"}
+{"qid": "tqa:qw_1573", "swap": "Lady Caroline Lamb", "distractor": "Lady Hester Stanhope"}
+{"qid": "tqa:qw_15889", "swap": "New Zealand", "distractor": "Tasmania"}
+{"qid": "tqa:qw_15997", "swap": "William Walton", "distractor": "Edward Elgar"}
+{"qid": "tqa:qw_16018", "swap": "John F Kennedy", "distractor": "Ulysses S. Grant"}
+{"qid": "tqa:qw_16308", "swap": "Bolivia", "distractor": "Ecuador"}
+{"qid": "tqa:qw_16440", "swap": "Tuberculosis", "distractor": "Typhoid"}
+{"qid": "tqa:qw_16576", "swap": "William Rehnquist", "distractor": "Earl Warren"}
+{"qid": "tqa:qw_1738", "swap": "Bear baiting", "distractor": "Cockfighting"}
+{"qid": "tqa:qw_1767", "swap": "Poodle", "distractor": "Saint Bernard"}
+{"qid": "tqa:qw_1853", "swap": "Annie", "distractor": "Oklahoma!"}
+{"qid": "tqa:qw_2021", "swap": "Alan Shepard", "distractor": "John Glenn"}
+{"qid": "tqa:qw_2109", "swap": "R.100", "distractor": "Graf Zeppelin"}
+{"qid": "tqa:qw_2135", "swap": "The Professionals", "distractor": "The Saint"}
+{"qid": "tqa:qw_216", "swap": "Ohio", "distractor": "Michigan"}
+{"qid": "tqa:qw_2206", "swap": "Noel Coward", "distractor": "Harold Pinter"}
+{"qid": "tqa:qw_2260", "swap": "Gray", "distractor": "Jones"}
+{"qid": "tqa:qw_2309", "swap": "UNICEF", "distractor": "WHO"}
+{"qid": "tqa:qw_240", "swap": "Of good faith", "distractor": "Of sound body"}
+{"qid": "tqa:qw_2489", "swap": "Quaker Settlers", "distractor": "Huguenot Settlers"}
+{"qid": "tqa:qw_2548", "swap": "Gas chamber", "distractor": "Lethal injection"}
+{"qid": "tqa:qw_2610", "swap": "Albert Einstein", "distractor": "Niels Bohr"}
+{"qid": "tqa:qw_2661", "swap": "False start", "distractor": "Doping violation"}
+{"qid": "tqa:qw_2759", "swap": "Jay-Z", "distractor": "Kanye West"}
+{"qid": "tqa:qw_2806", "swap": "Georges Pompidou", "distractor": "François Mitterrand"}
+{"qid": "tqa:qw_2883", "swap": "Diana Ross", "distractor": "Aretha Franklin"}
+{"qid": "tqa:qw_3004", "swap": "South Africa", "distractor": "Australia"}
+{"qid": "tqa:qw_3180", "swap": "Cellulose", "distractor": "Glycogen"}
+{"qid": "tqa:qw_3257", "swap": "Flame", "distractor": "Running Man"}
+{"qid": "tqa:qw_3344", "swap": "Football", "distractor": "Rugby"}
+{"qid": "tqa:qw_3445", "swap": "First weekly magazine", "distractor": "First tabloid newspaper"}
+{"qid": "tqa:qw_3547", "swap": "First Empire", "distractor": "July Monarchy"}
+{"qid": "tqa:qw_3671", "swap": "Homo naledi", "distractor": "Homo erectus"}
+{"qid": "tqa:qw_3681", "swap": "Eddie Murphy", "distractor": "Will Smith"}
+{"qid": "tqa:qw_3718", "swap": "Shakira", "distractor": "Rihanna"}
+{"qid": "tqa:qw_3723", "swap": "Accra, Ghana", "distractor": "Lagos, Nigeria"}
+{"qid": "tqa:qw_3732", "swap": "USSR", "distractor": "China"}
+{"qid": "tqa:qw_3806", "swap": "Spain", "distractor": "Switzerland"}
+{"qid": "tqa:qw_3904", "swap": "Lulu", "distractor": "Donovan"}
+{"qid": "tqa:qw_4035", "swap": "Erasure", "distractor": "Soft Cell"}
+{"qid": "tqa:qw_4081", "swap": "Austria", "distractor": "Switzerland"}
+{"qid": "tqa:qw_4326", "swap": "Peyton Manning", "distractor": "Dan Marino"}
+{"qid": "tqa:qw_446", "swap": "John Paul Jones", "distractor": "Jack Bruce"}
+{"qid": "tqa:qw_4544", "swap": "Brasilia", "distractor": "Lima"}
+{"qid": "tqa:qw_4555", "swap": "Archery", "distractor": "Judo"}
+{"qid": "tqa:qw_4568", "swap": "Diary", "distractor": "Journal"}
+{"qid": "tqa:qw_459", "swap": "Julie Andrews", "distractor": "Deborah Kerr"}
+{"qid": "tqa:qw_4625", "swap": "Aqueous humour", "distractor": "Tear fluid"}
+{"qid": "tqa:qw_4635", "swap": "Baseball", "distractor": "Basketball"}
+{"qid": "tqa:qw_4878", "swap": "Weekly Addresses", "distractor": "State of the Union Broadcasts"}
+{"qid": "tqa:qw_4879", "swap": "A government minister of the host country", "distractor": "A schoolchild of the host country"}
+{"qid": "tqa:qw_4910", "swap": "Philippe", "distractor": "Henri"}
+{"qid": "tqa:qw_4953", "swap": "New Zealand", "distractor": "Canada"}
+{"qid": "tqa:qw_4976", "swap": "Every two years", "distractor": "Every month"}
+{"qid": "tqa:qw_5155", "swap": "Cabaret", "distractor": "Guys and Dolls"}
+{"qid": "tqa:qw_5326", "swap": "NATO", "distractor": "OECD"}
+{"qid": "tqa:qw_5351", "swap": "Mexican-American War", "distractor": "War of 1812"}
+{"qid": "tqa:qw_5423", "swap": "Jeff Tracy", "distractor": "Tin-Tin Kyrano"}
+{"qid": "tqa:qw_5425", "swap": "greater than the denominator", "distractor": "equal to the denominator"}
+{"qid": "tqa:qw_555", "swap": "Hercule Poirot", "distractor": "Miss Silver"}
+{"qid": "tqa:qw_5610", "swap": "The Australian Women's Weekly", "distractor": "The Sydney Mail"}
+{"qid": "tqa:qw_5765", "swap": "Dog", "distractor": "Rabbit"}
+{"qid": "tqa:qw_5775", "swap": "Gerald Gardner", "distractor": "Austin Osman Spare"}
+{"qid": "tqa:qw_581", "swap": "Quality Street", "distractor": "Dear Brutus"}
+{"qid": "tqa:qw_5867", "swap": "Monterey, California", "distractor": "Carmel, California"}
+{"qid": "tqa:qw_5904", "swap": "The Faisaliah Tower", "distractor": "Makkah Royal Clock Tower"}
+{"qid": "tqa:qw_5942", "swap": "Fratricide", "distractor": "Matricide"}
+{"qid": "tqa:qw_6002", "swap": "Roman emperors", "distractor": "Cardinals"}
+{"qid": "tqa:qw_601", "swap": "Chess", "distractor": "Shogi"}
+{"qid": "tqa:qw_6046", "swap": "Malaysia", "distractor": "Indonesia"}
+{"qid": "tqa:qw_6047", "swap": "Gloria Gaynor", "distractor": "Diana Ross"}
+{"qid": "tqa:qw_6120", "swap": "ANSTO", "distractor": "Geoscience Australia"}
+{"qid": "tqa:qw_6353", "swap": "Windsor Castle", "distractor": "Hampton Court Palace"}
+{"qid": "tqa:qw_6435", "swap": "Gold", "distractor": "Railways"}
+{"qid": "tqa:qw_661", "swap": "Russia", "distractor": "Haiti"}
+{"qid": "tqa:qw_6702", "swap": "Tunisia", "distractor": "Morocco"}
+{"qid": "tqa:qw_6782", "swap": "Multiple sclerosis", "distractor": "Parkinson's disease"}
+{"qid": "tqa:qw_6822", "swap": "Monza", "distractor": "Spa-Francorchamps"}
+{"qid": "tqa:qw_6866", "swap": "Canada", "distractor": "Cuba"}
+{"qid": "tqa:qw_707", "swap": "Ever Decreasing Circles", "distractor": "Terry and June"}
+{"qid": "tqa:qw_7213", "swap": "Homer Simpson", "distractor": "Archie Bunker"}
+{"qid": "tqa:qw_73", "swap": "Kyushu", "distractor": "Hokkaido"}
+{"qid": "tqa:qw_7374", "swap": "Adele", "distractor": "Taylor Swift"}
+{"qid": "tqa:qw_7430", "swap": "Botany", "distractor": "Geology"}
+{"qid": "tqa:qw_7446", "swap": "Frogs", "distractor": "Lizards"}
+{"qid": "tqa:qw_751", "swap": "Edward Scissorhands", "distractor": "Sweeney Todd"}
+{"qid": "tqa:qw_7563", "swap": "Strawberry Fields Forever", "distractor": "Hey Jude"}
+{"qid": "tqa:qw_7568", "swap": "Football", "distractor": "Cricket"}
+{"qid": "tqa:qw_7579", "swap": "Pod", "distractor": "Troop"}
+{"qid": "tqa:qw_7648", "swap": "5 to 7 years", "distractor": "8 to 10 years"}
+{"qid": "tqa:qw_7685", "swap": "Shawl", "distractor": "Glove"}
+{"qid": "tqa:qw_777", "swap": "Holby City", "distractor": "Emergency Ward 10"}
+{"qid": "tqa:qw_7782", "swap": "Haggle", "distractor": "Hoard"}
+{"qid": "tqa:qw_7856", "swap": "Adriatic Sea", "distractor": "Aegean Sea"}
+{"qid": "tqa:qw_7873", "swap": "Mozambique", "distractor": "Namibia"}
+{"qid": "tqa:qw_7917", "swap": "The Weather Underground", "distractor": "The Nation of Islam"}
+{"qid": "tqa:qw_7938", "swap": "Ireland", "distractor": "Wales"}
+{"qid": "tqa:qw_8045", "swap": "The Weakest Link", "distractor": "Pointless"}
+{"qid": "tqa:qw_8247", "swap": "Pitbull", "distractor": "Ludacris"}
+{"qid": "tqa:qw_8251", "swap": "The Go-Between", "distractor": "A Kind of Loving"}
+{"qid": "tqa:qw_8418", "swap": "Wine", "distractor": "Milk"}
+{"qid": "tqa:qw_8467", "swap": "Toes", "distractor": "Arms"}
+{"qid": "tqa:qw_8871", "swap": "Lucan", "distractor": "Rutland"}
+{"qid": "tqa:qw_9099", "swap": "Roll Deep", "distractor": "N-Dubz"}
+{"qid": "tqa:qw_9105", "swap": "Wagner", "distractor": "Schubert"}
+{"qid": "tqa:qw_93", "swap": "Isosceles", "distractor": "Scalene"}
+{"qid": "tqa:qw_9336", "swap": "Aaron Copland", "distractor": "Samuel Barber"}
+{"qid": "tqa:qw_9352", "swap": "Karri", "distractor": "Tuart"}
+{"qid": "tqa:qw_949", "swap": "Squash", "distractor": "Lacrosse"}
+{"qid": "tqa:qw_9494", "swap": "Lebanon", "distractor": "Jordan"}
+{"qid": "tqa:qw_9502", "swap": "Maud Adams", "distractor": "Jane Seymour"}
+{"qid": "tqa:qw_9959", "swap": "Assyria", "distractor": "Hittite Empire"}
+{"qid": "tqa:qw_9983", "swap": "Virginia", "distractor": "Massachusetts"}
+{"qid": "tqa:qw_9997", "swap": "Austria", "distractor": "Italy"}
+{"qid": "tqa:qz_1098", "swap": "Cockroach", "distractor": "Beetle"}
+{"qid": "tqa:qz_1173", "swap": "Blue Skies", "distractor": "Easter Parade"}
+{"qid": "tqa:qz_1197", "swap": "Blue", "distractor": "White"}
+{"qid": "tqa:qz_1230", "swap": "Serena Williams", "distractor": "Venus Williams"}
+{"qid": "tqa:qz_1545", "swap": "Steven Spielberg", "distractor": "Ang Lee"}
+{"qid": "tqa:qz_1693", "swap": "Burrow", "distractor": "Den"}
+{"qid": "tqa:qz_1800", "swap": "Elvis Presley", "distractor": "Cliff Richard"}
+{"qid": "tqa:qz_186", "swap": "Glacier Bay", "distractor": "Kenai Fjords"}
+{"qid": "tqa:qz_188", "swap": "Malic acid", "distractor": "Tartaric acid"}
+{"qid": "tqa:qz_2165", "swap": "Bruce Forsyth", "distractor": "Larry Grayson"}
+{"qid": "tqa:qz_2227", "swap": "The pastern", "distractor": "The hock"}
+{"qid": "tqa:qz_2397", "swap": "Tartarus", "distractor": "Asphodel Meadows"}
+{"qid": "tqa:qz_2440", "swap": "Oliver!", "distractor": "Bedknobs and Broomsticks"}
+{"qid": "tqa:qz_2654", "swap": "Jimmy Greaves", "distractor": "George Best"}
+{"qid": "tqa:qz_2873", "swap": "Squidward Tentacles", "distractor": "Mr Krabs"}
+{"qid": "tqa:qz_3027", "swap": "Peter Sutcliffe", "distractor": "Harold Shipman"}
+{"qid": "tqa:qz_3154", "swap": "Rye", "distractor": "Bexhill"}
+{"qid": "tqa:qz_3392", "swap": "Sometimes", "distractor": "Not always"}
+{"qid": "tqa:qz_3477", "swap": "The liver", "distractor": "The kidneys"}
+{"qid": "tqa:qz_349", "swap": "True", "distractor": "Sometimes"}
+{"qid": "tqa:qz_3569", "swap": "Swedish", "distractor": "Danish"}
+{"qid": "tqa:qz_3736", "swap": "Edward Heath", "distractor": "James Callaghan"}
+{"qid": "tqa:qz_3863", "swap": "Rupert Bear", "distractor": "Paddington Bear"}
+{"qid": "tqa:qz_4005", "swap": "Valéry Giscard d'Estaing", "distractor": "François Mitterrand"}
+{"qid": "tqa:qz_4047", "swap": "A toy shop", "distractor": "A pet shop"}
+{"qid": "tqa:qz_4061", "swap": "Gloucester", "distractor": "Wensleydale"}
+{"qid": "tqa:qz_4127", "swap": "Paul Daniels", "distractor": "Tommy Cooper"}
+{"qid": "tqa:qz_4175", "swap": "Green", "distractor": "Yellow"}
+{"qid": "tqa:qz_4186", "swap": "Arctic Monkeys", "distractor": "The Kooks"}
+{"qid": "tqa:qz_4226", "swap": "2nd", "distractor": "5th"}
+{"qid": "tqa:qz_4267", "swap": "Kate Nash", "distractor": "Amy Winehouse"}
+{"qid": "tqa:qz_438", "swap": "Germany", "distractor": "Netherlands"}
+{"qid": "tqa:qz_4493", "swap": "Virgo", "distractor": "Orion"}
+{"qid": "tqa:qz_4548", "swap": "Operation Market Garden", "distractor": "Operation Torch"}
+{"qid": "tqa:qz_4839", "swap": "Ollivander", "distractor": "Borgin"}
+{"qid": "tqa:qz_4911", "swap": "Julia Sawalha", "distractor": "Joanna Lumley"}
+{"qid": "tqa:qz_4923", "swap": "Frank Marker", "distractor": "Jim Bergerac"}
+{"qid": "tqa:qz_4925", "swap": "Stan Smith", "distractor": "Jimmy Connors"}
+{"qid": "tqa:qz_4991", "swap": "Inquisition", "distractor": "Reconquista"}
+{"qid": "tqa:qz_5042", "swap": "Amerigo Vespucci", "distractor": "Marco Polo"}
+{"qid": "tqa:qz_5084", "swap": "Slovenia", "distractor": "Montenegro"}
+{"qid": "tqa:qz_5236", "swap": "Tractor", "distractor": "Motorcycle"}
+{"qid": "tqa:qz_5341", "swap": "Malory Towers", "distractor": "St Clare's"}
+{"qid": "tqa:qz_5493", "swap": "Klemens von Metternich", "distractor": "Helmut Kohl"}
+{"qid": "tqa:qz_5554", "swap": "Macbeth", "distractor": "King Lear"}
+{"qid": "tqa:qz_5645", "swap": "Jingle All the Way", "distractor": "Elf"}
+{"qid": "tqa:qz_5684", "swap": "30 years of age", "distractor": "40 years of age"}
+{"qid": "tqa:qz_5790", "swap": "Fantastic Voyage", "distractor": "Modesty Blaise"}
+{"qid": "tqa:qz_5870", "swap": "Eagle", "distractor": "Condor"}
+{"qid": "tqa:qz_5918", "swap": "Brazil", "distractor": "Jabberwocky"}
+{"qid": "tqa:qz_5950", "swap": "UFO", "distractor": "Blake's 7"}
+{"qid": "tqa:qz_6077", "swap": "Snake", "distractor": "Frog"}
+{"qid": "tqa:qz_6215", "swap": "Hush Puppy", "distractor": "Charlie Horse"}
+{"qid": "tqa:qz_6235", "swap": "Italy", "distractor": "Spain"}
+{"qid": "tqa:qz_6456", "swap": "Divergent", "distractor": "The Maze Runner"}
+{"qid": "tqa:qz_6489", "swap": "Five Gold Rings", "distractor": "Seven Swans-A-Swimming"}
+{"qid": "tqa:qz_68", "swap": "Lithium", "distractor": "Neon"}
+{"qid": "tqa:qz_726", "swap": "Martin Clunes", "distractor": "Rob Brydon"}
+{"qid": "tqa:qz_737", "swap": "Michael Mann", "distractor": "Oliver Stone"}
+{"qid": "tqa:qz_952", "swap": "Fault", "distractor": "Lob"}
+{"qid": "tqa:sfq_10099", "swap": "Nevada", "distractor": "Idaho"}
+{"qid": "tqa:sfq_10167", "swap": "The Valleys", "distractor": "The Springs"}
+{"qid": "tqa:sfq_10251", "swap": "Orinoco River", "distractor": "Amazon River"}
+{"qid": "tqa:sfq_10272", "swap": "Ghoul", "distractor": "Golem"}
+{"qid": "tqa:sfq_10334", "swap": "Tess of the d'Urbervilles", "distractor": "Jude the Obscure"}
+{"qid": "tqa:sfq_10336", "swap": "Fiji", "distractor": "Samoa"}
+{"qid": "tqa:sfq_10342", "swap": "Dan Archer", "distractor": "Walter Gabriel"}
+{"qid": "tqa:sfq_10482", "swap": "Les Misérables", "distractor": "Cats"}
+{"qid": "tqa:sfq_10502", "swap": "Midsomer Murders", "distractor": "A Touch of Frost"}
+{"qid": "tqa:sfq_10529", "swap": "Austria", "distractor": "Switzerland"}
+{"qid": "tqa:sfq_10701", "swap": "The Edge", "distractor": "Bob Geldof"}
+{"qid": "tqa:sfq_10769", "swap": "Jim Rosenthal", "distractor": "Des Lynam"}
+{"qid": "tqa:sfq_10873", "swap": "Murder", "distractor": "Flock"}
+{"qid": "tqa:sfq_11145", "swap": "Traffic light", "distractor": "Cash register"}
+{"qid": "tqa:sfq_11150", "swap": "Carl Lewis", "distractor": "Usain Bolt"}
+{"qid": "tqa:sfq_11182", "swap": "Grace Slick", "distractor": "Joan Baez"}
+{"qid": "tqa:sfq_11239", "swap": "Shimon Peres", "distractor": "Anwar Sadat"}
+{"qid": "tqa:sfq_11266", "swap": "Poetry", "distractor": "Philosophy"}
+{"qid": "tqa:sfq_11331", "swap": "Fulham", "distractor": "Crystal Palace"}
+{"qid": "tqa:sfq_11478", "swap": "Captain", "distractor": "Brigadier"}
+{"qid": "tqa:sfq_11726", "swap": "Wood", "distractor": "Metal"}
+{"qid": "tqa:sfq_1175", "swap": "Stop", "distractor": "Yield"}
+{"qid": "tqa:sfq_11822", "swap": "The Mikado", "distractor": "Princess Ida"}
+{"qid": "tqa:sfq_11956", "swap": "Dunsinane Castle", "distractor": "Glamis Castle"}
+{"qid": "tqa:sfq_12053", "swap": "Henry II", "distractor": "Richard I"}
+{"qid": "tqa:sfq_12088", "swap": "Oliver Letwin", "distractor": "Jonathan Aitken"}
+{"qid": "tqa:sfq_12180", "swap": "Peter Pan", "distractor": "Falkor the Luckdragon"}
+{"qid": "tqa:sfq_12186", "swap": "Dixon of Dock Green", "distractor": "Softly Softly"}
+{"qid": "tqa:sfq_12193", "swap": "Jack Hawkins", "distractor": "Nigel Patrick"}
+{"qid": "tqa:sfq_12305", "swap": "Hollandaise", "distractor": "Velouté"}
+{"qid": "tqa:sfq_12309", "swap": "Suez", "distractor": "Kiel"}
+{"qid": "tqa:sfq_12360", "swap": "Eight Cousins", "distractor": "What Katy Did"}
+{"qid": "tqa:sfq_12370", "swap": "Sardinia", "distractor": "Corsica"}
+{"qid": "tqa:sfq_12424", "swap": "The Snail", "distractor": "The Bee"}
+{"qid": "tqa:sfq_12471", "swap": "Dickens", "distractor": "Fleming"}
+{"qid": "tqa:sfq_12523", "swap": "Hippogriff", "distractor": "Werewolf"}
+{"qid": "tqa:sfq_12623", "swap": "Ford", "distractor": "Peugeot"}
+{"qid": "tqa:sfq_12664", "swap": "Ullswater", "distractor": "Derwentwater"}
+{"qid": "tqa:sfq_12724", "swap": "Red Sea", "distractor": "Mediterranean Sea"}
+{"qid": "tqa:sfq_12765", "swap": "Mrs Bardell", "distractor": "Mrs Danvers"}
+{"qid": "tqa:sfq_12871", "swap": "Pineapple juice", "distractor": "Cranberry juice"}
+{"qid": "tqa:sfq_12881", "swap": "Emmeline Pankhurst", "distractor": "Christabel Pankhurst"}
+{"qid": "tqa:sfq_12896", "swap": "Whatever You Want", "distractor": "Rockin' All Over the World"}
+{"qid": "tqa:sfq_13", "swap": "Ate the cheese", "distractor": "Gnawed the rope"}
+{"qid": "tqa:sfq_13100", "swap": "Lemon", "distractor": "Almond"}
+{"qid": "tqa:sfq_13175", "swap": "Glasgow Boys", "distractor": "Newlyn School"}
+{"qid": "tqa:sfq_13222", "swap": "Frank Sinatra", "distractor": "Bing Crosby"}
+{"qid": "tqa:sfq_13315", "swap": "Venus Williams", "distractor": "Martina Navratilova"}
+{"qid": "tqa:sfq_13456", "swap": "Rotherham United", "distractor": "Barnsley"}
+{"qid": "tqa:sfq_13471", "swap": "Daffy Duck", "distractor": "Tweety"}
+{"qid": "tqa:sfq_1375", "swap": "Peter the Great", "distractor": "Boris Godunov"}
+{"qid": "tqa:sfq_13799", "swap": "Versailles", "distractor": "Verdun"}
+{"qid": "tqa:sfq_13876", "swap": "Bloodhound", "distractor": "Dalmatian"}
+{"qid": "tqa:sfq_13894", "swap": "Willem de Kooning", "distractor": "Mark Rothko"}
+{"qid": "tqa:sfq_14030", "swap": "Russell Grant", "distractor": "Robbie Savage"}
+{"qid": "tqa:sfq_14036", "swap": "Chennai", "distractor": "Delhi"}
+{"qid": "tqa:sfq_14106", "swap": "Yalta Conference", "distractor": "Tehran Conference"}
+{"qid": "tqa:sfq_14108", "swap": "Stravinsky", "distractor": "Tchaikovsky"}
+{"qid": "tqa:sfq_14149", "swap": "Greene King", "distractor": "Marston's"}
+{"qid": "tqa:sfq_14182", "swap": "Groucho Marx", "distractor": "Dorothy Parker"}
+{"qid": "tqa:sfq_14306", "swap": "Samuel Pepys", "distractor": "Horace Walpole"}
+{"qid": "tqa:sfq_14368", "swap": "Harrow", "distractor": "Winchester"}
+{"qid": "tqa:sfq_14380", "swap": "Hera", "distractor": "Athena"}
+{"qid": "tqa:sfq_1461", "swap": "Great Highland bagpipes", "distractor": "Northumbrian smallpipes"}
+{"qid": "tqa:sfq_14635", "swap": "Jason Manford", "distractor": "Peter Kay"}
+{"qid": "tqa:sfq_14728", "swap": "Sir Henry Wood", "distractor": "Sir Thomas Beecham"}
+{"qid": "tqa:sfq_14740", "swap": "DIV", "distractor": "DXV"}
+{"qid": "tqa:sfq_14956", "swap": "Wheat", "distractor": "Maize"}
+{"qid": "tqa:sfq_14991", "swap": "Cape Town", "distractor": "Durban"}
+{"qid": "tqa:sfq_15036", "swap": "Paul Newman", "distractor": "Jack Nicholson"}
+{"qid": "tqa:sfq_15080", "swap": "Zephyrus", "distractor": "Eurus"}
+{"qid": "tqa:sfq_15113", "swap": "Red", "distractor": "Blue"}
+{"qid": "tqa:sfq_15254", "swap": "Charlie Chaplin", "distractor": "Harold Lloyd"}
+{"qid": "tqa:sfq_15421", "swap": "Jamaica", "distractor": "Cuba"}
+{"qid": "tqa:sfq_15472", "swap": "Suzuki", "distractor": "Mazda"}
+{"qid": "tqa:sfq_1564", "swap": "Kate Winslet", "distractor": "Nicole Kidman"}
+{"qid": "tqa:sfq_15663", "swap": "Terry and June", "distractor": "Just Good Friends"}
+{"qid": "tqa:sfq_15759", "swap": "Myanmar", "distractor": "Bangladesh"}
+{"qid": "tqa:sfq_161", "swap": "Segment", "distractor": "Quadrant"}
+{"qid": "tqa:sfq_16267", "swap": "The Mister", "distractor": "Darker"}
+{"qid": "tqa:sfq_16309", "swap": "Kate Bush", "distractor": "Anna Calvi"}
+{"qid": "tqa:sfq_16363", "swap": "David Livingstone", "distractor": "James Bruce"}
+{"qid": "tqa:sfq_16410", "swap": "Penelope Fitzgerald", "distractor": "Iris Murdoch"}
+{"qid": "tqa:sfq_16531", "swap": "The Stooges", "distractor": "New York Dolls"}
+{"qid": "tqa:sfq_16584", "swap": "Howards End", "distractor": "Maurice"}
+{"qid": "tqa:sfq_16593", "swap": "Andrew Jackson", "distractor": "William Henry Harrison"}
+{"qid": "tqa:sfq_16679", "swap": "Dinar", "distractor": "Dirham"}
+{"qid": "tqa:sfq_16690", "swap": "Magnificat", "distractor": "Benedictus"}
+{"qid": "tqa:sfq_16741", "swap": "Q", "distractor": "C"}
+{"qid": "tqa:sfq_1682", "swap": "Alan Bennett", "distractor": "Alan Bleasdale"}
+{"qid": "tqa:sfq_16888", "swap": "Bedfordshire", "distractor": "Oxfordshire"}
+{"qid": "tqa:sfq_16964", "swap": "Gloria Steinem", "distractor": "Betty Friedan"}
+{"qid": "tqa:sfq_17035", "swap": "Empire", "distractor": "Total Film"}
+{"qid": "tqa:sfq_17120", "swap": "Michael Gove", "distractor": "Philip Hammond"}
+{"qid": "tqa:sfq_17210", "swap": "Bath", "distractor": "Lincoln"}
+{"qid": "tqa:sfq_17274", "swap": "Poppy", "distractor": "Sunflower"}
+{"qid": "tqa:sfq_17405", "swap": "Canary Islands", "distractor": "Hawaiian Islands"}
+{"qid": "tqa:sfq_17530", "swap": "Rover Scouts", "distractor": "Senior Scouts"}
+{"qid": "tqa:sfq_17705", "swap": "Henry Ford", "distractor": "John D. Rockefeller"}
+{"qid": "tqa:sfq_17706", "swap": "Polar bear", "distractor": "Black bear"}
+{"qid": "tqa:sfq_17761", "swap": "Jamaica Inn", "distractor": "My Cousin Rachel"}
+{"qid": "tqa:sfq_17779", "swap": "Muhammad Ali", "distractor": "Joe Louis"}
+{"qid": "tqa:sfq_17967", "swap": "Eugen Sandow", "distractor": "Jack LaLanne"}
+{"qid": "tqa:sfq_18192", "swap": "Henry VI", "distractor": "Richard III"}
+{"qid": "tqa:sfq_18243", "swap": "Andrew Jackson", "distractor": "James K. Polk"}
+{"qid": "tqa:sfq_18276", "swap": "A bird", "distractor": "A river"}
+{"qid": "tqa:sfq_18346", "swap": "Titus", "distractor": "Philemon"}
+{"qid": "tqa:sfq_18352", "swap": "If You Go Away", "distractor": "Amsterdam"}
+{"qid": "tqa:sfq_18370", "swap": "Penelope Lively", "distractor": "Barbara Pym"}
+{"qid": "tqa:sfq_18519", "swap": "Newark", "distractor": "Atlantic City"}
+{"qid": "tqa:sfq_186", "swap": "Ophelia", "distractor": "Cordelia"}
+{"qid": "tqa:sfq_18732", "swap": "Lucerne", "distractor": "Zurich"}
+{"qid": "tqa:sfq_18761", "swap": "Charlton Athletic", "distractor": "Burnley"}
+{"qid": "tqa:sfq_18832", "swap": "Wrestling", "distractor": "Boxing"}
+{"qid": "tqa:sfq_18850", "swap": "Callum McManaman", "distractor": "Shaun Maloney"}
+{"qid": "tqa:sfq_18852", "swap": "Austria", "distractor": "France"}
+{"qid": "tqa:sfq_18907", "swap": "La Mer du Nord", "distractor": "Le Pas de Calais"}
+{"qid": "tqa:sfq_18936", "swap": "Toyota", "distractor": "Nissan"}
+{"qid": "tqa:sfq_19", "swap": "Rhodes", "distractor": "Cyprus"}
+{"qid": "tqa:sfq_19014", "swap": "Michael Tippett", "distractor": "William Walton"}
+{"qid": "tqa:sfq_19103", "swap": "Achille Lauro", "distractor": "Andrea Doria"}
+{"qid": "tqa:sfq_19142", "swap": "Charles Darwin", "distractor": "Michael Faraday"}
+{"qid": "tqa:sfq_19279", "swap": "Rachmaninoff", "distractor": "Mussorgsky"}
+{"qid": "tqa:sfq_19282", "swap": "Acacia", "distractor": "Melaleuca"}
+{"qid": "tqa:sfq_1937", "swap": "Spain", "distractor": "Brazil"}
+{"qid": "tqa:sfq_19424", "swap": "Dunfermline", "distractor": "Carlton House"}
+{"qid": "tqa:sfq_19469", "swap": "Tower Bridge", "distractor": "London Bridge"}
+{"qid": "tqa:sfq_19508", "swap": "Amy Winehouse", "distractor": "Etta James"}
+{"qid": "tqa:sfq_19572", "swap": "Shivering", "distractor": "Sneezing"}
+{"qid": "tqa:sfq_19603", "swap": "Home-Start", "distractor": "Family Action"}
+{"qid": "tqa:sfq_19820", "swap": "Caligula", "distractor": "Domitian"}
+{"qid": "tqa:sfq_19848", "swap": "The Price Is Right", "distractor": "Family Fortunes"}
+{"qid": "tqa:sfq_20152", "swap": "Cairo", "distractor": "Tunis"}
+{"qid": "tqa:sfq_20251", "swap": "Tagus", "distractor": "Ebro"}
+{"qid": "tqa:sfq_20388", "swap": "Bold Street", "distractor": "Lime Street"}
+{"qid": "tqa:sfq_20394", "swap": "Michael Aspel", "distractor": "Nicholas Parsons"}
+{"qid": "tqa:sfq_20424", "swap": "Japan", "distractor": "Malaysia"}
+{"qid": "tqa:sfq_20461", "swap": "Tim Henman", "distractor": "Jeremy Bates"}
+{"qid": "tqa:sfq_20510", "swap": "Commodore", "distractor": "Captain"}
+{"qid": "tqa:sfq_20548", "swap": "Silver birch", "distractor": "English oak"}
+{"qid": "tqa:sfq_20740", "swap": "John Spencer", "distractor": "Alex Higgins"}
+{"qid": "tqa:sfq_20946", "swap": "The Liberal Democrats", "distractor": "The Natural Law Party"}
+{"qid": "tqa:sfq_21248", "swap": "Around the World in 80 Days", "distractor": "The Pink Panther"}
+{"qid": "tqa:sfq_21348", "swap": "James Patterson", "distractor": "Stephen King"}
+{"qid": "tqa:sfq_21744", "swap": "Ralph Vaughan Williams", "distractor": "Edward Elgar"}
+{"qid": "tqa:sfq_21930", "swap": "Pleiades", "distractor": "Naiads"}
+{"qid": "tqa:sfq_22100", "swap": "Alexander Armstrong", "distractor": "Richard Osman"}
+{"qid": "tqa:sfq_22149", "swap": "Bill Cosby", "distractor": "Ed Asner"}
+{"qid": "tqa:sfq_22161", "swap": "Borussia Dortmund", "distractor": "Bayer Leverkusen"}
+{"qid": "tqa:sfq_22210", "swap": "Philip Green", "distractor": "Stelios Haji-Ioannou"}
+{"qid": "tqa:sfq_22266", "swap": "Carry On Spying", "distractor": "Carry On Screaming"}
+{"qid": "tqa:sfq_22294", "swap": "Arthur Conan Doyle", "distractor": "H. Rider Haggard"}
+{"qid": "tqa:sfq_22421", "swap": "Harold Pinter", "distractor": "William Golding"}
+{"qid": "tqa:sfq_22425", "swap": "Neroli", "distractor": "Bergamot"}
+{"qid": "tqa:sfq_22505", "swap": "The Milky Way", "distractor": "The Moon"}
+{"qid": "tqa:sfq_22539", "swap": "Edward I", "distractor": "Edward III"}
+{"qid": "tqa:sfq_22554", "swap": "The Penny Red", "distractor": "The Halfpenny Green"}
+{"qid": "tqa:sfq_22626", "swap": "Hermann Göring", "distractor": "Joseph Goebbels"}
+{"qid": "tqa:sfq_22709", "swap": "Velázquez", "distractor": "Tintoretto"}
+{"qid": "tqa:sfq_22841", "swap": "Gioachino Rossini", "distractor": "Jacques Offenbach"}
+{"qid": "tqa:sfq_2286", "swap": "Jacques Charles", "distractor": "Amedeo Avogadro"}
+{"qid": "tqa:sfq_22863", "swap": "Rabona", "distractor": "Panenka"}
+{"qid": "tqa:sfq_22891", "swap": "Diphtheria", "distractor": "Scarlet fever"}
+{"qid": "tqa:sfq_22924", "swap": "Fatty tissue lump", "distractor": "Bone spur"}
+{"qid": "tqa:sfq_22964", "swap": "Highgrove House", "distractor": "Bagshot Park"}
+{"qid": "tqa:sfq_22986", "swap": "Chin", "distractor": "Wrist"}
+{"qid": "tqa:sfq_23017", "swap": "Rob Andrew", "distractor": "Brian Moore"}
+{"qid": "tqa:sfq_2305", "swap": "Abigail", "distractor": "Michal"}
+{"qid": "tqa:sfq_23085", "swap": "Gizzard", "distractor": "Syrinx"}
+{"qid": "tqa:sfq_23246", "swap": "Chepstow", "distractor": "Haydock"}
+{"qid": "tqa:sfq_23258", "swap": "William IV", "distractor": "George III"}
+{"qid": "tqa:sfq_23291", "swap": "Benfica", "distractor": "Sporting CP"}
+{"qid": "tqa:sfq_23372", "swap": "The Panchen Lama", "distractor": "The Karmapa"}
+{"qid": "tqa:sfq_23388", "swap": "Thailand", "distractor": "Myanmar"}
+{"qid": "tqa:sfq_23424", "swap": "Chimera", "distractor": "Sphinx"}
+{"qid": "tqa:sfq_23449", "swap": "Naseby", "distractor": "Marston Moor"}
+{"qid": "tqa:sfq_23460", "swap": "Leeds/Bradford", "distractor": "Nottingham/Derby"}
+{"qid": "tqa:sfq_23524", "swap": "Cotswolds", "distractor": "Quantocks"}
+{"qid": "tqa:sfq_23533", "swap": "Garlic", "distractor": "Leek"}
+{"qid": "tqa:sfq_2362", "swap": "Hearts", "distractor": "Dundee"}
+{"qid": "tqa:sfq_23812", "swap": "Abide with Me", "distractor": "Swing Low, Sweet Chariot"}
+{"qid": "tqa:sfq_23893", "swap": "Suetonius", "distractor": "Livy"}
+{"qid": "tqa:sfq_2399", "swap": "Hector Berlioz", "distractor": "Georges Bizet"}
+{"qid": "tqa:sfq_23994", "swap": "Giacomo Puccini", "distractor": "Engelbert Humperdinck"}
+{"qid": "tqa:sfq_24077", "swap": "Turkey", "distractor": "Georgia"}
+{"qid": "tqa:sfq_24133", "swap": "Podemos", "distractor": "New Democracy"}
+{"qid": "tqa:sfq_24151", "swap": "Air pressure", "distractor": "Wind speed"}
+{"qid": "tqa:sfq_24225", "swap": "Hieroglyphics", "distractor": "Linear B"}
+{"qid": "tqa:sfq_24247", "swap": "Staten Island", "distractor": "Governors Island"}
+{"qid": "tqa:sfq_24275", "swap": "Jeddah", "distractor": "Mecca"}
+{"qid": "tqa:sfq_24340", "swap": "The Madness of George III", "distractor": "Talking Heads"}
+{"qid": "tqa:sfq_24361", "swap": "Hand", "distractor": "Skull"}
+{"qid": "tqa:sfq_24363", "swap": "Thomas Gainsborough", "distractor": "John Sell Cotman"}
+{"qid": "tqa:sfq_24414", "swap": "Zico", "distractor": "Romário"}
+{"qid": "tqa:sfq_24521", "swap": "Stephen Fry", "distractor": "Rowan Atkinson"}
+{"qid": "tqa:sfq_24697", "swap": "Len Deighton", "distractor": "Graham Greene"}
+{"qid": "tqa:sfq_24762", "swap": "Richard II", "distractor": "Henry V"}
+{"qid": "tqa:sfq_24884", "swap": "Kia", "distractor": "Toyota"}
+{"qid": "tqa:sfq_2494", "swap": "British Virgin Islands", "distractor": "Cayman Islands"}
+{"qid": "tqa:sfq_24980", "swap": "Kelowna", "distractor": "Kamloops"}
+{"qid": "tqa:sfq_2500", "swap": "South America", "distractor": "Africa"}
+{"qid": "tqa:sfq_25100", "swap": "Copper", "distractor": "Titanium"}
+{"qid": "tqa:sfq_25364", "swap": "Sculpture", "distractor": "Engineering"}
+{"qid": "tqa:sfq_25386", "swap": "Sutton United", "distractor": "Dagenham & Redbridge"}
+{"qid": "tqa:sfq_25398", "swap": "The Sunday Times", "distractor": "The Sunday Telegraph"}
+{"qid": "tqa:sfq_25418", "swap": "Lyndhurst", "distractor": "Romsey"}
+{"qid": "tqa:sfq_25451", "swap": "Gin", "distractor": "Vodka"}
+{"qid": "tqa:sfq_25534", "swap": "Joseph Heller", "distractor": "James Jones"}
+{"qid": "tqa:sfq_25777", "swap": "Henry VI", "distractor": "Edward IV"}
+{"qid": "tqa:sfq_25843", "swap": "Fox", "distractor": "Horse"}
+{"qid": "tqa:sfq_25914", "swap": "Iron", "distractor": "Zinc"}
+{"qid": "tqa:sfq_25987", "swap": "Pebble Beach", "distractor": "St Andrews"}
+{"qid": "tqa:sfq_26116", "swap": "Rome", "distractor": "Prague"}
+{"qid": "tqa:sfq_26140", "swap": "Mr Pickwick", "distractor": "Mr Gradgrind"}
+{"qid": "tqa:sfq_2677", "swap": "Ambleside", "distractor": "Kendal"}
+{"qid": "tqa:sfq_2723", "swap": "Cammell Laird", "distractor": "John Brown & Company"}
+{"qid": "tqa:sfq_273", "swap": "Cher", "distractor": "Barbra Streisand"}
+{"qid": "tqa:sfq_2751", "swap": "Robert Maxwell", "distractor": "Rupert Murdoch"}
+{"qid": "tqa:sfq_2778", "swap": "India", "distractor": "Bangladesh"}
+{"qid": "tqa:sfq_2984", "swap": "Ronald Reagan", "distractor": "Ralph Yarborough"}
+{"qid": "tqa:sfq_302", "swap": "Salem House", "distractor": "Lowood School"}
+{"qid": "tqa:sfq_3105", "swap": "Madrid", "distractor": "Seville"}
+{"qid": "tqa:sfq_3243", "swap": "Orlando Bloom", "distractor": "Russell Crowe"}
+{"qid": "tqa:sfq_3253", "swap": "Mars", "distractor": "Mercury"}
+{"qid": "tqa:sfq_3278", "swap": "Rock Hudson", "distractor": "Kirk Douglas"}
+{"qid": "tqa:sfq_3409", "swap": "Sleep", "distractor": "Sweating"}
+{"qid": "tqa:sfq_3490", "swap": "Wigan", "distractor": "St Helens"}
+{"qid": "tqa:sfq_3513", "swap": "Rodgers and Hammerstein", "distractor": "Flanders and Swann"}
+{"qid": "tqa:sfq_3544", "swap": "Minder", "distractor": "The Royle Family"}
+{"qid": "tqa:sfq_3547", "swap": "Armstrong Siddeley", "distractor": "Singer"}
+{"qid": "tqa:sfq_3764", "swap": "Severn", "distractor": "Wye"}
+{"qid": "tqa:sfq_3812", "swap": "Courgette", "distractor": "Potato"}
+{"qid": "tqa:sfq_3828", "swap": "James Chadwick", "distractor": "Niels Bohr"}
+{"qid": "tqa:sfq_3898", "swap": "Septimus", "distractor": "Horatio"}
+{"qid": "tqa:sfq_4027", "swap": "Davies", "distractor": "Williams"}
+{"qid": "tqa:sfq_4325", "swap": "Red", "distractor": "Green"}
+{"qid": "tqa:sfq_4599", "swap": "Bobby Moore", "distractor": "Paul Gascoigne"}
+{"qid": "tqa:sfq_4619", "swap": "Ear", "distractor": "Kidney"}
+{"qid": "tqa:sfq_4712", "swap": "Oscar Wilde", "distractor": "Ambrose Bierce"}
+{"qid": "tqa:sfq_4713", "swap": "Margo Leadbetter", "distractor": "Sarah Waterman"}
+{"qid": "tqa:sfq_4762", "swap": "Winston Churchill", "distractor": "Aldous Huxley"}
+{"qid": "tqa:sfq_4770", "swap": "T. S. Eliot", "distractor": "John Masefield"}
+{"qid": "tqa:sfq_4773", "swap": "Switzerland", "distractor": "Barbados"}
+{"qid": "tqa:sfq_4792", "swap": "Heights", "distractor": "Water"}
+{"qid": "tqa:sfq_4807", "swap": "Lima", "distractor": "Bogotá"}
+{"qid": "tqa:sfq_486", "swap": "Lulu", "distractor": "Dusty Springfield"}
+{"qid": "tqa:sfq_4880", "swap": "Desmond Tutu", "distractor": "Kofi Annan"}
+{"qid": "tqa:sfq_4963", "swap": "Atrophied", "distractor": "Dormant"}
+{"qid": "tqa:sfq_4965", "swap": "Michael Connelly", "distractor": "Patricia Cornwell"}
+{"qid": "tqa:sfq_4985", "swap": "Saratoga", "distractor": "Louisbourg"}
+{"qid": "tqa:sfq_5051", "swap": "Prince Edmund", "distractor": "Prince Alfonso"}
+{"qid": "tqa:sfq_5258", "swap": "Skin", "distractor": "Ear"}
+{"qid": "tqa:sfq_530", "swap": "Seven Swans a-Swimming", "distractor": "Nine Ladies Dancing"}
+{"qid": "tqa:sfq_5321", "swap": "Tokyo 1964", "distractor": "Munich 1972"}
+{"qid": "tqa:sfq_5476", "swap": "Vostok", "distractor": "Luna"}
+{"qid": "tqa:sfq_5501", "swap": "Derwent Water", "distractor": "Ullswater"}
+{"qid": "tqa:sfq_5573", "swap": "John F Kennedy", "distractor": "Harry S Truman"}
+{"qid": "tqa:sfq_5689", "swap": "Fort Lauderdale", "distractor": "Key West"}
+{"qid": "tqa:sfq_570", "swap": "Dominic Grieve", "distractor": "Chris Grayling"}
+{"qid": "tqa:sfq_5941", "swap": "Carthage", "distractor": "Nineveh"}
+{"qid": "tqa:sfq_6038", "swap": "Liberal Democrats", "distractor": "British National Party"}
+{"qid": "tqa:sfq_6104", "swap": "Debussy", "distractor": "Ravel"}
+{"qid": "tqa:sfq_6138", "swap": "Harold Wilson", "distractor": "Edward Heath"}
+{"qid": "tqa:sfq_6142", "swap": "Leaning on a Lamp-post", "distractor": "Mr Wu's a Window Cleaner Now"}
+{"qid": "tqa:sfq_625", "swap": "Connecticut", "distractor": "Rhode Island"}
+{"qid": "tqa:sfq_6361", "swap": "Jon Pertwee", "distractor": "Tom Baker"}
+{"qid": "tqa:sfq_6518", "swap": "Charles Dickens", "distractor": "Anthony Trollope"}
+{"qid": "tqa:sfq_6582", "swap": "Isle of Mull", "distractor": "Isle of Lewis"}
+{"qid": "tqa:sfq_6589", "swap": "Bald Eagle", "distractor": "Peregrine Falcon"}
+{"qid": "tqa:sfq_6599", "swap": "Guyana", "distractor": "Bahamas"}
+{"qid": "tqa:sfq_6611", "swap": "Wizard", "distractor": "Slipstream"}
+{"qid": "tqa:sfq_6754", "swap": "Minnesota Fats", "distractor": "Charlie Burns"}
+{"qid": "tqa:sfq_6756", "swap": "Joseph Priestley", "distractor": "Claude Berthollet"}
+{"qid": "tqa:sfq_6970", "swap": "Rhys Ifans", "distractor": "Matthew Rhys"}
+{"qid": "tqa:sfq_7140", "swap": "Calculon", "distractor": "Hedonismbot"}
+{"qid": "tqa:sfq_7325", "swap": "Tom Brown at Cambridge", "distractor": "Tom Brown's Holiday"}
+{"qid": "tqa:sfq_7383", "swap": "Les Dawson", "distractor": "Frankie Howerd"}
+{"qid": "tqa:sfq_7427", "swap": "Howard Hawks", "distractor": "John Huston"}
+{"qid": "tqa:sfq_7551", "swap": "Seattle", "distractor": "Los Angeles"}
+{"qid": "tqa:sfq_7739", "swap": "Burgundy", "distractor": "Bordeaux"}
+{"qid": "tqa:sfq_7764", "swap": "Sparta", "distractor": "Syracuse"}
+{"qid": "tqa:sfq_7935", "swap": "Rebus", "distractor": "Morse"}
+{"qid": "tqa:sfq_8059", "swap": "Copenhagen", "distractor": "Reykjavik"}
+{"qid": "tqa:sfq_811", "swap": "John Wayne", "distractor": "Henry Fonda"}
+{"qid": "tqa:sfq_8111", "swap": "Wars of the Roses", "distractor": "Thirty Years War"}
+{"qid": "tqa:sfq_819", "swap": "Lerner and Loewe", "distractor": "Gilbert and Sullivan"}
+{"qid": "tqa:sfq_8344", "swap": "Gordon Ramsay", "distractor": "Jamie Oliver"}
+{"qid": "tqa:sfq_8482", "swap": "Kentucky", "distractor": "Ohio"}
+{"qid": "tqa:sfq_8523", "swap": "Carthaginians", "distractor": "Macedonians"}
+{"qid": "tqa:sfq_8650", "swap": "China", "distractor": "Japan"}
+{"qid": "tqa:sfq_8710", "swap": "Morocco", "distractor": "Tunisia"}
+{"qid": "tqa:sfq_8711", "swap": "Thrush", "distractor": "Sparrow"}
+{"qid": "tqa:sfq_8726", "swap": "Suspension", "distractor": "Cantilever"}
+{"qid": "tqa:sfq_873", "swap": "Martin Luther King", "distractor": "Malcolm X"}
+{"qid": "tqa:sfq_8755", "swap": "James Bond", "distractor": "Han Solo"}
+{"qid": "tqa:sfq_8824", "swap": "Squash", "distractor": "Curling"}
+{"qid": "tqa:sfq_8841", "swap": "Gin", "distractor": "Rum"}
+{"qid": "tqa:sfq_8887", "swap": "1500-1540", "distractor": "1521-1560"}
+{"qid": "tqa:sfq_8949", "swap": "Mullins", "distractor": "Walsh"}
+{"qid": "tqa:sfq_8960", "swap": "Foo Fighters", "distractor": "Muse"}
+{"qid": "tqa:sfq_8966", "swap": "Adolf Hitler", "distractor": "Joseph Stalin"}
+{"qid": "tqa:sfq_9126", "swap": "Chancellor of the Exchequer", "distractor": "Home Secretary"}
+{"qid": "tqa:sfq_9153", "swap": "A hired mercenary", "distractor": "A naval oarsman"}
+{"qid": "tqa:sfq_9165", "swap": "Mercedes-Benz", "distractor": "Saab"}
+{"qid": "tqa:sfq_9267", "swap": "Seat", "distractor": "Dacia"}
+{"qid": "tqa:sfq_9308", "swap": "Jupiter", "distractor": "Neptune"}
+{"qid": "tqa:sfq_9325", "swap": "Charade", "distractor": "Days of Wine and Roses"}
+{"qid": "tqa:sfq_9492", "swap": "Tasman Sea", "distractor": "Arafura Sea"}
+{"qid": "tqa:sfq_9507", "swap": "Jacob", "distractor": "Ishmael"}
+{"qid": "tqa:sfq_9579", "swap": "Ringed seal", "distractor": "Harbour porpoise"}
+{"qid": "tqa:sfq_9583", "swap": "Parallel bars", "distractor": "High bar"}
+{"qid": "tqa:sfq_9630", "swap": "Isuzu", "distractor": "Mazda"}
+{"qid": "tqa:sfq_9725", "swap": "George Bernard Shaw", "distractor": "T. S. Eliot"}
+{"qid": "tqa:sfq_9746", "swap": "John XXIII", "distractor": "Benedict XV"}
+{"qid": "tqa:sfq_9788", "swap": "AS Monaco", "distractor": "Urawa Red Diamonds"}
+{"qid": "tqa:sfq_9826", "swap": "Lancelot", "distractor": "Percival"}
+{"qid": "tqa:sfq_985", "swap": "The Chicago Symphony Orchestra", "distractor": "The New York Philharmonic"}
+{"qid": "tqa:sfq_9906", "swap": "Silver Pit", "distractor": "Goodwin Sands"}
+{"qid": "tqa:sfq_9907", "swap": "The Planets", "distractor": "The Dream of Gerontius"}
+{"qid": "tqa:tb_1015", "swap": "San Marino", "distractor": "Liechtenstein"}
+{"qid": "tqa:tb_1041", "swap": "\"beyond the pale\"", "distractor": "\"off the map\""}
+{"qid": "tqa:tb_1075", "swap": "Inselbergs", "distractor": "Hoodoos"}
+{"qid": "tqa:tb_1113", "swap": "Jersey", "distractor": "Guernsey"}
+{"qid": "tqa:tb_1491", "swap": "Nightingale", "distractor": "Roc"}
+{"qid": "tqa:tb_1945", "swap": "Origin of the Moon", "distractor": "Formation of the ozone layer"}
+{"qid": "tqa:tb_2135", "swap": "Palmitic acid", "distractor": "Stearic acid"}
+{"qid": "tqa:tb_218", "swap": "Bowler", "distractor": "Homburg"}
+{"qid": "tqa:tb_221", "swap": "Telamon", "distractor": "Herm"}
+{"qid": "tqa:tb_2281", "swap": "Aurora", "distractor": "Titania"}
+{"qid": "tqa:tb_2329", "swap": "McLaren and Williams", "distractor": "Williams and Renault"}
+{"qid": "tqa:tb_299", "swap": "Bakelite", "distractor": "Celluloid"}
+{"qid": "tqa:tb_307", "swap": "Cannes Lions", "distractor": "Addy Awards"}
+{"qid": "tqa:tb_526", "swap": "Zero Dark Thirty", "distractor": "Black Hawk Down"}
+{"qid": "tqa:tb_83", "swap": "Minotaur", "distractor": "Hydra"}
+{"qid": "tqa:tb_992", "swap": "Montenegro", "distractor": "North Macedonia"}
+{"qid": "tqa:tc_1250", "swap": "Steffi Graf", "distractor": "Monica Seles"}
+{"qid": "tqa:tc_1321", "swap": "Walker Cup", "distractor": "Davis Cup"}
+{"qid": "tqa:tc_1331", "swap": "The Beach Boys", "distractor": "The Four Seasons"}
+{"qid": "tqa:tc_1341", "swap": "Chernenko", "distractor": "Kosygin"}
+{"qid": "tqa:tc_1456", "swap": "Los Angeles Dodgers", "distractor": "New York Yankees"}
+{"qid": "tqa:tc_1484", "swap": "Joe Louis", "distractor": "Jack Dempsey"}
+{"qid": "tqa:tc_1542", "swap": "Boston Red Sox", "distractor": "Cincinnati Reds"}
+{"qid": "tqa:tc_1602", "swap": "Parrish", "distractor": "Mickey One"}
+{"qid": "tqa:tc_1623", "swap": "Allan Melvin", "distractor": "Don Messick"}
+{"qid": "tqa:tc_1635", "swap": "Carol Burnett", "distractor": "Mary Tyler Moore"}
+{"qid": "tqa:tc_1693", "swap": "Andre Agassi", "distractor": "Boris Becker"}
+{"qid": "tqa:tc_1865", "swap": "1920s", "distractor": "1940s"}
+{"qid": "tqa:tc_1977", "swap": "Vietnam War", "distractor": "Korean War"}
+{"qid": "tqa:tc_219", "swap": "Blue", "distractor": "Red"}
+{"qid": "tqa:tc_2202", "swap": "IL", "distractor": "IR"}
+{"qid": "tqa:tc_2299", "swap": "Stabbed", "distractor": "Poisoned"}
+{"qid": "tqa:tc_2417", "swap": "Khabarovsk", "distractor": "Magadan"}
+{"qid": "tqa:tc_2644", "swap": "Environment Party", "distractor": "Conservation Party"}
+{"qid": "tqa:tc_2701", "swap": "Abraham Lincoln", "distractor": "Malcolm X"}
+{"qid": "tqa:tc_2728", "swap": "Clay", "distractor": "Limestone"}
+{"qid": "tqa:tc_276", "swap": "Bryan Adams", "distractor": "Michael Bolton"}
+{"qid": "tqa:tc_2818", "swap": "Sargassum", "distractor": "Nori"}
+{"qid": "tqa:tc_2834", "swap": "Bee", "distractor": "Termite"}
+{"qid": "tqa:tc_2836", "swap": "Ecology", "distractor": "Entomology"}
+{"qid": "tqa:tc_2861", "swap": "Xerophytes", "distractor": "Halophytes"}
+{"qid": "tqa:tc_298", "swap": "Czechoslovakia", "distractor": "Bulgaria"}
+{"qid": "tqa:tc_3070", "swap": "Limestone", "distractor": "Kaolin"}
+{"qid": "tqa:tc_3086", "swap": "Phlogiston", "distractor": "Caloric"}
+{"qid": "tqa:tc_455", "swap": "Scarface", "distractor": "Batman Returns"}
+{"qid": "tqa:tc_626", "swap": "Louis Armstrong", "distractor": "Duke Ellington"}
+{"qid": "tqa:tc_690", "swap": "Success and Failure", "distractor": "Victory and Defeat"}
+{"qid": "tqa:tc_875", "swap": "Bob Woodward", "distractor": "Carl Bernstein"}
+{"qid": "tqa:tc_954", "swap": "July 16th", "distractor": "July 24th"}
+{"qid": "tqa:tc_955", "swap": "Malaysia", "distractor": "Singapore"}
+{"qid": "tqa:wh_1136", "swap": "Wye", "distractor": "Tawe"}
+{"qid": "tqa:wh_1262", "swap": "Dover Castle", "distractor": "Leeds Castle"}
+{"qid": "tqa:wh_1292", "swap": "Lee Clark", "distractor": "Gary Rowett"}
+{"qid": "tqa:wh_1332", "swap": "Puppet on a String", "distractor": "Congratulations"}
+{"qid": "tqa:wh_1466", "swap": "Paul Abbott", "distractor": "Jimmy McGovern"}
+{"qid": "tqa:wh_154", "swap": "Ken Barlow", "distractor": "Alf Roberts"}
+{"qid": "tqa:wh_1820", "swap": "Charles", "distractor": "Henry"}
+{"qid": "tqa:wh_1889", "swap": "Ewan McGregor", "distractor": "James McAvoy"}
+{"qid": "tqa:wh_1906", "swap": "Ventricles", "distractor": "Synapses"}
+{"qid": "tqa:wh_194", "swap": "Toyota", "distractor": "Nissan"}
+{"qid": "tqa:wh_2164", "swap": "Gottfried Leibniz", "distractor": "Edmond Halley"}
+{"qid": "tqa:wh_2197", "swap": "Jeffrey Archer", "distractor": "Frederick Forsyth"}
+{"qid": "tqa:wh_2361", "swap": "Babington Plot", "distractor": "Rye House Plot"}
+{"qid": "tqa:wh_2368", "swap": "Chelsea", "distractor": "Newcastle United"}
+{"qid": "tqa:wh_2375", "swap": "Rose", "distractor": "Mabel"}
+{"qid": "tqa:wh_2376", "swap": "Silver", "distractor": "Dobbin"}
+{"qid": "tqa:wh_2402", "swap": "Wayne Rooney", "distractor": "David Beckham"}
+{"qid": "tqa:wh_2594", "swap": "Peter Jackson", "distractor": "Steven Spielberg"}
+{"qid": "tqa:wh_2626", "swap": "Saki", "distractor": "Algernon Blackwood"}
+{"qid": "tqa:wh_2629", "swap": "Frog", "distractor": "Rat"}
+{"qid": "tqa:wh_2660", "swap": "April", "distractor": "August"}
+{"qid": "tqa:wh_2663", "swap": "Andrea Pirlo", "distractor": "Xavi Hernandez"}
+{"qid": "tqa:wh_2671", "swap": "Arsenic", "distractor": "Belladonna"}
+{"qid": "tqa:wh_2697", "swap": "Nottinghamshire", "distractor": "Northamptonshire"}
+{"qid": "tqa:wh_2747", "swap": "Bill Clinton", "distractor": "George W. Bush"}
+{"qid": "tqa:wh_2759", "swap": "Fedora", "distractor": "Panama"}
+{"qid": "tqa:wh_2940", "swap": "Basic Instinct", "distractor": "Misery"}
+{"qid": "tqa:wh_3113", "swap": "Sensei", "distractor": "Ronin"}
+{"qid": "tqa:wh_3117", "swap": "Windermere", "distractor": "Ullswater"}
+{"qid": "tqa:wh_3265", "swap": "Mollusks", "distractor": "Arachnids"}
+{"qid": "tqa:wh_3301", "swap": "Otello", "distractor": "Semiramide"}
+{"qid": "tqa:wh_3320", "swap": "Fusilli", "distractor": "Farfalle"}
+{"qid": "tqa:wh_3417", "swap": "Aventine", "distractor": "Capitoline"}
+{"qid": "tqa:wh_3500", "swap": "Pole vault", "distractor": "Long jump"}
+{"qid": "tqa:wh_3593", "swap": "Edward Elgar", "distractor": "Gustav Holst"}
+{"qid": "tqa:wh_3741", "swap": "Oak", "distractor": "Beech"}
+{"qid": "tqa:wh_3819", "swap": "Portugal", "distractor": "France"}
+{"qid": "tqa:wh_3828", "swap": "Suez Canal", "distractor": "Kiel Canal"}
+{"qid": "tqa:wh_3928", "swap": "Tagine", "distractor": "Falafel"}
+{"qid": "tqa:wh_3949", "swap": "Brazil", "distractor": "Chile"}
+{"qid": "tqa:wh_3975", "swap": "Wet rot", "distractor": "Woodworm infestation"}
+{"qid": "tqa:wh_4139", "swap": "Faux pas", "distractor": "Cul-de-sac"}
+{"qid": "tqa:wh_4283", "swap": "Deutschlandlied", "distractor": "Il Canto degli Italiani"}
+{"qid": "tqa:wh_4290", "swap": "For Valour", "distractor": "For Courage"}
+{"qid": "tqa:wh_430", "swap": "Kodaly", "distractor": "Janacek"}
+{"qid": "tqa:wh_495", "swap": "Bobby Vee", "distractor": "Neil Sedaka"}
+{"qid": "tqa:wh_515", "swap": "Dow Chemical", "distractor": "DuPont"}
+{"qid": "tqa:wh_517", "swap": "Malcolm Arnold", "distractor": "Benjamin Britten"}
+{"qid": "tqa:wh_610", "swap": "Molybdenum", "distractor": "Titanium"}
+{"qid": "tqa:wh_68", "swap": "Rear Admiral", "distractor": "Commodore"}
+{"qid": "tqa:wh_686", "swap": "Democratic Republic of the Congo", "distractor": "Libya"}
+{"qid": "tqa:wh_738", "swap": "Hannibal", "distractor": "Julius Caesar"}
+{"qid": "tqa:wh_749", "swap": "Palladium", "distractor": "Lyceum"}
+{"qid": "tqa:wh_8", "swap": "Billy Bones", "distractor": "Blind Pew"}
+{"qid": "tqa:wh_833", "swap": "A Child's Christmas in Wales", "distractor": "Portrait of the Artist as a Young Dog"}
+{"qid": "tqa:wh_847", "swap": "George III", "distractor": "William IV"}
+{"qid": "tqa:wh_88", "swap": "Chile", "distractor": "Uruguay"}
+{"qid": "tqa:wh_881", "swap": "Tesco", "distractor": "Asda"}
+{"qid": "tqa:wh_934", "swap": "Colin Firth", "distractor": "Christopher Plummer"}
+{"qid": "tqa:wh_961", "swap": "Peter Dinklage", "distractor": "Verne Troyer"}
+{"qid": "tqa:wh_984", "swap": "Astrocytes", "distractor": "Glial cells"}

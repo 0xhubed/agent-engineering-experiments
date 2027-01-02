@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest>=8", "reportlab>=4"]
+dev = ["numpy>=2", "pytest>=8", "reportlab>=4"]
 
 [build-system]
 requires = ["hatchling"]

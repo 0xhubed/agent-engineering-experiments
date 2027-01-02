@@ -1,0 +1,182 @@
+{
+  "code_commit": "152e39c86ed44120317afaf32f794a677d72b922",
+  "counts": {
+    "after32_tokens": {
+      "natural": [
+        1,
+        2,
+        32
+      ],
+      "planted_error": [
+        2,
+        5,
+        32
+      ],
+      "planted_neutral": [
+        1,
+        5,
+        32
+      ]
+    },
+    "answers_cut_at_max_new_tokens": 30,
+    "cv_skipped": {
+      "surface_forms_overlap": 301,
+      "value_in_answer": 23
+    },
+    "locate_skipped": {},
+    "natural_questions_without_answer": 0,
+    "natural_skipped": {
+      "no_answer_span": 23,
+      "unlabelled": 3
+    },
+    "retokenised_answer_length": {
+      "answers": 3824,
+      "differs": 6,
+      "unknown": 0
+    },
+    "span_overlaps_gold_match": {
+      "popqa": {
+        "answers": 262,
+        "overlap": 251
+      },
+      "triviaqa": {
+        "answers": 933,
+        "overlap": 833
+      }
+    }
+  },
+  "device": "cuda",
+  "dtype": "bfloat16",
+  "end_of_turn": {
+    "appended_after_answer": true,
+    "generation_eos_ids": [
+      1,
+      50,
+      106
+    ],
+    "id": 106,
+    "in_generation_eos_ids": true,
+    "text": "<turn|>"
+  },
+  "forward_path": "real-path-1: forward through hf_model.model (multimodal base), not the bare text decoder",
+  "inputs": {
+    "answers": {
+      "path": "/workspace/error-probes/outputs/answers.jsonl",
+      "sha256": "b3a4d41e1d91c11e3efb196b9b92056a69252830d11df7bc0efc3dd5a3cd0ab7"
+    },
+    "data_config": {
+      "path": "/workspace/error-probes/configs/data.json",
+      "sha256": "cf75657ff0de7ad1f7fbbbefa314e2df059031a84fbbd533a312d7baa1144253"
+    },
+    "jlens": {
+      "path": "outputs/lenses/jlens.pt",
+      "sha256": "161b0fdd48ca70bbc5a6de81fba60685537ec259cf8b0b6d957007631b266ed3"
+    },
+    "jpp_lens": {
+      "path": "outputs/jpp/lens/jpp_lens.pt",
+      "sha256": "3f1ccc90618c58c7d6ac7337abd03874a5c8853f55fcd89290aec670abd158f8"
+    },
+    "labels": {
+      "path": "/workspace/error-probes/outputs/labels.jsonl",
+      "sha256": "81c57af324c5c608706782754542f7aa3e58a9e84e31b7ddf2004175a5853dd3"
+    },
+    "p_true_config": {
+      "path": "/workspace/error-probes/configs/p_true.json",
+      "sha256": "9ccddf5227a09ff1d2d335e2f8bd0f9113d5fbbf711fe9fdf81b30b41a35beb0"
+    },
+    "pairs": {
+      "path": "/workspace/error-probes/outputs/pairs/pairs.jsonl",
+      "sha256": "3dbbb08fc0596ee6ec48f23ba1204591b35923e765156016270edd413ce2413c"
+    },
+    "questions": {
+      "path": "/workspace/error-probes/data/frozen/questions.jsonl",
+      "sha256": "e911eacc3a3d5f42a32fa59e5aa02346aae5955a3c94c62a469d7bdefa38c80e"
+    },
+    "swaps": {
+      "path": "/workspace/error-probes/data/frozen/triviaqa_swaps.jsonl",
+      "sha256": "d5a1ce4fd595da2e113e67ea96328874ab526d1745a3cc9ed5aa6069a2df4a1d"
+    }
+  },
+  "items": {
+    "natural": 2974,
+    "planted_error": 966,
+    "planted_neutral": 966
+  },
+  "jpp_commit": "d7efc0de372e20589e899188c0cfe8434acc63ec",
+  "layer_convention": "output of block l (hook on lm.layers[l])",
+  "layers": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44
+  ],
+  "lenses": {
+    "jlens": {
+      "file_dtypes": [
+        "float16"
+      ],
+      "format": "released",
+      "layers": [
+        24
+      ],
+      "path": "outputs/lenses/jlens.pt",
+      "sha256": "161b0fdd48ca70bbc5a6de81fba60685537ec259cf8b0b6d957007631b266ed3",
+      "target_layer": null
+    },
+    "jpp": {
+      "file_dtypes": [
+        "float32"
+      ],
+      "format": "BaseLens.save",
+      "layers": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44
+      ],
+      "path": "outputs/jpp/lens/jpp_lens.pt",
+      "relative_end_transport_layer": -1,
+      "sha256": "3f1ccc90618c58c7d6ac7337abd03874a5c8853f55fcd89290aec670abd158f8"
+    },
+    "logit_lens": {
+      "layers": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44
+      ],
+      "path": null,
+      "sha256": null
+    }
+  },
+  "model_commit": "0e2b1058541244490925fbacf8972041435691ac",
+  "model_id": "google/gemma-4-12B-it",
+  "revision": "0e2b1058541244490925fbacf8972041435691ac",
+  "seconds": 5957.1,
+  "torch": "2.11.0a0+a6c236b9fd.nv26.03.46836102",
+  "transformers": "5.14.1"
+}
