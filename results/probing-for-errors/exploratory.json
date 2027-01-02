@@ -93,6 +93,13 @@
       }
     }
   },
+  "transfer_ratio": {
+    "ratio": 0.7008068130883012,
+    "interval": [
+      0.5698599404786371,
+      0.83279715699472
+    ]
+  },
   "lens_layer_44_by_kind": {
     "jpp": {
       "dev_natural": {

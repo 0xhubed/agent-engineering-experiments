@@ -228,7 +228,18 @@ def exploratory(items: dict, cv: dict) -> dict:
     return {"note": "Exploratory, not pre-registered: computed after the results were known.",
             "triviaqa_at_own_5_percent": {"wrong_answers": int(wrong.sum()), "right_answers": int((~wrong).sum()),
                                           "signals": within, "probe_lead": leads},
-            "lens_layer_44_by_kind": lens}
+            "transfer_ratio": _transfer_ratio(items), "lens_layer_44_by_kind": lens}
+
+
+def _transfer_ratio(items) -> dict:
+    """Recall on entity swaps over recall on the trained kinds (TriviaQA, held-out), with the interval the verdict rule does not use."""
+    s, kind = items["probe_transfer"], items["edit_type"]
+    t = threshold(s[(items["split"] == "dev") & np.isin(kind, TRAINED_KINDS) & (items["label"] == 0)])
+    m = (items["split"] == "heldout") & (items["source"] == "triviaqa") & (items["label"] == 1) & np.isin(kind, (*TRAINED_KINDS, "entity_swap"))
+    hit, swap = (s[m] >= t).astype(float), kind[m] == "entity_swap"
+    recall = lambda w, k: (w[:, k] @ hit[k]) / w[:, k].sum(1)  # noqa: E731
+    return {"ratio": float(hit[swap].mean() / hit[~swap].mean()),
+            "interval": interval([recall(w, swap) / recall(w, ~swap) for w in resamples(items["qid"][m])])}
 
 
 def flat(node, prefix="") -> dict:

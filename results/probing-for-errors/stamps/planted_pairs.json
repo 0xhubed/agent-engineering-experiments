@@ -1,0 +1,202 @@
+{
+  "note": "Counts of the three rounds of pair building. Round 3 is the one used. Rejected pairs stay in, as pre-registered.",
+  "rounds": [
+    {
+      "sample": 1,
+      "approved_at": "2026-12-31T20:31:28Z",
+      "passed": false,
+      "types": {
+        "entity_swap": {
+          "shown": 34,
+          "rejected": 10,
+          "rate": 0.29411764705882354,
+          "passed": false
+        },
+        "number_change": {
+          "shown": 33,
+          "rejected": 1,
+          "rate": 0.030303030303030304,
+          "passed": true
+        },
+        "negation": {
+          "shown": 33,
+          "rejected": 0,
+          "rate": 0.0,
+          "passed": true
+        }
+      },
+      "rejected_pairs": [
+        "tqa:qb_3191:entity_swap",
+        "tqa:jp_3841:entity_swap",
+        "tqa:jp_2518:number_change",
+        "tqa:qw_4035:entity_swap",
+        "tqa:odql_7686:entity_swap",
+        "tqa:odql_9169:entity_swap",
+        "tqa:odql_8146:entity_swap",
+        "tqa:sfq_18907:entity_swap",
+        "tqa:jp_3321:entity_swap",
+        "tqa:qb_4681:entity_swap",
+        "tqa:jp_3344:entity_swap"
+      ],
+      "pairs": {
+        "built": {
+          "entity_swap": 334,
+          "negation": 334,
+          "number_change": 334
+        },
+        "candidates": {
+          "entity_swap": 1160,
+          "negation": 1195,
+          "number_change": 202,
+          "number_change_topup": 327
+        },
+        "cap": 334,
+        "dropped": {
+          "entity_swap": {
+            "distractor_in_context": 3,
+            "error_in_context": 2,
+            "no_neutral_alias": 84
+          },
+          "negation": {
+            "no_copula": 99
+          },
+          "number_change": {
+            "distractor_in_context": 8,
+            "no_neutral_number": 44,
+            "not_a_number": 23
+          }
+        },
+        "topup_used": 172
+      }
+    },
+    {
+      "sample": 2,
+      "approved_at": "2026-12-31T20:44:23Z",
+      "passed": false,
+      "types": {
+        "entity_swap": {
+          "shown": 34,
+          "rejected": 4,
+          "rate": 0.11764705882352941,
+          "passed": false
+        },
+        "number_change": {
+          "shown": 33,
+          "rejected": 1,
+          "rate": 0.030303030303030304,
+          "passed": true
+        },
+        "negation": {
+          "shown": 33,
+          "rejected": 2,
+          "rate": 0.06060606060606061,
+          "passed": true
+        }
+      },
+      "rejected_pairs": [
+        "tqa:jp_2518:number_change",
+        "tqa:odql_12578:negation",
+        "tqa:bt_2750:entity_swap",
+        "tqa:qb_1438:entity_swap",
+        "tqa:dpql_5675:negation",
+        "popqa:652177:entity_swap",
+        "popqa:1317713:entity_swap"
+      ],
+      "pairs": {
+        "built": {
+          "entity_swap": 320,
+          "negation": 334,
+          "number_change": 334
+        },
+        "candidates": {
+          "entity_swap": 1160,
+          "negation": 1195,
+          "number_change": 202,
+          "number_change_topup": 327
+        },
+        "cap": 334,
+        "dropped": {
+          "entity_swap": {
+            "distractor_in_context": 3,
+            "error_in_context": 6,
+            "no_neutral_alias": 829,
+            "no_swap_candidates": 2
+          },
+          "negation": {
+            "no_copula": 99
+          },
+          "number_change": {
+            "distractor_in_context": 8,
+            "no_neutral_number": 44,
+            "not_a_number": 23
+          }
+        },
+        "topup_used": 172
+      }
+    },
+    {
+      "sample": 3,
+      "approved_at": "2026-12-31T20:47:23Z",
+      "passed": true,
+      "types": {
+        "entity_swap": {
+          "shown": 34,
+          "rejected": 3,
+          "rate": 0.08823529411764706,
+          "passed": true
+        },
+        "number_change": {
+          "shown": 33,
+          "rejected": 0,
+          "rate": 0.0,
+          "passed": true
+        },
+        "negation": {
+          "shown": 33,
+          "rejected": 1,
+          "rate": 0.030303030303030304,
+          "passed": true
+        }
+      },
+      "rejected_pairs": [
+        "tqa:qb_5538:entity_swap",
+        "tqa:dpql_5675:negation",
+        "tqa:qf_2159:entity_swap",
+        "tqa:qb_3191:entity_swap"
+      ],
+      "pairs": {
+        "built": {
+          "entity_swap": 298,
+          "negation": 334,
+          "number_change": 334
+        },
+        "candidates": {
+          "entity_swap": 1160,
+          "negation": 1195,
+          "number_change": 202,
+          "number_change_topup": 327
+        },
+        "cap": 334,
+        "dropped": {
+          "entity_swap": {
+            "article_before_x_of_y": 21,
+            "distractor_in_context": 3,
+            "error_in_context": 6,
+            "no_neutral_alias": 794,
+            "no_swap_candidates": 2,
+            "several_right_values": 36
+          },
+          "negation": {
+            "no_copula": 99
+          },
+          "number_change": {
+            "distractor_in_context": 8,
+            "no_neutral_number": 44,
+            "not_a_number": 23
+          }
+        },
+        "topup_used": 172
+      }
+    }
+  ]
+}
