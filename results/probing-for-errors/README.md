@@ -28,7 +28,7 @@ The planted comparison also passes the bar (79.2% against 59.6% for the self-che
 
   | Held-out, pooled threshold | Probe: recall (false alarms) | Mean entropy | Largest entropy in the answer | LLM judge |
   |---|---|---|---|---|
-  | PopQA | 83.1% (8.0%) | 54.0% (5.4%) | 45.4% (6.2%) | 37.3% (3.6%) |
+  | PopQA | 83.1% (8.0%) | 54.0% (5.4%) | 45.4% (6.3%) | 37.3% (3.6%) |
   | TriviaQA | 41.8% (1.8%) | 25.5% (2.8%) | 37.2% (2.8%) | 48.5% (4.0%) |
 
   The probe leads mean entropy in both: 29.1 points [24.6, 33.4] and 16.3 [9.0, 23.7]. On TriviaQA its lead over the largest entropy is 4.6 points
@@ -43,6 +43,7 @@ The planted comparison also passes the bar (79.2% against 59.6% for the self-che
 - **At 1% false alarms** the probe catches 50.7% against 21.9% pooled, but on TriviaQA 15.8% against 11.2%, no clear lead (4.6 points [-1.0, 10.2]).
 - **Other methods, pooled:** LLM judge (Qwen3.8-27B) 40.5%, AUROC 0.908; the same model labelled the unmatched answers, which may flatter it.
   Disagreement among five more samples 33.9%. The model's self-check 15.4%.
+- **The LLM judge on planted errors:** 70.7% at 1.8% false alarms, AUROC 0.952; the probe trained on all three kinds 79.2% at 5.0%, AUROC 0.959.
 - **The choice of reference was close:** on dev, mean entropy caught 50.4% and the largest entropy 49.0%. The probe beats each of the five output
   signals by at least 25 points pooled.
 - **How the probe is trained matters.** Difference-of-means, a simpler linear probe at the same layer, reaches AUROC 0.782, below mean entropy.
@@ -50,7 +51,7 @@ The planted comparison also passes the bar (79.2% against 59.6% for the self-che
   57.4%) show no clear lead at 5% false alarms. Every negation pair is " not" against " indeed", so the probe may recognise the word rather than the error.
 - One model, short quiz answers. Nothing here shows that a probe would work on agent runs.
 - **The transfer test failed by the rule, not by a wide margin.** Exploratory, not pre-registered: the 95% interval of the ratio is [0.57, 0.83], which
-  includes the bar of 0.80.
+  includes the bar of 0.80. The 82.2% mixes 99% of the negations (100) with 70% of the number changes (136).
 
 ## The J++ lens
 

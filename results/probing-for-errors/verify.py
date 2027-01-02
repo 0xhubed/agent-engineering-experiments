@@ -238,7 +238,12 @@ def _transfer_ratio(items) -> dict:
     m = (items["split"] == "heldout") & (items["source"] == "triviaqa") & (items["label"] == 1) & np.isin(kind, (*TRAINED_KINDS, "entity_swap"))
     hit, swap = (s[m] >= t).astype(float), kind[m] == "entity_swap"
     recall = lambda w, k: (w[:, k] @ hit[k]) / w[:, k].sum(1)  # noqa: E731
-    return {"ratio": float(hit[swap].mean() / hit[~swap].mean()),
+    by_kind = {}
+    for k in (*TRAINED_KINDS, "entity_swap"):
+        pairs = (items["split"] == "heldout") & (items["source"] == "triviaqa") & (kind == k)
+        wrong = pairs & (items["label"] == 1)
+        by_kind[k] = {"n": int(wrong.sum()), "recall": float(np.mean(s[wrong] >= t)), "false_alarms": float(np.mean(s[pairs & ~wrong] >= t))}
+    return {"ratio": float(hit[swap].mean() / hit[~swap].mean()), "by_kind": by_kind,
             "interval": interval([recall(w, swap) / recall(w, ~swap) for w in resamples(items["qid"][m])])}
 
 

@@ -95,6 +95,23 @@
   },
   "transfer_ratio": {
     "ratio": 0.7008068130883012,
+    "by_kind": {
+      "number_change": {
+        "n": 136,
+        "recall": 0.6985294117647058,
+        "false_alarms": 0.11029411764705882
+      },
+      "negation": {
+        "n": 100,
+        "recall": 0.99,
+        "false_alarms": 0.01
+      },
+      "entity_swap": {
+        "n": 92,
+        "recall": 0.5760869565217391,
+        "false_alarms": 0.11956521739130435
+      }
+    },
     "interval": [
       0.5698599404786371,
       0.83279715699472
